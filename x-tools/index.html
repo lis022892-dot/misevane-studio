@@ -1,0 +1,63 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free X Tools — Viral Analyzer, Payout Calculator, Bio Optimizer, Account Worth</title>
+<style>body{font-family:system-ui,sans-serif;background:linear-gradient(160deg,#12081f,#0b1026 55%,#06202b);color:#f2eefc;margin:0;padding:20px}h1{font-size:28px;background:linear-gradient(90deg,#ff5e8a,#ffb347,#37e0c8);-webkit-background-clip:text;color:transparent}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}.card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(8px);border-radius:14px;padding:18px}textarea,input{width:100%;box-sizing:border-box;background:linear-gradient(160deg,#12081f,#0b1026 55%,#06202b);color:#f2eefc;border:1px solid #33415f;border-radius:8px;padding:10px;margin:6px 0}button{background:linear-gradient(90deg,#ff5e8a,#ffb347);color:#fff;border:0;border-radius:999px;padding:10px 18px;font-weight:700;cursor:pointer}.out{white-space:pre-wrap;background:#0b0e14;border-radius:8px;padding:12px;margin-top:10px;min-height:40px}.big{font-size:34px;font-weight:800;background:linear-gradient(90deg,#ff5e8a,#ffb347,#37e0c8);-webkit-background-clip:text;color:transparent}small{color:#8b98b3}</style></head><body>
+<div style="float:right"><button onclick="setLang('en')">EN</button> <button onclick="setLang('zh')">中文</button> <button onclick="setLang('ja')">日本語</button></div><h1 id="t-title">🛠️ 4 Free Tools for X Creators</h1><p><small>No signup. Everything runs in your browser. Built by <a href="https://x.com/lis1091fu" style="color:#1d9bf0">@lis1091fu</a> · PromptForge</small></p>
+<div class="grid">
+<div class="card"><h2 id="t-h1">1️⃣ Viral Post Analyzer</h2><textarea id="post" rows="6" placeholder="Paste your post draft..."></textarea>
+<label><small>Has image/video?</small></label><select id="media"><option value="0">No media</option><option value="1">Image</option><option value="2">Video</option></select>
+<button onclick="analyze()" id="b1">Score my post</button><div class="out" id="o1"></div></div>
+<div class="card"><h2 id="t-h2">2️⃣ X Payout Calculator</h2>
+<input id="imp" type="number" placeholder="Verified impressions (90 days)">
+<input id="fol" type="number" placeholder="Verified followers">
+<button onclick="payout()" id="b2">Estimate earnings</button><div class="out" id="o2"></div></div>
+<div class="card"><h2 id="t-h3">3️⃣ Bio Optimizer</h2>
+<input id="niche" placeholder="Your niche (e.g. AI video tools)">
+<input id="proof" placeholder="Your proof (e.g. built PromptForge, 1.7k followers)">
+<input id="cta" placeholder="CTA (e.g. DM for collabs)">
+<button onclick="bio()" id="b3">Generate bios</button><div class="out" id="o3"></div></div>
+<div class="card"><h2 id="t-h4">4️⃣ Account Worth Estimator</h2>
+<input id="followers" type="number" placeholder="Followers">
+<input id="avgviews" type="number" placeholder="Avg views per post">
+<button onclick="worth()" id="b4">Estimate worth</button><div class="out" id="o4"></div></div>
+</div>
+<script>
+let LANG='en';
+const T={
+en:{title:'🛠️ 4 Free Tools for X Creators',h:['1️⃣ Viral Post Analyzer','2️⃣ X Payout Calculator','3️⃣ Bio Optimizer','4️⃣ Account Worth Estimator'],b:['Score my post','Estimate earnings','Generate bios','Estimate worth'],
+ph:{post:'Paste your post draft...',imp:'Verified impressions (90 days)',fol:'Verified followers',niche:'Your niche (e.g. AI video tools)',proof:'Your proof (e.g. built PromptForge)',cta:'CTA (e.g. DM for collabs)',followers:'Followers',avgviews:'Avg views per post'},
+len_ok:'✅ Length in the 70–220 word sweet spot',len_bad:n=>'⚠️ Aim for 70–220 words (now '+n+')',num_ok:'✅ Has a hard number',num_bad:'⚠️ Add a verifiable number',med_ok:'✅ Has media',med_bad:'❌ No media — posts without media rarely travel',hook_ok:'✅ Hook line has tension',hook_bad:'⚠️ First line needs a hook (question/claim)',tag_ok:'✅ Hashtags ≤3',tag_bad:n=>'⚠️ Too many hashtags ('+n+')',proof_ok:'✅ First-hand proof signal',proof_bad:'💡 Add first-hand proof: "I tested…"',
+pay_ok:'✅ Meets the 500 verified followers + 500k verified impressions bar',pay_bad:'⚠️ Below the bar (need 500 verified followers + 500k verified impressions / 90 days)',pay_range:(a,b)=>'Estimated payout range: $'+a+' – $'+b+' per cycle',pay_note:'Rough estimate only — X does not publish its formula; rates vary by niche and region.',
+worth:(a,b)=>'Rough account value: $'+a+' – $'+b,worth_note:'Based on follower count + average reach. Engagement quality moves this a lot.'},
+zh:{title:'🛠️ X 创作者免费四件套',h:['1️⃣ 爆款帖评分','2️⃣ X 收益计算器','3️⃣ 简介优化器','4️⃣ 账号估值'],b:['给我的帖子打分','估算收益','生成简介','估算价值'],
+ph:{post:'粘贴你的帖子草稿…',imp:'认证浏览量（90 天）',fol:'认证粉丝数',niche:'你的赛道（如 AI 视频工具）',proof:'你的背书（如做了 PromptForge）',cta:'行动号召（如私信合作）',followers:'粉丝数',avgviews:'每帖平均浏览'},
+len_ok:'✅ 长度在 70–220 词甜区',len_bad:n=>'⚠️ 建议 70–220 词（现在 '+n+'）',num_ok:'✅ 有硬数字',num_bad:'⚠️ 加一个可核查的数字',med_ok:'✅ 有媒体',med_bad:'❌ 没媒体——无图无视频很难跑出去',hook_ok:'✅ 首行有钩子张力',hook_bad:'⚠️ 首行需要钩子（提问/断言）',tag_ok:'✅ 标签 ≤3',tag_bad:n=>'⚠️ 标签太多（'+n+'）',proof_ok:'✅ 有第一人称实测信号',proof_bad:'💡 加第一人称实测：「我测了…」',
+pay_ok:'✅ 达到 500 认证粉 + 50 万认证浏览门槛',pay_bad:'⚠️ 未达门槛（需 500 认证粉 + 90 天 50 万认证浏览）',pay_range:(a,b)=>'预估收益区间：每周期 $'+a+' – $'+b,pay_note:'仅为粗估——X 未公开公式，不同赛道地区费率不同。',
+worth:(a,b)=>'账号价值粗估：$'+a+' – $'+b,worth_note:'按粉丝数+平均触达估算，互动质量影响很大。'},
+ja:{title:'🛠️ Xクリエイター無料ツール4点',h:['1️⃣ バズ投稿アナライザー','2️⃣ X収益計算機','3️⃣ プロフィール最適化','4️⃣ アカウント価値推定'],b:['投稿を採点','収益を推定','プロフィール生成','価値を推定'],
+ph:{post:'投稿の下書きを貼り付け…',imp:'認証インプレッション（90日）',fol:'認証フォロワー数',niche:'ジャンル（例：AI動画ツール）',proof:'実績（例：PromptForge開発）',cta:'CTA（例：コラボはDM）',followers:'フォロワー数',avgviews:'投稿あたり平均表示'},
+len_ok:'✅ 70–220語のスイートスポット',len_bad:n=>'⚠️ 70–220語が目安（現在 '+n+'）',num_ok:'✅ 具体的な数字あり',num_bad:'⚠️ 検証可能な数字を追加',med_ok:'✅ メディアあり',med_bad:'❌ メディアなし——拡散しにくい',hook_ok:'✅ 冒頭にフックあり',hook_bad:'⚠️ 冒頭にフック（質問/主張）が必要',tag_ok:'✅ ハッシュタグ3個以下',tag_bad:n=>'⚠️ ハッシュタグ多すぎ（'+n+'）',proof_ok:'✅ 一人称の実測シグナルあり',proof_bad:'💡 一人称の実測を追加：「試してみた…」',
+pay_ok:'✅ 認証フォロワー500＋認証インプレッション50万の基準達成',pay_bad:'⚠️ 基準未達（認証フォロワー500＋90日で50万必要）',pay_range:(a,b)=>'推定収益：1サイクル $'+a+' – $'+b,pay_note:'概算のみ——Xは計算式を公開しておらず、ジャンルや地域で変動します。',
+worth:(a,b)=>'アカウント価値の概算：$'+a+' – $'+b,worth_note:'フォロワー数＋平均リーチから推定。エンゲージメントの質で大きく変わります。'}};
+function setLang(l){LANG=l;const d=T[l];document.getElementById('t-title').textContent=d.title;
+d.h.forEach((v,i)=>document.getElementById('t-h'+(i+1)).textContent=v);
+d.b.forEach((v,i)=>document.getElementById('b'+(i+1)).textContent=v);
+Object.keys(d.ph).forEach(id=>document.getElementById(id).placeholder=d.ph[id]);
+document.documentElement.lang=l}
+function analyze(){const d=T[LANG],t=document.getElementById('post').value.trim(),m=+document.getElementById('media').value;let s=0,f=[];
+const words=t.split(/\s+/).filter(Boolean).length;
+if(words>=70&&words<=220){s+=20;f.push(d.len_ok)}else f.push(d.len_bad(words));
+if(/\d/.test(t)){s+=20;f.push(d.num_ok)}else f.push(d.num_bad);
+if(m>0){s+=25;f.push(d.med_ok)}else f.push(d.med_bad);
+if(/[?!？！]/.test(t.split('\n')[0])){s+=15;f.push(d.hook_ok)}else f.push(d.hook_bad);
+const tags=(t.match(/#/g)||[]).length;if(tags<=3){s+=10;f.push(d.tag_ok)}else f.push(d.tag_bad(tags));
+if(/I (tested|tried|built|ran|checked)|我(测|试|做|跑)|試し|作っ/i.test(t)){s+=10;f.push(d.proof_ok)}else f.push(d.proof_bad);
+document.getElementById('o1').innerHTML='<div class="big">'+s+'/100</div>'+f.join('\n')}
+function payout(){const d=T[LANG],i=+document.getElementById('imp').value||0,f=+document.getElementById('fol').value||0;
+const eligible=f>=500&&i>=500000;
+document.getElementById('o2').innerHTML=(eligible?d.pay_ok:d.pay_bad)+'\n'+d.pay_range((i/1e6*8).toFixed(0),(i/1e6*30).toFixed(0))+'\n<small>'+d.pay_note+'</small>'}
+function bio(){const n=document.getElementById('niche').value||'AI tools',p=document.getElementById('proof').value||'building in public',c=document.getElementById('cta').value||'DM for collabs';
+document.getElementById('o3').textContent='A:\n🔍 '+n+'\n🛠️ '+p+'\n📩 '+c+'\n\nB:\n'+n+' | tested workflows, no hype\n'+p+'\n'+c+'\n\nC:\n'+n+' · '+p+' · '+c}
+function worth(){const d=T[LANG],f=+document.getElementById('followers').value||0,v=+document.getElementById('avgviews').value||0;
+document.getElementById('o4').innerHTML='<div class="big">'+d.worth((f*0.02+v*0.5).toFixed(0),(f*0.1+v*2).toFixed(0))+'</div><small>'+d.worth_note+'</small>'}
+</script>
+</body></html>
