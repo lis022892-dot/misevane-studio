@@ -740,6 +740,18 @@
   // ---- showcase gallery: real films, measured QC, one-click retry --------
   var SHOWCASE = [
     {
+      id: "closeup-selfie", vert: true,
+      video: "assets/showcase/closeup-selfie.mp4",
+      poster: "assets/showcase/closeup-selfie.jpg",
+      title_en: "Front-Camera Close-Up Selfie — micro-flaw realism",
+      title_zh: "前置怼脸自拍 — 微瑕真实感",
+      idea: "vertical front-camera selfie video of a young adult woman with straight bangs and long straight hair in a white ribbed deep-U tee against a white wall: she starts at upper-body framing swaying her weight side to side with the phone held low, suddenly lifts the phone into an extreme face close-up (eyes, nose tip, coral-pink lips filling the frame, shy-to-teasing expression, lip press, gaze locked on lens, slight head tilt and blink), drops back to chest-up framing to brush her hair and turn her head, then lifts the phone close again with one extreme lower-face lip close-up; Douyin beauty-filter phone realism, soft brightened skin with micro-flaws only (clean fine texture, one faint small mole, no heavy freckles or redness, no plastic smoothing), fine grain in the shadows, motion smear and brief focus loss while lifting and lowering, focus breathing, exposure and white-balance drift, denoising smear and platform compression, handheld shake, no text, no watermark",
+      idea_zh: "竖屏前置自拍：齐刘海长直发年轻女生穿白短袖罗纹深U领、白墙背景，开场上半身左右摆动重心、手机放低，突然拿起镜头怼脸（眼睛鼻尖粉珊瑚唇充满画面，娇羞与撩人之间切换，抿嘴锁镜头轻歪头轻眨眼），再放下退回胸以上拨发侧头，下一拍又猛地拿起怼脸，穿插一次极近下半脸嘴唇特写；抖音美颜滤镜真实手机前置感，皮肤微瑕（干净细腻只留一颗淡小痣，不满脸雀斑泛红、不塑料磨皮），暗部细颗粒，拿起放下怼脸拨发时动态拖影与暂失焦，对焦呼吸、曝光白平衡浮动、降噪涂抹、平台压缩块，手持晃动，禁止文字水印",
+      trackId: "healing", genre: "healing", aspect: "9:16", duration: 10,
+      chips_en: ["10.000s · 720×1280", "micro-flaw skin: clean + one faint mole", "face close-up / hair brush / lip close-up", "beauty filter + focus loss + compression"],
+      chips_zh: ["10.000 秒 · 720×1280", "微瑕皮肤：干净 + 一颗淡小痣", "怼脸 / 拨发 / 嘴唇特写", "美颜滤镜 + 失焦拖影 + 压缩感"]
+    },
+    {
       id: "golden", vert: false,
       video: "assets/showcase/golden-hour-seaside.mp4",
       poster: "assets/showcase/golden-hour-seaside.jpg",
