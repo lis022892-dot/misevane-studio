@@ -752,6 +752,18 @@
       chips_zh: ["10.000 秒 · 720×1280", "微瑕皮肤：干净 + 一颗淡小痣", "怼脸 / 拨发 / 嘴唇特写", "美颜滤镜 + 失焦拖影 + 压缩感"]
     },
     {
+      id: "window-girl", vert: true,
+      video: "assets/showcase/window-girl.mp4",
+      poster: "assets/showcase/window-girl.jpg",
+      title_en: "Window Sheer Curtains — casting lock + micro-flaw skin",
+      title_zh: "窗边纱帘 — 定妆锁脸 + 微瑕皮肤",
+      idea: "photorealistic handheld smartphone video, 9:16 vertical, soft natural daylight: a young adult East Asian woman with straight bangs and long straight dark brown hair, youthful soft round features, barely-there makeup, cream camisole top, sitting in front of sheer white curtains; start from a face close-up and smoothly pull back to a waist-up medium shot, gentle breeze sways the curtains and lifts a few fine hair strands, she blinks naturally, glances toward the soft window light, then looks back into the camera with a subtle genuine warm smile and tucks a stray strand behind her ear; micro-flaw skin only (clean fine texture, natural light and shadow, no moles, no freckles, no plastic smoothing), subtle handheld breathing and micro-sway, soft daylight highlights, no beauty filter, no slow motion, quiet indoor room tone with faint breeze, no music, no dialogue. Method: generate the casting still first to lock a youthful face, then image-to-video; no-bangs waves and heavy makeup read mature, and writing 'natural skin texture' alone makes models pile on freckles and redness",
+      idea_zh: "逼真手持手机视频，9:16 竖屏，柔和自然日光：齐刘海长直深棕发年轻女生，清纯显小、脸部线条柔和圆润、几乎素颜淡妆，奶油色吊带上衣，坐在白色薄纱窗帘前；镜头从特写平稳后拉至腰部以上中景，微风吹动纱帘和几缕碎发，她自然眨眼、望向窗外柔光，再转回镜头淡淡温暖微笑、把散发别到耳后；皮肤只留微瑕（干净细腻、自然光影明暗，没有痣和雀斑、不塑料磨皮），轻微手持呼吸感与微幅晃动，柔和日光高光，无美颜滤镜感，无慢动作，安静室内环境音伴微弱风声，无音乐无对白。做法：先出定妆图锁定年轻长相再图生视频；无刘海大波浪加浓妆显成熟，只写「自然皮肤质感」会诱发模型堆雀斑泛红",
+      trackId: "healing", genre: "healing", aspect: "9:16", duration: 10,
+      chips_en: ["10.027s · 704×1248", "casting still first, face locked", "bangs + straight hair = youth", "micro-flaw skin, no freckle spam"],
+      chips_zh: ["10.027 秒 · 704×1248", "先定妆图锁脸再图生视频", "齐刘海 + 长直发显年轻", "微瑕皮肤，不堆雀斑"]
+    },
+    {
       id: "golden", vert: false,
       video: "assets/showcase/golden-hour-seaside.mp4",
       poster: "assets/showcase/golden-hour-seaside.jpg",
