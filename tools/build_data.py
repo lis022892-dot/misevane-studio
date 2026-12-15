@@ -33,7 +33,7 @@ PROMPTFORGE_REPO = PROMPTFORGE_SRC.parent
 sys.path.insert(0, str(PROMPTFORGE_SRC))
 
 import promptforge  # noqa: E402
-from promptforge import cameramoves, casebook, cinematic, core, dialects, motion, narrative, portrait, realism, shotcard, shotspec, techniques  # noqa: E402
+from promptforge import anim, cameramoves, casebook, cinematic, core, dialects, motion, narrative, portrait, realism, shotcard, shotspec, techniques  # noqa: E402
 
 # ---------------------------------------------------------------------------
 # Site-owned track layer: 12 user-facing tracks over the 32 genres
@@ -892,6 +892,21 @@ def build() -> dict:
                 emotion="heart_moved"),
         },
         "shotspec": shotspec_data,
+        # Code-animation layer (v2.8): rate-function table and a
+        # counter/choreography probe — package numbers, not retyped.
+        "anim": {
+            "rates": anim.list_rates(),
+            "counter_probe": anim.counter_spec(
+                0, 188869, duration_ms=1200, suffix=" views"),
+            "choreography_probe": anim.choreography(
+                [{"name": "title", "duration_ms": 600,
+                  "rate": "rush_from"},
+                 {"name": "chart", "duration_ms": 1000,
+                  "rate": "slow_into"},
+                 {"name": "cta", "seconds": 0.8}],
+                lag_ratio=0.5),
+            "exports": ["remotion", "manim", "gif"],
+        },
     }
 
 

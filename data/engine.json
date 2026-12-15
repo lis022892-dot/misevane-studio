@@ -1,4 +1,343 @@
 {
+  "anim": {
+    "choreography_probe": {
+      "findings": [],
+      "fps": 30,
+      "lag_ratio": 0.5,
+      "mode": "sequence",
+      "steps": [
+        {
+          "duration_frames": 18,
+          "duration_ms": 600.0,
+          "end_ms": 600.0,
+          "name": "title",
+          "rate": "rush_from",
+          "start_frame": 0,
+          "start_ms": 0.0
+        },
+        {
+          "duration_frames": 30,
+          "duration_ms": 1000.0,
+          "end_ms": 1300.0,
+          "name": "chart",
+          "rate": "slow_into",
+          "start_frame": 9,
+          "start_ms": 300.0
+        },
+        {
+          "duration_frames": 24,
+          "duration_ms": 800.0,
+          "end_ms": 1600.0,
+          "name": "cta",
+          "rate": "smooth",
+          "start_frame": 24,
+          "start_ms": 800.0
+        }
+      ],
+      "total_frames": 48,
+      "total_ms": 1600.0
+    },
+    "counter_probe": {
+      "duration_ms": 1200,
+      "end": 188869,
+      "final_text": "188,869 views",
+      "findings": [],
+      "fps": 30,
+      "frames": [
+        {
+          "frame": 0,
+          "t_ms": 0,
+          "text": "0 views",
+          "value": 0.0
+        },
+        {
+          "frame": 1,
+          "t_ms": 33,
+          "text": "15,306 views",
+          "value": 15305.934692
+        },
+        {
+          "frame": 2,
+          "t_ms": 67,
+          "text": "29,762 views",
+          "value": 29761.764575
+        },
+        {
+          "frame": 3,
+          "t_ms": 100,
+          "text": "43,392 views",
+          "value": 43391.778356
+        },
+        {
+          "frame": 4,
+          "t_ms": 133,
+          "text": "56,220 views",
+          "value": 56220.264746
+        },
+        {
+          "frame": 5,
+          "t_ms": 167,
+          "text": "68,272 views",
+          "value": 68271.512453
+        },
+        {
+          "frame": 6,
+          "t_ms": 200,
+          "text": "79,570 views",
+          "value": 79569.810185
+        },
+        {
+          "frame": 7,
+          "t_ms": 233,
+          "text": "90,139 views",
+          "value": 90139.446652
+        },
+        {
+          "frame": 8,
+          "t_ms": 267,
+          "text": "100,005 views",
+          "value": 100004.710562
+        },
+        {
+          "frame": 9,
+          "t_ms": 300,
+          "text": "109,190 views",
+          "value": 109189.890625
+        },
+        {
+          "frame": 10,
+          "t_ms": 333,
+          "text": "117,719 views",
+          "value": 117719.275549
+        },
+        {
+          "frame": 11,
+          "t_ms": 367,
+          "text": "125,617 views",
+          "value": 125617.154042
+        },
+        {
+          "frame": 12,
+          "t_ms": 400,
+          "text": "132,908 views",
+          "value": 132907.814815
+        },
+        {
+          "frame": 13,
+          "t_ms": 433,
+          "text": "139,616 views",
+          "value": 139615.546575
+        },
+        {
+          "frame": 14,
+          "t_ms": 467,
+          "text": "145,765 views",
+          "value": 145764.638032
+        },
+        {
+          "frame": 15,
+          "t_ms": 500,
+          "text": "151,379 views",
+          "value": 151379.377894
+        },
+        {
+          "frame": 16,
+          "t_ms": 533,
+          "text": "156,484 views",
+          "value": 156484.05487
+        },
+        {
+          "frame": 17,
+          "t_ms": 567,
+          "text": "161,103 views",
+          "value": 161102.957669
+        },
+        {
+          "frame": 18,
+          "t_ms": 600,
+          "text": "165,260 views",
+          "value": 165260.375
+        },
+        {
+          "frame": 19,
+          "t_ms": 633,
+          "text": "168,981 views",
+          "value": 168980.595572
+        },
+        {
+          "frame": 20,
+          "t_ms": 667,
+          "text": "172,288 views",
+          "value": 172287.908093
+        },
+        {
+          "frame": 21,
+          "t_ms": 700,
+          "text": "175,207 views",
+          "value": 175206.601273
+        },
+        {
+          "frame": 22,
+          "t_ms": 733,
+          "text": "177,761 views",
+          "value": 177760.96382
+        },
+        {
+          "frame": 23,
+          "t_ms": 767,
+          "text": "179,975 views",
+          "value": 179975.284444
+        },
+        {
+          "frame": 24,
+          "t_ms": 800,
+          "text": "181,874 views",
+          "value": 181873.851852
+        },
+        {
+          "frame": 25,
+          "t_ms": 833,
+          "text": "183,481 views",
+          "value": 183480.954754
+        },
+        {
+          "frame": 26,
+          "t_ms": 867,
+          "text": "184,821 views",
+          "value": 184820.881859
+        },
+        {
+          "frame": 27,
+          "t_ms": 900,
+          "text": "185,918 views",
+          "value": 185917.921875
+        },
+        {
+          "frame": 28,
+          "t_ms": 933,
+          "text": "186,796 views",
+          "value": 186796.363512
+        },
+        {
+          "frame": 29,
+          "t_ms": 967,
+          "text": "187,480 views",
+          "value": 187480.495478
+        },
+        {
+          "frame": 30,
+          "t_ms": 1000,
+          "text": "187,995 views",
+          "value": 187994.606481
+        },
+        {
+          "frame": 31,
+          "t_ms": 1033,
+          "text": "188,363 views",
+          "value": 188362.985232
+        },
+        {
+          "frame": 32,
+          "t_ms": 1067,
+          "text": "188,610 views",
+          "value": 188609.920439
+        },
+        {
+          "frame": 33,
+          "t_ms": 1100,
+          "text": "188,760 views",
+          "value": 188759.70081
+        },
+        {
+          "frame": 34,
+          "t_ms": 1133,
+          "text": "188,837 views",
+          "value": 188836.615055
+        },
+        {
+          "frame": 35,
+          "t_ms": 1167,
+          "text": "188,865 views",
+          "value": 188864.951882
+        },
+        {
+          "frame": 36,
+          "t_ms": 1200,
+          "text": "188,869 views",
+          "value": 188869.0
+        }
+      ],
+      "rate": "slow_into",
+      "start": 0
+    },
+    "exports": [
+      "remotion",
+      "manim",
+      "gif"
+    ],
+    "rates": [
+      {
+        "manim": "double_smooth",
+        "name": "double_smooth",
+        "returns_to_start": false,
+        "use": "extra-soft both ends; premium fades, slow reveals"
+      },
+      {
+        "manim": "exponential_decay",
+        "name": "exponential_decay",
+        "returns_to_start": false,
+        "use": "fast approach, long tail; inertia and damping settles"
+      },
+      {
+        "manim": "linear",
+        "name": "linear",
+        "returns_to_start": false,
+        "use": "constant speed; mechanical moves, progress bars"
+      },
+      {
+        "manim": "rush_from",
+        "name": "rush_from",
+        "returns_to_start": false,
+        "use": "fast start, gentle landing; entrances that settle"
+      },
+      {
+        "manim": "rush_into",
+        "name": "rush_into",
+        "returns_to_start": false,
+        "use": "slow start, fast finish; exits, launches, whip-outs"
+      },
+      {
+        "manim": "slow_into",
+        "name": "slow_into",
+        "returns_to_start": false,
+        "use": "strong ease-out; counters and bars arriving at a value"
+      },
+      {
+        "manim": "smooth",
+        "name": "smooth",
+        "returns_to_start": false,
+        "use": "default in/out; most entrances and transforms"
+      },
+      {
+        "manim": "there_and_back",
+        "name": "there_and_back",
+        "returns_to_start": true,
+        "use": "go and return; pulses, highlights, emphasis beats"
+      },
+      {
+        "manim": "there_and_back_with_pause",
+        "name": "there_and_back_with_pause",
+        "returns_to_start": true,
+        "use": "go, hold, return; callouts that must be read"
+      },
+      {
+        "manim": "wiggle",
+        "name": "wiggle",
+        "returns_to_start": true,
+        "use": "decaying oscillation around rest; rotation nudges"
+      }
+    ]
+  },
   "board": {
     "base_restrictions": [
       "no interpenetration or clipping through objects",
@@ -6158,10 +6497,10 @@
     ]
   },
   "source": {
-    "commit": "6a20b9c646f3dccecb896d01f03428b47c901d2c",
+    "commit": "9f0447128586177ce6a72868e2b6dbccd0ad9cdc",
     "generated_by": "tools/build_data.py (imports the PromptForge package)",
     "repo": "lis022892-dot/promptforge-ai",
-    "version": "2.7.0"
+    "version": "2.8.0"
   },
   "techniques": [
     {

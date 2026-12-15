@@ -867,7 +867,13 @@ async function genTests() {
   ok(!stPlain.includes("narrative"), "share text without narrative score unchanged");
 
   // Engine data is v2.6.0 with the narrative payload (32 genres)
-  ok(E.source.version === "2.7.0", "engine data source is v2.7.0");
+  ok(E.source.version === "2.8.0", "engine data source is v2.8.0");
+  ok(E.anim && E.anim.rates.length === 10,
+    "anim layer exports 10 rate functions");
+  ok(E.anim.counter_probe.final_text === "188,869 views",
+    "anim counter probe lands exactly on the claimed value");
+  ok(E.anim.choreography_probe.total_ms === 1600,
+    "anim choreography probe lag_ratio math");
 
   // v2.4 realism layer: packs exported, JS/Python parity on probes
   ok(E.realism && Object.keys(E.realism.packs).length === 8,
