@@ -178,7 +178,7 @@
 
   applyChrome();
   $("count").textContent = state.lang === "zh" ? "加载中…" : "Loading…";
-  fetch("../data/prompts.json").then(function (r) {
+  fetch("../data/prompts.json?v=20261215b").then(function (r) {
     if (!r.ok) throw new Error("HTTP " + r.status);
     return r.json();
   }).then(function (data) {
