@@ -1,0 +1,52 @@
+/* Prompt library page — reads the same tokens as ../style.css,
+   both themes (simple / vivid) come from the shared sheet. */
+.kicker,h1,.sub,.ctarow{animation:none}
+.plibbar{display:flex;flex-wrap:wrap;gap:var(--s3);align-items:center;margin:var(--s6) 0 var(--s3)}
+.plibtopics{display:flex;flex-wrap:wrap;gap:8px;flex:1 1 auto}
+.plibtopic{background:var(--panel);border:1px solid var(--line);color:var(--ink-2);border-radius:999px;
+  padding:7px 14px;cursor:pointer;font-size:13.5px;font-family:var(--sans);
+  transition:border-color .18s var(--ease),color .18s var(--ease),transform .15s var(--ease)}
+.plibtopic:hover{border-color:var(--ember);color:var(--ink)}
+.plibtopic:active{transform:scale(.96)}
+.plibtopic.on{background:linear-gradient(140deg,var(--ember),var(--ember-2));color:var(--ember-ink);border-color:transparent;font-weight:700}
+.plibtopic .n{opacity:.75;font-variant-numeric:tabular-nums;margin-left:4px}
+.plibsearch{background:var(--panel);border:1px solid var(--line);color:var(--ink);border-radius:999px;
+  padding:8px 16px;font-size:14px;font-family:var(--sans);min-width:200px;flex:0 1 260px}
+.plibsearch:focus-visible,.plibtopic:focus-visible,.plibcopy:focus-visible,.pliblang:focus-visible{outline:2px solid var(--ember);outline-offset:2px}
+.plibcount{color:var(--ink-3);font-size:13px;margin:0 0 var(--s4);font-variant-numeric:tabular-nums}
+.plibgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:var(--s4)}
+@media(max-width:640px){.plibgrid{grid-template-columns:1fr}.plibsearch{flex:1 1 100%}}
+.plibcard{background:linear-gradient(160deg,var(--panel-2),var(--panel));border:1px solid var(--line);
+  border-radius:var(--r-l);overflow:hidden;display:flex;flex-direction:column}
+.plibmedia{position:relative;background:var(--panel-3)}
+.plibmedia img,.plibmedia video{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;
+  box-shadow:inset 0 0 0 1px oklch(1 0 0 / .1)}
+.plibmedia.vert img,.plibmedia.vert video{aspect-ratio:4/5;object-position:top}
+.plibplay{position:absolute;right:10px;bottom:10px;background:oklch(0.15 0.01 262 / .72);color:var(--ink);
+  border:1px solid var(--line-2);border-radius:999px;padding:5px 12px;font-size:12.5px;cursor:pointer;font-family:var(--sans)}
+.plibplay:active{transform:scale(.96)}
+.plibbody{padding:var(--s4);display:flex;flex-direction:column;gap:10px;flex:1}
+.plibbody h3{margin:0;font-size:17px;line-height:1.35;letter-spacing:-.01em;text-wrap:balance}
+.plibmeta{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.plibbadge{font-size:11.5px;font-weight:700;border-radius:999px;padding:2px 9px;border:1px solid var(--line-2);color:var(--ink-2)}
+.plibbadge.origin-original{color:var(--good);border-color:oklch(0.8 0.145 158 / .45)}
+.plibbadge.origin-reproduction{color:var(--warn);border-color:oklch(0.82 0.13 82 / .45)}
+.plibtag{font-size:12px;color:var(--ink-3);background:var(--panel-3);border-radius:999px;padding:2px 9px}
+.plibprompt{background:var(--bg-2);border:1px solid var(--line);border-radius:var(--r-m);
+  padding:12px 14px;font-size:13.5px;line-height:1.65;color:var(--ink-2);white-space:pre-wrap;
+  word-break:break-word;max-height:168px;overflow:auto;text-wrap:pretty}
+.plibrow{display:flex;gap:8px;align-items:center;margin-top:auto}
+.plibcopy{flex:1;background:linear-gradient(140deg,var(--ember),var(--ember-2));color:var(--ember-ink);
+  border:0;border-radius:999px;padding:9px 16px;font-weight:750;font-size:14px;cursor:pointer;font-family:var(--sans);
+  transition:transform .15s var(--ease)}
+.plibcopy:active{transform:scale(.96)}
+.plibcopy.done{background:var(--good)}
+.pliblang{background:var(--panel-3);border:1px solid var(--line);color:var(--ink-2);border-radius:999px;
+  padding:9px 14px;font-size:13px;cursor:pointer;font-family:var(--sans)}
+.pliblang:active{transform:scale(.96)}
+.plibsrc{font-size:12px;color:var(--ink-3);line-height:1.55;margin:0}
+.plibmore{text-align:center;margin:var(--s6) 0}
+.plibempty{color:var(--ink-3);text-align:center;padding:var(--s7) 0}
+.plibfoot{margin-top:var(--s8);border-top:1px solid var(--line);padding-top:var(--s5);color:var(--ink-3);font-size:13px}
+@media (hover:none){.plibtopic:hover{border-color:var(--line);color:var(--ink-2)}.plibtopic.on:hover{color:var(--ember-ink)}}
+@media (prefers-reduced-motion:reduce){.plibtopic,.plibcopy,.pliblang{transition:none}}

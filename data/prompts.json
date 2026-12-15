@@ -1,0 +1,337 @@
+{
+ "note": "PromptForge 提示词库：全部条目来自自家实跑成片。origin=original 为实跑原文；origin=reproduction 为按成片反推的可复现版（原稿未留存，不冒充原稿）。",
+ "prompts": [
+  {
+   "cover": "../assets/showcase/closeup-selfie.jpg",
+   "duration": 10,
+   "kind": "video",
+   "origin": "original",
+   "promptEn": "vertical front-camera selfie video of a young adult woman with straight bangs and long straight hair in a white ribbed deep-U tee against a white wall: she starts at upper-body framing swaying her weight side to side with the phone held low, suddenly lifts the phone into an extreme face close-up (eyes, nose tip, coral-pink lips filling the frame, shy-to-teasing expression, lip press, gaze locked on lens, slight head tilt and blink), drops back to chest-up framing to brush her hair and turn her head, then lifts the phone close again with one extreme lower-face lip close-up; Douyin beauty-filter phone realism, soft brightened skin with micro-flaws only (clean fine texture, one faint small mole, no heavy freckles or redness, no plastic smoothing), fine grain in the shadows, motion smear and brief focus loss while lifting and lowering, focus breathing, exposure and white-balance drift, denoising smear and platform compression, handheld shake, no text, no watermark",
+   "promptZh": "竖屏前置自拍：齐刘海长直发年轻女生穿白短袖罗纹深U领、白墙背景，开场上半身左右摆动重心、手机放低，突然拿起镜头怼脸（眼睛鼻尖粉珊瑚唇充满画面，娇羞与撩人之间切换，抿嘴锁镜头轻歪头轻眨眼），再放下退回胸以上拨发侧头，下一拍又猛地拿起怼脸，穿插一次极近下半脸嘴唇特写；抖音美颜滤镜真实手机前置感，皮肤微瑕（干净细腻只留一颗淡小痣，不满脸雀斑泛红、不塑料磨皮），暗部细颗粒，拿起放下怼脸拨发时动态拖影与暂失焦，对焦呼吸、曝光白平衡浮动、降噪涂抹、平台压缩块，手持晃动，禁止文字水印",
+   "ratio": "9:16",
+   "slug": "closeup-selfie-micro-flaw",
+   "source": "PromptForge 实跑成片（Studio 展示柜 closeup-selfie，10.027s · 720×1280）",
+   "tagsEn": [
+    "Selfie",
+    "Face close-up",
+    "Micro-flaw skin",
+    "Handheld"
+   ],
+   "tagsZh": [
+    "自拍",
+    "怼脸特写",
+    "微瑕皮肤",
+    "手持晃动"
+   ],
+   "titleEn": "Front-Camera Close-Up Selfie — micro-flaw realism",
+   "titleZh": "前置怼脸自拍 — 微瑕真实感",
+   "topic": "selfie-vlog",
+   "video": "../assets/showcase/closeup-selfie.mp4"
+  },
+  {
+   "cover": "../assets/showcase/window-girl.jpg",
+   "duration": 10,
+   "kind": "video",
+   "origin": "original",
+   "promptEn": "photorealistic handheld smartphone video, 9:16 vertical, soft natural daylight: a young adult East Asian woman with straight bangs and long straight dark brown hair, youthful soft round features, barely-there makeup, cream camisole top, sitting in front of sheer white curtains; start from a face close-up and smoothly pull back to a waist-up medium shot, gentle breeze sways the curtains and lifts a few fine hair strands, she blinks naturally, glances toward the soft window light, then looks back into the camera with a subtle genuine warm smile and tucks a stray strand behind her ear; micro-flaw skin only (clean fine texture, natural light and shadow, no moles, no freckles, no plastic smoothing), subtle handheld breathing and micro-sway, soft daylight highlights, no beauty filter, no slow motion, quiet indoor room tone with faint breeze, no music, no dialogue. Method: generate the casting still first to lock a youthful face, then image-to-video; no-bangs waves and heavy makeup read mature, and writing 'natural skin texture' alone makes models pile on freckles and redness",
+   "promptZh": "逼真手持手机视频，9:16 竖屏，柔和自然日光：齐刘海长直深棕发年轻女生，清纯显小、脸部线条柔和圆润、几乎素颜淡妆，奶油色吊带上衣，坐在白色薄纱窗帘前；镜头从特写平稳后拉至腰部以上中景，微风吹动纱帘和几缕碎发，她自然眨眼、望向窗外柔光，再转回镜头淡淡温暖微笑、把散发别到耳后；皮肤只留微瑕（干净细腻、自然光影明暗，没有痣和雀斑、不塑料磨皮），轻微手持呼吸感与微幅晃动，柔和日光高光，无美颜滤镜感，无慢动作，安静室内环境音伴微弱风声，无音乐无对白。做法：先出定妆图锁定年轻长相再图生视频；无刘海大波浪加浓妆显成熟，只写「自然皮肤质感」会诱发模型堆雀斑泛红",
+   "ratio": "9:16",
+   "slug": "window-curtains-casting-lock",
+   "source": "PromptForge 实跑成片（Studio 展示柜 window-girl，10.027s · 704×1248）；先出定妆图锁脸再图生视频",
+   "tagsEn": [
+    "Youthful look",
+    "Casting lock",
+    "Image-to-video",
+    "Daylight"
+   ],
+   "tagsZh": [
+    "清纯显小",
+    "定妆锁脸",
+    "图生视频",
+    "自然日光"
+   ],
+   "titleEn": "Window Sheer Curtains — casting lock + micro-flaw skin",
+   "titleZh": "窗边纱帘 — 定妆锁脸 + 微瑕皮肤",
+   "topic": "selfie-vlog",
+   "video": "../assets/showcase/window-girl.mp4"
+  },
+  {
+   "cover": "../assets/showcase/watersleeve.jpg",
+   "duration": 15,
+   "kind": "video",
+   "origin": "reproduction",
+   "promptEn": "Chinese classical dance solo with long water sleeves, vertical 9:16: a young female dancer in a pale gradient water-sleeve costume with a traditional bun and hairpins, on a minimal rice-paper-toned stage, soft side backlight tracing the sleeve edges; movement strictly synced to the music beat — shoulders sink and wrists lift on the pickup, sleeves throw a full arc on each accent then fall back with natural rebound, cloud hands, turn and final pose landing on strong beats, fabric showing real air resistance and inertial lag with continuously evolving folds; locked medium full-body shot, same angle and framing throughout, no jump cuts, living breath and expressive eyes, closing on one beauty close-up; no spliced-audio feel, no angle jumps, no extra fingers, no text, no watermark",
+   "promptZh": "中国古典舞水袖独舞，竖屏 9:16，年轻女舞者身着浅色渐变水袖舞衣、发髻步摇，宣纸色极简舞台、柔和侧逆光勾出袖缘轮廓；动作与音乐节拍严格同步：起势沉肩提腕，长袖随重音甩出完整弧线后自然垂落回弹，云手、转身、亮相依次落在强拍上，袖体飘动带真实空气阻力与惯性滞后，衣料褶皱随动作连续变化；镜头固定中景全身、同视角同景别一镜到底不跳切，人物呼吸与眼神带戏，面部精美特写收尾一镜；禁止双段音频拼接感、禁止视角跳变、禁止多余手指、禁止文字水印",
+   "ratio": "9:16",
+   "slug": "watersleeve-beat-sync",
+   "source": "PromptForge 实跑成片 v2（48fps 插帧、单源声床、同视角续拍 + xfade，接缝帧差 2.0× 中位数，−14.00 LUFS）；原稿未留存，此为按成片反推的复现版",
+   "tagsEn": [
+    "Classical dance",
+    "Water sleeves",
+    "Beat sync",
+    "Same-angle continuation"
+   ],
+   "tagsZh": [
+    "古典舞",
+    "水袖",
+    "节拍同步",
+    "同视角续拍"
+   ],
+   "titleEn": "Chinese Classical Dance, Water Sleeves — beat-synced",
+   "titleZh": "中国古典舞水袖 — 节拍同步",
+   "topic": "dance",
+   "video": "../assets/showcase/watersleeve.mp4"
+  },
+  {
+   "cover": "../assets/showcase/dance-elegant.jpg",
+   "duration": 19,
+   "kind": "video",
+   "origin": "reproduction",
+   "promptEn": "an elegant woman dancing ballet-modern in a sunlit studio, 16:9: floor-to-ceiling windows with side light, reflections on the wood floor, fine dust in the air; slow expansive movement — arabesque opening, arms extending like water, skirt and hair lagging with inertia through the turn, breath and micro shoulder movement throughout; two generated segments joined mid-gesture (0.3–0.5s after the arm reaches its peak) with continuous pose and velocity, no jump; closing push-in to a beauty close-up with clear catchlights; no static posed feel, no limb distortion, no text, no watermark",
+   "promptZh": "阳光舞蹈室里一位优雅的舞者跳芭蕾现代舞，横屏 16:9，大落地窗侧光、木地板反光、空气中细尘可见；动作缓慢舒展：阿拉贝斯克起势，手臂如水波延展，转身时裙摆与发丝带惯性滞后，呼吸与肩颈微动全程在线；两段生成在动作中途（手臂挥至最高点后 0.3–0.5 秒）拼接，姿态与速度连续无跳变；结尾推近至面部精美特写，眼神光清晰；禁止静态摆拍感、禁止肢体变形、禁止文字水印",
+   "ratio": "16:9",
+   "slug": "elegant-dance-two-segments",
+   "source": "PromptForge 实跑成片（18.9s 双段、动作中途切点姿态连续、−15.18 LUFS）；原始输入仅一句方向，此为可复现展开版",
+   "tagsEn": [
+    "Ballet-modern",
+    "Mid-gesture cut",
+    "Pose continuity"
+   ],
+   "tagsZh": [
+    "芭蕾现代",
+    "动作中途切点",
+    "姿态连续"
+   ],
+   "titleEn": "Elegant Dance — two segments, one gesture",
+   "titleZh": "优雅之舞 — 两段一势",
+   "topic": "dance",
+   "video": "../assets/showcase/dance-elegant.mp4"
+  },
+  {
+   "cover": "../assets/showcase/golden-hour-seaside.jpg",
+   "duration": 20,
+   "kind": "video",
+   "origin": "reproduction",
+   "promptEn": "a boy rides a bicycle carrying a girl along the sea at golden hour, golden backlight and glittering water, her skirt and long hair lifted by the sea breeze, camera tracking in parallel profile at medium shot, pedalling with real weight and cadence; cut at the 50% point of the action (midway through her turning back to smile) with a J-cut sound bridge bringing in cafe ambience first; second segment at a cafe table in slanted morning light, their hands slowly approach across the tabletop, almost touch, then stop, eyes darting away with a smile; skin tone stable throughout, makeup clean and intact, no plastic smoothing, no text, no watermark",
+   "promptZh": "男孩骑车载着女孩沿海边走，黄昏时分，金色逆光、海面碎金、女孩裙摆与长发被海风吹起，镜头侧面平行跟拍保持两人中景，骑行动作带真实重量与踏频；切点落在动作 50% 处（女孩回头笑到一半），J-cut 声桥先入咖啡厅环境音；第二段咖啡桌边两人相对而坐，晨光斜切桌面，两人的手在桌上慢慢靠近、差一点碰到又停住，眼神躲闪带笑意；肤色全程稳定、妆面干净完整，禁止塑料磨皮、禁止文字水印",
+   "ratio": "16:9",
+   "slug": "golden-hour-seaside-bike",
+   "source": "PromptForge 实跑成片（20.000s、接缝偏差 0 帧、−14.24 LUFS）；原始输入仅一句方向，此为可复现展开版",
+   "tagsEn": [
+    "Youth romance",
+    "50% action cut",
+    "J-cut sound bridge"
+   ],
+   "tagsZh": [
+    "青春爱情",
+    "50% 动作切点",
+    "J-cut 声桥"
+   ],
+   "titleEn": "Golden-Hour Seaside — a 20s two-segment film",
+   "titleZh": "黄昏海边 — 20 秒双段成片",
+   "topic": "cinematic",
+   "video": "../assets/showcase/golden-hour-seaside.mp4"
+  },
+  {
+   "cover": "../assets/showcase/cafe-morning.jpg",
+   "duration": 11,
+   "kind": "video",
+   "origin": "reproduction",
+   "promptEn": "cafe morning-light dialogue short, 16:9: a young woman by the window, morning sun through blinds striping the tabletop and one side of her face; she lifts her coffee cup, takes a small sip, sets it down with a soft ceramic clink, then looks up across the table and speaks her line in English with a young clear voice, lip movement strictly synced to the speech; she ends with a pressed-lip smile, fingertip idly tracing the cup wall; steam rising in the blurred background, low room tone; clean fine skin with natural light-and-shadow sheen, real stray hairs and fabric creases; non-speakers keep mouths closed, no text, no watermark",
+   "promptZh": "咖啡厅晨光对白短片，横屏 16:9：年轻女生坐在靠窗位置，晨光透过百叶在桌面与脸侧打出条纹光影，她端起咖啡杯轻啜一口，放下时杯底与碟子轻碰出声，随后抬眼看向对面轻声说出台词（英文，年轻清亮声线，口型与语音严格同步），说完抿嘴一笑、指尖无意识摩挲杯壁；背景虚化中咖啡机蒸汽缓缓升起，环境音低噪；皮肤干净细腻带自然光泽明暗，碎发与衣料褶皱真实，禁止非说话者张嘴、禁止文字水印",
+   "ratio": "16:9",
+   "slug": "cafe-morning-dialogue",
+   "source": "PromptForge 实跑成片（11.21s · 1248×704）；对白走原生同步语音逐镜生成，此为可复现展开版",
+   "tagsEn": [
+    "Dialogue",
+    "Native sync speech",
+    "Morning light"
+   ],
+   "tagsZh": [
+    "对白片",
+    "原生同步语音",
+    "晨光"
+   ],
+   "titleEn": "Cafe Morning Light — dialogue short",
+   "titleZh": "咖啡厅晨光对白短片",
+   "topic": "cinematic",
+   "video": "../assets/showcase/cafe-morning.mp4"
+  },
+  {
+   "cover": "../assets/showcase/mug-table.jpg",
+   "duration": 14,
+   "kind": "video",
+   "origin": "reproduction",
+   "promptEn": "two people sit across a small cafe table talking in morning window light, a red mug fixed on the table corner between them, handle always toward her, never touched by anyone; three-shot structure — two-shot establishing the axis, her close-up speaking with eyeline to frame right, his close-up listening with eyeline to frame left; 180° axis never crossed, eyeline height and direction matching exactly; mug position, handle direction and tabletop light identical in every shot, wardrobe and hair unchanged across cuts; no prop drift, no axis crossing, no text, no watermark",
+   "promptZh": "两个人坐在小咖啡桌两侧聊天，晨光从窗边进来，一只红杯子固定在两人之间的桌角、把手始终朝向女生，全程没人碰它；三镜结构：双人中景建立轴线 → 女生近景说话眼线看画右 → 男生近景倾听眼线看画左，180° 轴线不破、眼线高度与方向严格对应；每镜杯子位置、把手朝向、桌面光影完全一致，人物服装发型跨镜不变；禁止道具漂移、禁止越轴、禁止文字水印",
+   "ratio": "16:9",
+   "slug": "fixed-mug-three-shots",
+   "source": "PromptForge 实跑成片（13.6s 三镜、接缝偏差 ≤2 帧、杯子从未移动）；原始输入仅一句方向，此为可复现展开版",
+   "tagsEn": [
+    "Prop state chain",
+    "180° axis",
+    "3-shot continuity"
+   ],
+   "tagsZh": [
+    "道具状态链",
+    "180° 轴线",
+    "三镜连续性"
+   ],
+   "titleEn": "The Fixed Mug — eyelines & props across 3 shots",
+   "titleZh": "固定杯子 — 三镜眼线与道具连续性",
+   "topic": "cinematic",
+   "video": "../assets/showcase/mug-table.mp4"
+  },
+  {
+   "cover": "../assets/showcase/tibetan-girl.jpg",
+   "duration": 15,
+   "kind": "video",
+   "origin": "reproduction",
+   "promptEn": "observational documentary, vertical 9:16: a Tibetan girl field recordist (twin braids, deep-red robe, striped pangden apron, turquoise accents) writes in a worn notebook inside a stone house, cold snow-mountain light through the window against warm interior light; she pauses, reaches out and turns the recorder dial, its red light glowing, then closes the notebook, stands and leaves frame; the camera holds on the empty desk and the red lamp to end; zero dialogue — only pen scratch, dial clicks and distant wind; identity strictly locked across segments: head turns, looking down, hand passing the face, no face drift, no wardrobe change; no captions, no text, no watermark",
+   "promptZh": "观察式纪录片，竖屏 9:16：西藏女孩田野录音师（双辫、深红藏袍、条纹邦典、绿松石配饰）在石屋内伏案写一本旧笔记本，窗外雪山冷光与屋内暖光对照；她停笔、伸手拧动录音机旋钮，红灯亮起，随后合上本子起身离场，镜头停在空桌与那盏红灯上收尾；全程零对白，只有笔尖摩擦、旋钮咔哒与远处风声；人物身份跨段严格锁定：转头、低头、手从脸前经过都不崩脸不变装；禁止字幕文字、禁止水印",
+   "ratio": "9:16",
+   "slug": "tibetan-field-recordist",
+   "source": "PromptForge 实跑成片（15.000s · 720×1280、接缝偏差 0 帧、转头手过脸不崩脸；抖音 AI短片合集第 1 集）；此为可复现展开版",
+   "tagsEn": [
+    "Observational documentary",
+    "Identity lock",
+    "No dialogue"
+   ],
+   "tagsZh": [
+    "观察式纪录片",
+    "身份锁",
+    "零对白"
+   ],
+   "titleEn": "Tibetan Field Recordist — @C01 identity lock",
+   "titleZh": "西藏田野录音师 — @C01 身份锁",
+   "topic": "documentary",
+   "video": "../assets/showcase/tibetan-girl.mp4"
+  },
+  {
+   "cover": "../assets/showcase/tibetan-pov.jpg",
+   "duration": 15,
+   "kind": "video",
+   "origin": "reproduction",
+   "promptEn": "first-person POV, vertical 9:16: standing on a Tibetan plateau viewpoint at dawn, camera drifting in a slow lateral pan as the first sunlight ignites the snow summit gold, the gold spreading down from the peak, a sea of clouds churning below, prayer flags fluttering at the frame edge; foreground rocks and dry grass with real depth of field, thin mist glowing at the warm-cold boundary; no people in frame, only breath-like handheld float and distant wind; restrained low-saturation grade, no overdone HDR, no text, no watermark",
+   "promptZh": "第一人称 POV，竖屏 9:16：清晨站在西藏高原观景台，镜头缓慢横移漂移，远处雪山峰顶被第一缕阳光点燃成金色，金色从峰尖向下漫延，山下云海翻涌、经幡在画面边缘被风吹动；前景岩石与枯草带真实景深，冷暖交界处薄雾透光；无人物出镜，只有呼吸般的轻微手持浮动与远处风声；色彩克制低饱和，禁止过度 HDR、禁止文字水印",
+   "ratio": "9:16",
+   "slug": "tibetan-golden-mountain-pov",
+   "source": "PromptForge 实跑成片（15.018s · 720×1280；抖音 2026-12-06 发布，X 置顶帖同源）；此为可复现展开版",
+   "tagsEn": [
+    "POV",
+    "Golden summit",
+    "Slow drift"
+   ],
+   "tagsZh": [
+    "POV",
+    "日照金山",
+    "慢漂移"
+   ],
+   "titleEn": "Tibet Golden Mountain — sunrise POV",
+   "titleZh": "西藏日照金山 POV",
+   "topic": "documentary",
+   "video": "../assets/showcase/tibetan-pov.mp4"
+  },
+  {
+   "cover": "../assets/showcase/seaside-anime.jpg",
+   "duration": 18,
+   "kind": "video",
+   "origin": "reproduction",
+   "promptEn": "anime: a boy rides a bicycle carrying a girl along the sea in Japan in summer, late afternoon, a glass wind chime tinkling on the handlebar, seagulls circling overhead, her long hair and skirt streaming in the sea breeze as she turns back smiling; cel shading with clean linework, watercolor-textured sky and sea reflections, pedalling cadence and wheel spokes mechanically correct; two segments joined into one continuous motion, ending on an 85mm beauty close-up of her face with full catchlights and hair highlights; no photoreal texture mixing in, no text, no watermark",
+   "promptZh": "动漫：男孩骑车载着女孩沿日本海边走，夏日午后，车把挂着玻璃风铃叮当作响，海鸥在头顶盘旋，女孩长发与裙摆在海风中飘动、回头笑；cel shading 平涂加清晰线条，背景水彩质感天空与海面反光，骑行踏频与轮辐转动机械正确；双段拼成一个连续动作，最后推近到她的脸部 85mm 精美特写收尾，眼神光与发丝高光完整；禁止真人质感混入、禁止文字水印",
+   "ratio": "16:9",
+   "slug": "seaside-anime-bike",
+   "source": "PromptForge 实跑成片（17.9s · 1920×1080、骑行机械逐帧核过）；原始输入仅一句方向，此为可复现展开版",
+   "tagsEn": [
+    "Anime",
+    "Cel shading",
+    "85mm close-up"
+   ],
+   "tagsZh": [
+    "动漫",
+    "cel shading",
+    "85mm 特写"
+   ],
+   "titleEn": "Seaside Bike — anime, beauty close-up finale",
+   "titleZh": "海边骑行 — 动漫版，特写收尾",
+   "topic": "anime",
+   "video": "../assets/showcase/seaside-anime.mp4"
+  },
+  {
+   "cover": "../assets/showcase/pose-spring.jpg",
+   "duration": 10,
+   "kind": "video",
+   "origin": "reproduction",
+   "promptEn": "medium full-body locked shot: a young woman with medium wolf-tail curls, clean makeup, skin tone stable throughout, wearing a green knit cardigan, a lace camisole, a mint pleated midi skirt and beige accessories (spring outfit, itemized); starting pose lying on her side, upper leg raised high holding her ankle (side profile, reference: full-body solo pose #P058, prone category), movement with real weight and inertia, head turn in physiological order — eyes move first, eyelids follow, head turns, shoulders carry, hair lags behind — still indoor air; clear key light, photorealistic portrait, 85mm shallow depth of field; about 10 seconds in one take, quiet held ending; negatives: extra fingers, face drift, skin-tone shift, readable text, watermark. Attach the pose-desk collage as a reference image when generating — text alone cannot carry the pose detail",
+   "promptZh": "中景全身锁定镜头：中长狼尾卷发年轻女生，妆面干净、肤色全程稳定，穿绿色针织开衫、蕾丝吊带衫、薄荷绿百褶中长半身裙、米色配饰（春季穿搭，逐件列明）；起始姿势为侧卧、上腿高抬握踝（侧面视角，参考全身单人・性感系 #P058 趴卧类），动作带真实重量与惯性，转头按生理顺序：眼神先动→眼睑跟随→头部转动→肩部带动→发丝滞后飘动，室内空气静止；清晰主光，真人级人像，85mm 浅景深；约 10 秒一镜到底，安静定格收尾；负面：多余手指、崩脸、肤色漂移、可读文字、水印。生成时附姿势台合成拼图作参考图，文本锁不住的姿势细节靠参考图",
+   "ratio": "16:9",
+   "slug": "pose-desk-side-lying-spring",
+   "source": "姿势参考台合成台导出（全身单人・性感系 #P058 趴卧 + SPR-0099 春季穿搭 + 中长狼尾卷发人像）实跑成片（10.000s · 1280×720）；此为按修复后导出格式重写的复现版，生成时请附合成台拼图作参考图",
+   "tagsEn": [
+    "Pose reference",
+    "Costume library",
+    "Portrait library",
+    "One take"
+   ],
+   "tagsZh": [
+    "姿势参考",
+    "服装库",
+    "人像库",
+    "一镜到底"
+   ],
+   "titleEn": "Pose Desk Export — side-lying spring outfit, one take",
+   "titleZh": "姿势台导出 — 侧卧握踝 · 春季穿搭",
+   "topic": "pose",
+   "video": "../assets/showcase/pose-spring.mp4"
+  }
+ ],
+ "topics": [
+  {
+   "labelEn": "Selfie Vlog",
+   "labelZh": "自拍 Vlog",
+   "slug": "selfie-vlog"
+  },
+  {
+   "labelEn": "Dance",
+   "labelZh": "舞蹈",
+   "slug": "dance"
+  },
+  {
+   "labelEn": "Cinematic",
+   "labelZh": "电影感",
+   "slug": "cinematic"
+  },
+  {
+   "labelEn": "Ancient Chinese",
+   "labelZh": "古风",
+   "slug": "ancient"
+  },
+  {
+   "labelEn": "Documentary & Landscape",
+   "labelZh": "纪录 · 风景",
+   "slug": "documentary"
+  },
+  {
+   "labelEn": "Anime",
+   "labelZh": "动漫",
+   "slug": "anime"
+  },
+  {
+   "labelEn": "Product Ad",
+   "labelZh": "产品广告",
+   "slug": "product"
+  },
+  {
+   "labelEn": "Pose Desk Export",
+   "labelZh": "姿势台导出",
+   "slug": "pose"
+  },
+  {
+   "labelEn": "History Explainer",
+   "labelZh": "历史科普",
+   "slug": "history"
+  }
+ ],
+ "updated": "2026-12-15",
+ "version": 1
+}
