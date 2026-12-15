@@ -83,56 +83,6 @@
    "video": "../assets/showcase/watersleeve.mp4"
   },
   {
-   "cover": "../assets/showcase/dance-elegant.jpg",
-   "duration": 19,
-   "kind": "video",
-   "origin": "reproduction",
-   "promptEn": "an elegant woman dancing ballet-modern in a sunlit studio, 16:9: floor-to-ceiling windows with side light, reflections on the wood floor, fine dust in the air; slow expansive movement — arabesque opening, arms extending like water, skirt and hair lagging with inertia through the turn, breath and micro shoulder movement throughout; two generated segments joined mid-gesture (0.3–0.5s after the arm reaches its peak) with continuous pose and velocity, no jump; closing push-in to a beauty close-up with clear catchlights; no static posed feel, no limb distortion, no text, no watermark",
-   "promptZh": "阳光舞蹈室里一位优雅的舞者跳芭蕾现代舞，横屏 16:9，大落地窗侧光、木地板反光、空气中细尘可见；动作缓慢舒展：阿拉贝斯克起势，手臂如水波延展，转身时裙摆与发丝带惯性滞后，呼吸与肩颈微动全程在线；两段生成在动作中途（手臂挥至最高点后 0.3–0.5 秒）拼接，姿态与速度连续无跳变；结尾推近至面部精美特写，眼神光清晰；禁止静态摆拍感、禁止肢体变形、禁止文字水印",
-   "ratio": "16:9",
-   "slug": "elegant-dance-two-segments",
-   "source": "PromptForge 实跑成片（18.9s 双段、动作中途切点姿态连续、−15.18 LUFS）；原始输入仅一句方向，此为可复现展开版",
-   "tagsEn": [
-    "Ballet-modern",
-    "Mid-gesture cut",
-    "Pose continuity"
-   ],
-   "tagsZh": [
-    "芭蕾现代",
-    "动作中途切点",
-    "姿态连续"
-   ],
-   "titleEn": "Elegant Dance — two segments, one gesture",
-   "titleZh": "优雅之舞 — 两段一势",
-   "topic": "dance",
-   "video": "../assets/showcase/dance-elegant.mp4"
-  },
-  {
-   "cover": "../assets/showcase/golden-hour-seaside.jpg",
-   "duration": 20,
-   "kind": "video",
-   "origin": "reproduction",
-   "promptEn": "a boy rides a bicycle carrying a girl along the sea at golden hour, golden backlight and glittering water, her skirt and long hair lifted by the sea breeze, camera tracking in parallel profile at medium shot, pedalling with real weight and cadence; cut at the 50% point of the action (midway through her turning back to smile) with a J-cut sound bridge bringing in cafe ambience first; second segment at a cafe table in slanted morning light, their hands slowly approach across the tabletop, almost touch, then stop, eyes darting away with a smile; skin tone stable throughout, makeup clean and intact, no plastic smoothing, no text, no watermark",
-   "promptZh": "男孩骑车载着女孩沿海边走，黄昏时分，金色逆光、海面碎金、女孩裙摆与长发被海风吹起，镜头侧面平行跟拍保持两人中景，骑行动作带真实重量与踏频；切点落在动作 50% 处（女孩回头笑到一半），J-cut 声桥先入咖啡厅环境音；第二段咖啡桌边两人相对而坐，晨光斜切桌面，两人的手在桌上慢慢靠近、差一点碰到又停住，眼神躲闪带笑意；肤色全程稳定、妆面干净完整，禁止塑料磨皮、禁止文字水印",
-   "ratio": "16:9",
-   "slug": "golden-hour-seaside-bike",
-   "source": "PromptForge 实跑成片（20.000s、接缝偏差 0 帧、−14.24 LUFS）；原始输入仅一句方向，此为可复现展开版",
-   "tagsEn": [
-    "Youth romance",
-    "50% action cut",
-    "J-cut sound bridge"
-   ],
-   "tagsZh": [
-    "青春爱情",
-    "50% 动作切点",
-    "J-cut 声桥"
-   ],
-   "titleEn": "Golden-Hour Seaside — a 20s two-segment film",
-   "titleZh": "黄昏海边 — 20 秒双段成片",
-   "topic": "cinematic",
-   "video": "../assets/showcase/golden-hour-seaside.mp4"
-  },
-  {
    "cover": "../assets/showcase/cafe-morning.jpg",
    "duration": 11,
    "kind": "video",
