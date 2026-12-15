@@ -33,7 +33,7 @@ PROMPTFORGE_REPO = PROMPTFORGE_SRC.parent
 sys.path.insert(0, str(PROMPTFORGE_SRC))
 
 import promptforge  # noqa: E402
-from promptforge import cameramoves, casebook, cinematic, core, dialects, motion, narrative, realism, shotcard, shotspec, techniques  # noqa: E402
+from promptforge import cameramoves, casebook, cinematic, core, dialects, motion, narrative, portrait, realism, shotcard, shotspec, techniques  # noqa: E402
 
 # ---------------------------------------------------------------------------
 # Site-owned track layer: 12 user-facing tracks over the 32 genres
@@ -866,6 +866,31 @@ def build() -> dict:
         "shelf": shelf,
         "motion_design": motion_design,
         "realism": realism_data,
+        # Portrait layer (v2.7): locked-face anti-face-swap block,
+        # blink schedule, expression plans, camera flaw packs and
+        # dynamic negatives — package wording, never retyped.
+        "portrait": {
+            "lock_sentence": portrait.LOCK_SENTENCE,
+            "blink_schedule_10s": portrait.blink_schedule(10.0),
+            "micro_motion_block": portrait.micro_motion_block(10.0),
+            "safe_turn": {pose: portrait.safe_turn(pose) for pose in
+                          ("front", "three_quarter_left",
+                           "three_quarter_right")},
+            "expressions": {
+                name: portrait.expression_plan(name)
+                for name in ("restrained_amusement", "hurt_held_back",
+                             "disappointment", "restrained_anger",
+                             "alarm", "contempt", "numbness",
+                             "heart_moved")},
+            "camera_flaws": {
+                device: portrait.camera_flaw_block(device)
+                for device in ("phone", "dv", "vhs", "super8",
+                               "cctv", "clean")},
+            "negatives_base": portrait.portrait_negatives(),
+            "probe_block": portrait.portrait_block(
+                pose="three_quarter_left", device="phone",
+                emotion="heart_moved"),
+        },
         "shotspec": shotspec_data,
     }
 

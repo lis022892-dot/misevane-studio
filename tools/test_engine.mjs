@@ -867,7 +867,7 @@ async function genTests() {
   ok(!stPlain.includes("narrative"), "share text without narrative score unchanged");
 
   // Engine data is v2.6.0 with the narrative payload (32 genres)
-  ok(E.source.version === "2.6.0", "engine data source is v2.6.0");
+  ok(E.source.version === "2.7.0", "engine data source is v2.7.0");
 
   // v2.4 realism layer: packs exported, JS/Python parity on probes
   ok(E.realism && Object.keys(E.realism.packs).length === 8,
