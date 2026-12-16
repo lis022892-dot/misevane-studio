@@ -83,7 +83,7 @@
       '<div class="plibbody"><h3>' + esc(zh ? p.titleZh : p.titleEn) + "</h3>" +
       '<div class="plibmeta"><span class="plibbadge origin-' + esc(p.origin) + '">' +
         esc(p.origin === "original" ? t("original") : t("reproduction")) + "</span>" +
-        '<span class="plibbadge">' + esc(p.ratio) + " · " + esc(p.duration) + esc(t("sec")) + "</span>" +
+        '<span class="plibbadge">' + esc(p.ratio) + (p.kind === "image" ? "" : " · " + esc(p.duration) + esc(t("sec"))) + "</span>" +
         tags + "</div>" +
       '<div class="plibprompt">' + esc(plang === "zh" ? p.promptZh : p.promptEn) + "</div>" +
       '<div class="plibrow"><button class="plibcopy" type="button" data-copy="' + esc(p.slug) + '">' +
@@ -178,7 +178,7 @@
 
   applyChrome();
   $("count").textContent = state.lang === "zh" ? "加载中…" : "Loading…";
-  fetch("../data/prompts.json?v=20261215b").then(function (r) {
+  fetch("../data/prompts.json?v=20261216a").then(function (r) {
     if (!r.ok) throw new Error("HTTP " + r.status);
     return r.json();
   }).then(function (data) {

@@ -287,6 +287,33 @@
    "titleZh": "姿势台导出 — 侧卧握踝 · 春季穿搭",
    "topic": "pose",
    "video": "../assets/showcase/pose-spring.mp4"
+  },
+  {
+   "cover": "../assets/showcase/three-ref-winter.jpg",
+   "duration": 0,
+   "kind": "image",
+   "origin": "original",
+   "promptEn": "Three-reference synthesis: attach three reference images when generating. Image 1 is the portrait reference (same face, same hairstyle, youthful clean look, light makeup). Image 2 is the outfit reference (grey turtleneck sweater with a black bow, brown shearling-collared jacket, black faux-fur mini skirt, dark grey knitted over-knee socks, cream furry boots, small pom-pom handbag). Image 3 is the pose reference (line sketch: sitting sideways on the floor, one hand supporting the body, torso leaning back, both legs bent and extended to one side). Generate one photorealistic portrait photo: the girl from image 1 wearing the full outfit from image 2, in the sitting pose from image 3, face and hairstyle locked to image 1, full body in frame, clean bright studio background, natural light, clean skin with subtle natural texture, makeup intact, vertical composition. Negatives: face drift, extra fingers, skin-tone shift, readable text, watermark.",
+   "promptZh": "三参考合成：生成时附三张参考图。第一张是人像参考（同一张脸、同一发型，清纯显小、淡妆），第二张是服装参考（灰色高领毛衣带黑色蝴蝶结、米白毛绒翻领棕色夹克、黑色毛绒短裙、深灰针织过膝袜、米白毛绒靴、手提小毛球包），第三张是姿势参考（素描线稿：侧身坐在地上，一手撑地，身体后倾，双腿向一侧弯曲伸展）。生成一张写实人像写真：这个女孩穿着第二张的整套服装，摆出第三张的坐姿，脸和发型与第一张一致，全身入镜，干净明亮的影棚背景，自然光，皮肤干净微瑕、妆面完整，竖版构图。负面：崩脸、多余手指、肤色漂移、可读文字、水印。",
+   "ratio": "3:4",
+   "slug": "three-ref-winter-sitting",
+   "source": "Forge 角色参考站合成台三参考（人像参考 + 服装参考 + 姿势参考素描）实跑合成图（1264×1664）；生成时须附三张参考图，人像锁脸、服装整套、姿势靠素描线稿",
+   "tagsEn": [
+    "Three-reference synthesis",
+    "Portrait lock",
+    "Costume library",
+    "Pose sketch"
+   ],
+   "tagsZh": [
+    "三参考合成",
+    "人像锁脸",
+    "服装库",
+    "姿势素描"
+   ],
+   "titleEn": "Three-Reference Synthesis — winter outfit, side-sitting pose",
+   "titleZh": "三参考合成 — 冬装侧坐 · 人像锁脸",
+   "topic": "pose",
+   "video": ""
   }
  ],
  "topics": [
