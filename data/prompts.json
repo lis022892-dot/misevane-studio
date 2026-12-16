@@ -83,6 +83,33 @@
    "video": "../assets/showcase/carpet-selfie.mp4"
   },
   {
+   "cover": "../assets/showcase/taipei-tea-street.jpg",
+   "duration": 9,
+   "kind": "video",
+   "origin": "original",
+   "promptEn": "4:3 landscape, 960×720, 30fps, 268 frames, about 8.93s, photorealistic street snap, early compact-camera feel, cool blue-grey grade. Overcast just after rain, walking a riverside tea-market street with old Taipei (Dadaocheng) character: red-brick arcades, dark wooden lattice windows with warm light, wet stone pavement, a dark-green tea pavilion along the embankment. One young adult East Asian woman throughout: slim, narrow sloping shoulders, small soft face, dark brown near-black eyes with fine eyeliner, low-saturation rose-bean lip color, very fair skin; dense black waist-length straight hair with thin bangs between brows and eyes, hair thicker on one side, trailing strands lagging behind movement. Pure-white thin-strap square-neck cropped camisole (matte double-layer knit, opaque), washed blue-grey jeans, dark thin bag strap separate from the white strap, bag at the hip; several fine black cords around the neck with a small cross pendant; white wired earphones, the spare cable looped by her fingers; a fluffy brown-black leopard-print scrunchie on the wrist of the hand twirling the cable. Four glances at clearly different speeds, hard cuts between shots, the third cut hidden inside a brief overexposure: Shot 1, 0.00–1.73s, camera starts behind her shoulder under the eaves, she turns her face slowly as if hearing her name, profile first, eyes move before the head, a light blink as the face comes around, then chin tucked and eyes raised through the bangs, holding a slightly guarded look; Shot 2, 1.73–3.47s, she walks toward camera most relaxed, gaze drifting off to the side with a faint smile while her fingers twirl the white earphone cable at her chest, wrist bouncing lightly to the music, cable loop opening and closing against the white top; Shot 3, 3.47–5.43s, sudden spin from her back — hair fans out and sweeps across her face, eyes find the lens cleanly through the hair, hair still flying outward after the face has stopped, she walks closer until the frame overexposes from the top, skin highlights merging with the white top, cut at peak brightness; Shot 4, 5.43–8.93s, reverse angle across the river side, she turns back fast then slows, near shoulder left to camera, body stops while the head keeps tilting and the face keeps approaching, ending in a close eye-contact hold, eyes near the lens, no blink, no smile-open, cut out on the gaze. Bright Mandarin pop track with clear female vocal, elastic drums and light bass; lips never lip-sync, no dialogue, no footsteps, no transition effects. Negatives: extra arms, necklace turning into earphone cable, hair sticking to wrist, strap disappearing, readable signs, watermark, subtitles, vertical crop, slow motion",
+   "promptZh": "4:3 横屏，960×720，30fps，268 帧，约 8.93 秒，真人街拍，早期数码随身相机近距离拍朋友的感觉，清冷青灰色调。阴天刚停雨，沿着有台北大稻埕气息的河岸茶市走：红砖拱廊、深木色格窗透暖灯、湿润的石板路面、沿河堤的深绿色茶亭。全程同一位年轻成年东亚女生：身材清瘦、肩线窄而自然下斜、脸小线条柔和、深棕近黑眼睛带细眼线、低饱和玫瑰豆沙唇色、皮肤很白；浓黑过腰长直发，额前薄刘海垂到眉眼之间，一侧头发常比另一侧厚，长发梢滞后于身体移动。纯白细肩带小方领短款背心（哑光双层细针织、不透），水洗灰蓝牛仔裤，深色细包带与白肩带分开、包落在胯边；颈间几圈细黑绳垂小十字吊坠；白色有线耳机，余量被手指绕成活圈；捻线那只手腕上有一团褐黑浅米色豹纹布发圈。四次回望速度差明显，镜间硬切，第三刀藏在短促过曝里：第一镜 0.00–1.73 秒，镜头在她身后檐下起步，她像听见身边的人叫她、隔着刘海慢半拍回脸，先露侧脸、眼珠先动头后转，转正时轻眨眼，再低头抬眼、停住略带防备的眼神；第二镜 1.73–3.47 秒，迎面走来最放松，视线短暂离开拍摄者、微微笑着看向旁边，手指在胸前随意绕着白色耳机线，手腕跟着音乐轻动，线圈在白衣前开合；第三镜 3.47–5.43 秒，从背影突然急转，长发扇面打开扫过脸，眼睛从大团发丝里干净利落地找到镜头，人已看着镜头头发还在往外飞，继续靠近直到画面从上方过曝、皮肤亮部与纯白上衣连成一片，亮度最高处切走；第四镜 5.43–8.93 秒，河边另一侧反打，她先快后慢转回来，只把近侧肩膀留给镜头，人已停下、头继续歪、脸继续向镜头挨近，结尾整双眼睛近在眼前保持对视，不眨眼、不笑开，目光停在镜头上直接切出。配乐明亮华语流行，清透女声、弹性鼓点、轻快低音；嘴唇不对口型，无对白、无脚步声、无转场音效。负面：多余手臂、项链变成耳机线、头发黏住手腕、肩带消失、可读招牌、水印、字幕、竖屏裁切、慢动作",
+   "ratio": "4:3",
+   "slug": "taipei-tea-street-glance",
+   "source": "Studio 展示柜实跑成片（8.933s · 960×720 · 30fps · 268 帧，后期对齐规格）；逐帧分镜稿直接生整条，四段回望速度差+过曝藏切点",
+   "tagsEn": [
+    "Four glances",
+    "Speed contrast",
+    "Overexposure cut",
+    "Street snap"
+   ],
+   "tagsZh": [
+    "四段回望",
+    "速度差",
+    "过曝藏切点",
+    "真人街拍"
+   ],
+   "titleEn": "Taipei Tea-Market Street — four glances at four speeds",
+   "titleZh": "台北茶市街拍 — 四段回望速度差",
+   "topic": "selfie-vlog",
+   "video": "../assets/showcase/taipei-tea-street.mp4"
+  },
+  {
    "cover": "../assets/showcase/watersleeve.jpg",
    "duration": 15,
    "kind": "video",

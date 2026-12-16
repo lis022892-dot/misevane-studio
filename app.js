@@ -776,6 +776,18 @@
       chips_zh: ["10.000 秒 · 1248×704 · 30fps", "双参考：定妆图 + 脸锚裁图", "比耶 / 摸头发 / 再比耶，逐秒分镜", "音轨 −39.8 → −15.1 LUFS 后期对齐"]
     },
     {
+      id: "taipei-tea-street", vert: false,
+      video: "assets/showcase/taipei-tea-street.mp4",
+      poster: "assets/showcase/taipei-tea-street.jpg",
+      title_en: "Taipei Tea-Market Street — four glances at four speeds",
+      title_zh: "台北茶市街拍 — 四段回望速度差",
+      idea: "4:3 landscape street snap, 268 frames at 30fps (8.933s), overcast just after rain on a riverside tea-market street with old Taipei character — red-brick arcades, dark wooden lattice windows, wet stone pavement, dark-green tea pavilion. One young adult woman with dense black waist-length straight hair and thin bangs, pure-white thin-strap square-neck camisole, washed jeans, fine black cords with a small cross pendant, white wired earphones, leopard-print scrunchie on the wrist twirling the cable. Four glances at clearly different speeds, hard cuts, third cut hidden in a brief overexposure: 0–1.73s slow turn from behind her shoulder under the eaves, profile first, eyes move before the head, chin tucked, gaze raised through the bangs; 1.73–3.47s walking toward camera most relaxed, smiling off to the side while fingers loop the earphone cable at her chest; 3.47–5.43s sudden spin from her back, hair sweeping across her face, eyes finding the lens cleanly while hair still flies outward, walking closer into overexposure, cut at peak brightness; 5.43–8.93s reverse angle, fast turn then slow, near shoulder to camera, body stopped while the head tilts and the face keeps approaching, ending on a close eye-contact hold. Bright Mandarin pop, no dialogue, no lip-sync. Method: frame-by-frame storyboard spec generated as one clip, post-aligned to exactly 960×720 / 30fps / 268 frames. Negatives: extra arms, necklace turning into cable, hair sticking to wrist, strap disappearing, readable signs, watermark, subtitles",
+      idea_zh: "4:3 横屏真人街拍，30fps 共 268 帧（8.933 秒），阴天刚停雨的台北老城河岸茶市：红砖拱廊、深木格窗、湿石板路、深绿色茶亭。浓黑过腰长直发薄刘海年轻女生，纯白细肩带小方领短上衣、水洗牛仔裤、颈间细黑绳小十字坠、白色有线耳机、捻线手腕一团豹纹发圈。四次回望速度差明显，镜间硬切，第三刀藏在短促过曝里：0–1.73 秒镜头在她身后檐下起步，慢半拍回脸、先露侧脸眼珠先动头后转，低头隔着刘海抬眼；1.73–3.47 秒迎面走来最放松，微微笑着看向旁边，手指在胸前绕耳机线、手腕跟音乐轻动；3.47–5.43 秒从背影突然急转，长发扫过脸、眼睛从发丝里干净利落找到镜头，人已看镜头头发还在往外飞，靠近到过曝、亮度最高处切走；5.43–8.93 秒河边另一侧反打，先快后慢，只把近侧肩膀留给镜头，人停下头继续歪、脸继续挨近，结尾双眼近在眼前对视收住。明亮华语流行配乐，无对白、不对口型。做法：逐帧分镜稿直接生整条，后期对齐正好 960×720 / 30fps / 268 帧。负面：多余手臂、项链变成耳机线、头发黏住手腕、肩带消失、可读招牌、水印、字幕",
+      trackId: "healing", genre: "healing", aspect: "4:3", duration: 9,
+      chips_en: ["8.933s · 960×720 · 30fps · 268 frames", "four glances, four speeds", "earphone cable + leopard scrunchie + cross pendant", "third cut hidden in overexposure"],
+      chips_zh: ["8.933 秒 · 960×720 · 30fps · 268 帧", "四段回望，速度差拉开", "耳机线 + 豹纹发圈 + 黑绳十字坠", "第三刀藏在过曝里"]
+    },
+    {
       id: "golden", vert: false,
       video: "assets/showcase/golden-hour-seaside.mp4",
       poster: "assets/showcase/golden-hour-seaside.jpg",
