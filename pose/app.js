@@ -6,7 +6,7 @@ const BATCH = 60;
 
 const state = {
 tab: "poses",
-sfw: localStorage.getItem("poseStudio.sfw")!== "off",
+sfw: true, /* 公开安全版：数据已剔除非安全条目，无开关 */
 data: { poses: [], costumes: [], portraits: [], meta: null},
 pose: { q: "", system: "", category: "", mode: "group", layer: "white", shown: 0, list: []},
 costume: { q: "", source: "", category: "", tag: "", shown: 0, list: []},
@@ -663,16 +663,6 @@ state.portrait.q = p.get("q") && state.tab === "portraits"? p.get("q"): "";
 function bindEvents() {
 $$(".tab").forEach(t => t.addEventListener("click", () => switchTab(t.dataset.tab)));
 
-const sfw = $("#sfwToggle");
-sfw.checked = state.sfw;
-sfw.addEventListener("change", () => {
-if (!sfw.checked &&!confirm("关闭安全模式将显示全部条目（包含非安全内容）。确定关闭？")) { sfw.checked = true; return;}
-state.sfw = sfw.checked;
-localStorage.setItem("poseStudio.sfw", state.sfw? "on": "off");
-refreshPoseFilters(); renderPoses(true);
-refreshCostumeFilters(); renderCostumes(true);
-toast(state.sfw? "安全模式已开启": "安全模式已关闭，显示全部条目");
-});
 
 $("#poseSearch").addEventListener("input", debounce(e => { state.pose.q = e.target.value.trim(); renderPoses(true); syncHash();}, 250));
 $("#poseModeGroup").addEventListener("click", () => setPoseMode("group"));
