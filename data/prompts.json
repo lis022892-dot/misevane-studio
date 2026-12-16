@@ -56,6 +56,33 @@
    "video": "../assets/showcase/window-girl.mp4"
   },
   {
+   "cover": "../assets/showcase/carpet-selfie.jpg",
+   "duration": 10,
+   "kind": "video",
+   "origin": "original",
+   "promptEn": "16:9 landscape, 10.00s, photorealistic, one take, front-camera selfie feel with light beauty smoothing, fair translucent skin. Character: face, features, hairstyle, hair color and makeup strictly per the first reference (casting still); the second reference is a face close-up anchor cropped from the casting still — facial features and makeup detail follow the close-up. Outfit, accessories and body proportions strictly per the casting still; same person throughout, face and outfit consistent. Scene: she lies on her side on a light-grey coarse-woven carpet, head resting on the carpet, hair spread out over the carpet, the edge and cushion of a white fabric sofa visible on one side. Light: soft daytime natural light, no obvious shadows, cool grey-white low-saturation grade. Camera: at floor height, directly in front of her face, handheld selfie angle with slight shake, phone-holding arm out of frame, the upper hand does the gestures; face upright in frame, face-shoulders-chest close framing, basically one take. Storyboard — Beat 1, 0.00–3.00s, V sign beside the chin: 0.00–0.80 upper hand makes a downward V sign beside her chin and lips, eyes on lens, lips slightly parted; 0.80–1.40 holds the V, head turns slightly on the carpet, eyes stay on lens; 1.40–1.80 winks one eye, gesture unchanged; 1.80–3.00 opens the eye, keeps the V by the chin, fingers move slightly. Beat 2, 3.00–6.80s, hand to the side of the head, touching hair: 3.00–3.20 hand leaves the chin toward the side of the head; 3.20–4.00 hand rests at the side of the head, fingers into the hair spread on the carpet, eyes on lens; 4.00–5.30 fingers gently comb the hair at the side of the head, head slightly tilted, calm expression; 5.30–5.70 winks one eye, hand stays; 5.70–6.40 opens the eye, lips slightly parted; 6.40–6.80 hand leaves the hair back toward the chin. Beat 3, 6.80–10.00s, V sign again to finish: 6.80–8.20 hand back beside the chin, downward V sign again, lips slightly parted, looking at lens; 8.20–9.30 holds the V, head moves slightly, fingers against the chin; 9.30–10.00 holds the pose, one blink, freeze finish. Audio: background music throughout, no dialogue, no speech, no laughter. Negatives: face swap, outfit change, distorted features, wrong V-sign finger count, deformed fingers, extra arms, twisted limbs, flicker, low quality, watermark, subtitles. Usage: dual reference direct generation (casting still + face-anchor crop), no first-frame image; keep the phone-holding arm out of frame to avoid arm deformation; generated audio is near-silent (about −50 to −40 LUFS) — align loudness to about −16 LUFS in post, convert to 30fps, trim to exactly 10.00s",
+   "promptZh": "16:9 横屏，10.00 秒，写实，一镜到底，手机前置摄像头自拍质感，加美颜和磨皮，肤色白皙通透。人物：长相、五官、发型、发色和妆容严格按照第一张定妆图；第二张图是从定妆图裁出的脸部特写锚点，脸部特征和妆容细节以特写为准。服装穿搭、配饰和身材比例严格按照定妆图；全程同一个人，脸和服装保持一致。场景：人物侧躺在浅灰色的粗织地毯上，头枕在地毯上，头发铺散在地毯上，画面一侧露出一张白色布艺沙发的边缘和坐垫。光线：白天柔和的自然光，没有明显的阴影，冷灰白色调，低饱和度。机位：镜头在地面高度、人物脸的正前方平视拍摄，手持自拍视角，带轻微的手持晃动，举手机的手臂不入镜、做手势的是上方那只手；脸在画面里正向，脸、肩膀和胸口的近景，基本一镜到底。分镜——段落1｜0.00–3.00秒｜比耶放在下巴旁边：0.00–0.80 上方那只手比出朝下的耶，放在下巴和嘴唇旁边，眼睛看着镜头，嘴唇微微张开；0.80–1.40 保持比耶，头在地毯上轻轻转动一下，眼睛一直看着镜头；1.40–1.80 闭上一只眼睛眨眼，另一只眼睛看着镜头，手势不变；1.80–3.00 睁开眼睛，继续比耶看着镜头，手指在下巴旁轻轻移动。段落2｜3.00–6.80秒｜手移到头侧摸头发：3.00–3.20 比耶的手离开下巴，往头的一侧移过去；3.20–4.00 手停在头侧，手指插进铺在地毯上的头发里，眼睛看着镜头；4.00–5.30 手指在头侧轻轻拨着头发，头微微歪着，表情平静；5.30–5.70 闭上一只眼睛眨眼，手还放在头侧；5.70–6.40 睁开眼睛看着镜头，嘴唇微微张开；6.40–6.80 手离开头发，往下巴方向移回来。段落3｜6.80–10.00秒｜再比耶收尾：6.80–8.20 手回到下巴旁边，重新比出朝下的耶，嘴唇微微张开，看着镜头；8.20–9.30 保持比耶看着镜头，头轻轻动一下，手指贴在下巴旁边；9.30–10.00 保持姿势，眨一下眼，定格收尾。音频：全程背景音乐，没有台词，没有说话声，没有笑声。负面提示词：换脸、服装变化、五官变形、V字手势手指数量错误、手指畸形、多余手臂、肢体扭曲、画面闪烁、低清、水印、字幕。用法：双参考直接生整条（定妆图＋脸锚裁图），没走首帧图；手持自拍视角、举手机的手臂不入镜，避开手臂变形；生成自带音轨音量极小（约 -50 到 -40 LUFS），交付前本地把响度对齐到约 -16 LUFS、转 30fps、裁到正好 10.00 秒，这步是后期、不写进生成提示词",
+   "ratio": "16:9",
+   "slug": "carpet-lying-selfie",
+   "source": "Studio 展示柜实跑成片（10.000s · 1248×704 · 30fps，响度后期对齐 −15.1 LUFS）；双参考（定妆图+脸锚裁图）直接生整条，生成时请附定妆图与脸部特写锚点两张参考图",
+   "tagsEn": [
+    "Dual reference",
+    "Face-anchor crop",
+    "Per-second storyboard",
+    "One take"
+   ],
+   "tagsZh": [
+    "双参考锁脸",
+    "脸锚裁图",
+    "逐秒分镜",
+    "一镜到底"
+   ],
+   "titleEn": "Carpet Side-Lying Selfie — dual reference, per-second storyboard",
+   "titleZh": "地毯侧躺自拍 — 双参考锁脸 + 逐秒分镜",
+   "topic": "selfie-vlog",
+   "video": "../assets/showcase/carpet-selfie.mp4"
+  },
+  {
    "cover": "../assets/showcase/watersleeve.jpg",
    "duration": 15,
    "kind": "video",
@@ -282,6 +309,6 @@
    "slug": "history"
   }
  ],
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "version": 1
 }

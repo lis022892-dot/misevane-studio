@@ -764,6 +764,18 @@
       chips_zh: ["10.027 秒 · 704×1248", "先定妆图锁脸再图生视频", "齐刘海 + 长直发显年轻", "微瑕皮肤，不堆雀斑"]
     },
     {
+      id: "carpet-selfie", vert: false,
+      video: "assets/showcase/carpet-selfie.mp4",
+      poster: "assets/showcase/carpet-selfie.jpg",
+      title_en: "Carpet Side-Lying Selfie — dual reference, per-second storyboard",
+      title_zh: "地毯侧躺自拍 — 双参考锁脸 + 逐秒分镜",
+      idea: "16:9 landscape, 10s one take, front-camera selfie feel with light beauty smoothing: a young adult woman with straight bangs and long straight hair, clean barely-there makeup, low-saturation soft knit top, lying on her side on a light-grey coarse-woven carpet, head resting on the carpet, hair spread out over it, the edge and cushion of a white fabric sofa visible on one side; soft daytime natural light, no hard shadows, cool grey-white low-saturation grade; camera at floor height directly in front of her face, handheld selfie angle with slight shake, the phone-holding arm out of frame, face upright, face-shoulders-chest close framing. Per-second storyboard in three beats: 0–3s upper hand makes a downward V sign beside her chin, eyes on lens, lips slightly parted, one wink; 3–6.8s the hand moves to the side of her head, fingers combing through the hair spread on the carpet, calm expression, one wink; 6.8–10s hand returns beside the chin, downward V sign again, slight head movement, blink to finish. Background music only, no dialogue, no laughter. Method: dual reference direct generation — casting still plus a face-anchor crop from the same still, no first-frame image; face and outfit locked by the two references. Generated audio was near-silent (about −39.8 LUFS), loudness aligned in post to −15.1 LUFS, converted to 30fps, trimmed to exactly 10.000s. Negatives: face swap, outfit change, distorted features, wrong V-sign finger count, deformed fingers, extra arms, twisted limbs, flicker, low quality, watermark, subtitles",
+      idea_zh: "16:9 横屏、10 秒一镜到底、手机前置自拍质感带轻微美颜磨皮：齐刘海长直发年轻女生，妆面干净几乎素颜，低饱和柔系针织短上衣，侧躺在浅灰色粗织地毯上，头枕地毯、头发铺散在地毯上，画面一侧露出白色布艺沙发边缘和坐垫；白天柔和自然光、无明显阴影，冷灰白色低饱和色调；镜头在地面高度、脸的正前方平视，手持自拍视角带轻微晃动，举手机的手臂不入镜，脸正向，脸、肩膀和胸口近景。逐秒分镜三段：0–3 秒上方那只手在下巴旁比朝下的耶，眼睛看镜头、嘴唇微张、眨一只眼；3–6.8 秒手移到头侧，手指插进铺在地毯上的头发里轻拨，表情平静、眨一只眼；6.8–10 秒手回到下巴旁再比朝下的耶，头轻轻动一下，眨眼收尾。全程背景音乐，没有台词、没有说话声、没有笑声。做法：双参考直接生整条——定妆图加从定妆图裁出的脸锚特写，不走首帧图，脸和服装靠双参考锁定。生成自带音轨极小（约 −39.8 LUFS），后期响度对齐到 −15.1 LUFS、转 30fps、裁到正好 10.000 秒。负面：换脸、服装变化、五官变形、V 字手势手指数量错误、手指畸形、多余手臂、肢体扭曲、画面闪烁、低清、水印、字幕",
+      trackId: "healing", genre: "healing", aspect: "16:9", duration: 10,
+      chips_en: ["10.000s · 1248×704 · 30fps", "dual reference: casting still + face-anchor crop", "V sign / hair comb / V sign, per-second beats", "audio −39.8 → −15.1 LUFS in post"],
+      chips_zh: ["10.000 秒 · 1248×704 · 30fps", "双参考：定妆图 + 脸锚裁图", "比耶 / 摸头发 / 再比耶，逐秒分镜", "音轨 −39.8 → −15.1 LUFS 后期对齐"]
+    },
+    {
       id: "golden", vert: false,
       video: "assets/showcase/golden-hour-seaside.mp4",
       poster: "assets/showcase/golden-hour-seaside.jpg",
