@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html><html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Cache-Control" content="no-cache">
 <title>Forge 自研参考库</title>
 <style>body{margin:0;font-family:system-ui,sans-serif;background:#111;color:#eee}header{padding:16px 20px 8px}h1{font-size:20px;margin:0 0 4px}.sub{color:#999;font-size:13px}.tabs{padding:6px 20px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}.tabs .lab{color:#888;font-size:13px;margin-right:2px}button{background:#222;color:#eee;border:1px solid #444;border-radius:999px;padding:6px 14px;cursor:pointer}button.on{background:#e8e8e8;color:#111}input{background:#1b1b1b;color:#eee;border:1px solid #444;border-radius:999px;padding:7px 14px;min-width:180px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;padding:12px 20px 20px}.card{background:#1b1b1b;border-radius:10px;overflow:hidden}.card img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;background:#222;cursor:zoom-in}.meta{padding:8px 10px;font-size:13px}.src{color:#888;font-size:12px}.tag{display:inline-block;background:#2a2a2a;border-radius:4px;padding:1px 6px;margin-left:6px;font-size:11px;color:#bbb}#more{text-align:center;color:#888;padding:16px;font-size:13px}
 #lb{position:fixed;inset:0;background:rgba(0,0,0,.92);display:none;z-index:99;align-items:center;justify-content:center;flex-direction:column}#lb.open{display:flex}#lb img{max-width:94vw;max-height:82vh;object-fit:contain;border-radius:6px}#lbCap{color:#eee;font-size:15px;margin-top:12px;text-align:center;padding:0 16px}#lbCap .src{color:#999;font-size:13px;margin-top:3px}.lbBtn{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;font-size:22px;line-height:1;background:rgba(40,40,40,.85);border:1px solid #555;color:#eee;cursor:pointer;z-index:2}#lbPrev{left:10px}#lbNext{right:10px}#lbClose{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;font-size:20px;background:rgba(40,40,40,.85);border:1px solid #555;color:#eee;cursor:pointer;z-index:2}#lbCount{position:absolute;top:20px;left:16px;color:#bbb;font-size:13px}
@@ -11,7 +11,7 @@
 .slot img{width:100%;height:100%;object-fit:cover}.slot b{position:absolute;left:0;right:0;bottom:0;background:rgba(0,0,0,.65);color:#eee;font-size:11px;text-align:center;font-weight:400}
 #promptOut{width:100%;margin-top:8px;background:#141414;color:#ddd;border:1px solid #333;border-radius:8px;padding:8px;font-size:13px;box-sizing:border-box}
 #toast{position:fixed;left:50%;bottom:150px;transform:translateX(-50%);background:#eee;color:#111;padding:8px 16px;border-radius:999px;font-size:13px;display:none;z-index:200}
-.lbAct{margin-top:10px;display:flex;gap:8px;justify-content:center}</style></head>
+.lbAct{margin-top:10px;display:flex;gap:8px;justify-content:center}#lbBadge{position:absolute;top:16px;left:50%;transform:translateX(-50%);background:rgba(20,20,20,.88);border:1px solid #666;color:#ffd75e;padding:6px 16px;border-radius:999px;font-size:14px;z-index:3;display:none;white-space:nowrap}#lbBadge.done{color:#8fe388}#lbImg.loading{opacity:.82}</style></head>
 <body><header><h1>Forge 自研参考库</h1><div class="sub" id="count">加载中…</div><div class="nav" style="margin-top:6px"><a href="../pose/">姿势参考台</a><a href="../prompts/">提示词库</a><a href="../">PromptForge Studio</a></div></header>
 <div class="tabs" id="kindTabs"><span class="lab">分类</span><button data-k="all" class="on">全部</button><button data-k="pose">姿势</button><button data-k="costume">服装</button><button data-k="portrait">人像</button><input id="q" placeholder="搜索名称/类型，如 风衣 / 碎花"><button id="randBtn">🎲 随机一组</button><button id="favBtn">★ 只看收藏</button></div>
 <div class="tabs" id="typeTabs"><span class="lab">服装类型</span><button data-t="all" class="on">全部类型</button></div>
@@ -19,9 +19,9 @@
 <div class="grid" id="grid"></div><div id="more">下滑加载更多</div>
 <div id="compose"><div class="row"><span style="color:#888;font-size:13px">合成台</span><div class="slot" id="slot-portrait">人像</div><div class="slot" id="slot-costume">服装</div><div class="slot" id="slot-pose">姿势</div><button id="dlSheet">下载拼图</button><button id="copyZh">复制中文提示词</button><button id="copyEn">Copy EN prompt</button><button id="clearCompose">清空</button></div><textarea id="promptOut" rows="3" readonly placeholder="从三库点「加入合成台」，这里自动组装中英提示词"></textarea></div>
 <div id="toast"></div>
-<div id="lb"><div id="lbCount"></div><button id="lbClose" aria-label="关闭">✕</button><button class="lbBtn" id="lbPrev" aria-label="上一张">‹</button><img id="lbImg" alt=""><button class="lbBtn" id="lbNext" aria-label="下一张">›</button><div id="lbCap"></div><div class="lbAct"><button id="lbAdd">加入合成台</button><button id="lbFav">★ 收藏</button><button id="lbDl">下载原图</button></div></div>
+<div id="lb"><div id="lbCount"></div><div id="lbBadge"></div><button id="lbClose" aria-label="关闭">✕</button><button class="lbBtn" id="lbPrev" aria-label="上一张">‹</button><img id="lbImg" alt=""><button class="lbBtn" id="lbNext" aria-label="下一张">›</button><div id="lbCap"></div><div class="lbAct"><button id="lbAdd">加入合成台</button><button id="lbFav">★ 收藏</button><button id="lbDl">下载原图</button></div></div>
 <script>
-let D=[],loaded=0,chunks=[],filter="all",season="all",type="all",q="",shown=0,favOnly=false;const PAGE=30;
+const V="20261217c";let D=[],loaded=0,chunks=[],filter="all",season="all",type="all",q="",shown=0,favOnly=false;const PAGE=30;
 const keyOf=x=>x.kind+"|"+x.name;
 let favs=new Set(JSON.parse(localStorage.getItem("ownFavs")||"[]"));
 const compose={portrait:null,costume:null,pose:null};
@@ -29,11 +29,11 @@ function toast(m){const t=document.getElementById("toast");t.textContent=m;t.sty
 function saveFavs(){localStorage.setItem("ownFavs",JSON.stringify([...favs]))}
 const grid=document.getElementById("grid"),more=document.getElementById("more");
 const KIND={pose:"姿势",costume:"服装",portrait:"人像"};
-async function loadChunk(){if(loaded>=chunks.length)return false;const r=await fetch("data/"+chunks[loaded++]);D.push(...await r.json());return true}
+async function loadChunk(){if(loaded>=chunks.length)return false;const r=await fetch("data/"+chunks[loaded++]+"?v="+V);D.push(...await r.json());return true}
 let loading=null;function loadAll(){if(!loading)loading=(async()=>{while(await loadChunk()){}})();return loading}
 function visible(){return D.filter(x=>(filter==="all"||x.kind===filter)&&(type==="all"||x.type===type)&&(season==="all"||x.season===season)&&(!favOnly||favs.has(keyOf(x)))&&(!q||x.name.includes(q)||(x.type||"").includes(q)||(x.src||"").includes(q)||(KIND[x.kind]||"").includes(q)))}
 function render(){const v=visible();const slice=v.slice(shown,shown+PAGE);shown+=slice.length;
- for(const x of slice){const d=document.createElement("div");d.className="card";d.innerHTML=`<img loading="lazy" src="${x.img}" alt="${x.name}"><div class="meta">${x.name}${x.type?`<span class="tag">${x.type}</span>`:""}<span class="tag">${x.season||"通用"}</span><div class="src">${x.src}</div></div>`;d.querySelector("img").onclick=()=>openLb(x);
+ for(const x of slice){const d=document.createElement("div");d.className="card";d.innerHTML=`<img loading="lazy" src="${x.img}" alt="${x.name}"><div class="meta">${x.name}${x.type?`<span class="tag">${x.type}</span>`:""}<span class="tag">${x.season||"通用"}</span><div class="src">${x.src}</div></div>`;const im=d.querySelector("img");im.onclick=()=>openLb(x);const pre=()=>fullSrc(x);im.addEventListener("mouseenter",pre,{once:true});im.addEventListener("touchstart",pre,{once:true,passive:true});
   const acts=document.createElement("div");acts.className="acts";
   const add=document.createElement("button");add.textContent=compose[x.kind]===x?"✓ 已在合成台":"加入合成台";if(compose[x.kind]===x)add.classList.add("picked");
   add.onclick=()=>{addToCompose(x);add.textContent="✓ 已在合成台";add.classList.add("picked")};
@@ -53,14 +53,24 @@ function buildTypeTabs(){const c={};for(const x of D)if(x.kind==="costume"&&x.ty
 let lbList=[],lbIdx=0;const lb=document.getElementById("lb"),lbImg=document.getElementById("lbImg"),lbCap=document.getElementById("lbCap"),lbCount=document.getElementById("lbCount");
 const fullCache={};
 async function fullSrc(x){if(!x.full)return x.img;const [file,idx]=x.full.split("#");
- if(!fullCache[file])fullCache[file]=fetch(file).then(r=>r.json()).catch(()=>({}));
+ if(!fullCache[file])fullCache[file]=fetch(file+"?v="+V).then(r=>r.json()).catch(()=>({}));
  const d=await fullCache[file];return d[idx]||x.img}
-async function showLb(){const x=lbList[lbIdx];if(!x)return;lbImg.src=x.img;lbImg.alt=x.name;
- const cur=lbIdx;const src=await fullSrc(x);if(lbIdx===cur&&lb.classList.contains("open"))lbImg.src=src;
+const lbBadge=document.getElementById("lbBadge");let lbToken=0;
+function badge(t,done){lbBadge.textContent=t;lbBadge.className=done?"done":"";lbBadge.style.display=t?"block":"none";
+ clearTimeout(badge._h);if(done)badge._h=setTimeout(()=>lbBadge.style.display="none",1800)}
+async function showLb(){const x=lbList[lbIdx];if(!x)return;const tok=++lbToken;
  lbCap.innerHTML=`${x.name}<div class="src">${KIND[x.kind]||x.kind}${x.type?" · "+x.type:""} · ${x.season||"通用"} · ${x.src}</div>`;
- lbCount.textContent=`${lbIdx+1} / ${lbList.length}`}
+ lbCount.textContent=`${lbIdx+1} / ${lbList.length}`;
+ lbImg.alt=x.name;lbImg.style.maxWidth="min(94vw,480px)";lbImg.style.maxHeight="82vh";
+ lbImg.classList.add("loading");lbImg.src=x.img;badge("高清加载中…");
+ /* 预加载左右邻居分片，翻页不等 */
+ for(const d of[-1,1]){const n=lbList[(lbIdx+d+lbList.length)%lbList.length];if(n&&n!==x)fullSrc(n)}
+ const src=await fullSrc(x);
+ if(tok!==lbToken||!lb.classList.contains("open"))return;
+ if(src===x.img){lbImg.classList.remove("loading");badge("");document.body.dataset.hd="thumb";return}
+ await new Promise(res=>{const im=new Image();im.onload=()=>{lbImg.style.maxWidth=`min(94vw,${im.naturalWidth}px)`;lbImg.style.maxHeight=`min(82vh,${im.naturalHeight}px)`;lbImg.src=src;lbImg.classList.remove("loading");badge(`高清 ${im.naturalWidth}×${im.naturalHeight}`,true);document.body.dataset.hd=im.naturalWidth+"x"+im.naturalHeight;res()};im.onerror=()=>{lbImg.classList.remove("loading");badge("高清加载失败，显示缩略图",true);res()};im.src=src})}
 function openLb(x){lbList=visible();lbIdx=Math.max(0,lbList.indexOf(x));lb.classList.add("open");document.body.style.overflow="hidden";showLb()}
-function closeLb(){lb.classList.remove("open");document.body.style.overflow="";lbImg.src=""}
+function closeLb(){lbToken++;lb.classList.remove("open");document.body.style.overflow="";lbImg.src="";badge("")}
 function stepLb(d){if(!lbList.length)return;lbIdx=(lbIdx+d+lbList.length)%lbList.length;showLb()}
 document.getElementById("lbClose").onclick=closeLb;
 document.getElementById("lbPrev").onclick=e=>{e.stopPropagation();stepLb(-1)};
@@ -100,5 +110,5 @@ document.getElementById("favBtn").onclick=async e=>{favOnly=!favOnly;e.target.cl
 document.getElementById("lbAdd").onclick=()=>{const x=lbList[lbIdx];if(x)addToCompose(x)};
 document.getElementById("lbFav").onclick=()=>{const x=lbList[lbIdx];if(x)toggleFav(x)};
 document.getElementById("lbDl").onclick=async()=>{const x=lbList[lbIdx];if(!x)return;const a=document.createElement("a");a.download=x.name+".webp";a.href=await fullSrc(x);a.click()};
-(async()=>{const man=await(await fetch("data/manifest.json")).json();chunks=man.chunks;document.getElementById("count").textContent=`共 ${man.total} 条 · 姿势/服装/人像 · 服装按类型+季节索引 · 点图放大 · 全部自家生成`;await loadChunk();render();await loadAll();buildTypeTabs();if(shown<visible().length)render()})();
+(async()=>{const man=await(await fetch("data/manifest.json?v="+V)).json();chunks=man.chunks;document.getElementById("count").textContent=`共 ${man.total} 条 · 姿势/服装/人像 · 服装按类型+季节索引 · 点图放大 · 全部自家生成 · 高清版 v${V}`;await loadChunk();render();await loadAll();buildTypeTabs();if(shown<visible().length)render();if(location.hash==="#autotest"&&D.length)openLb(D[0])})();
 </script></body></html>
