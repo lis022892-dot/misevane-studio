@@ -14,14 +14,14 @@
 .lbAct{margin-top:10px;display:flex;gap:8px;justify-content:center}#lbBadge{position:absolute;top:16px;left:50%;transform:translateX(-50%);background:rgba(20,20,20,.88);border:1px solid #666;color:#ffd75e;padding:6px 16px;border-radius:999px;font-size:14px;z-index:3;display:none;white-space:nowrap}#lbBadge.done{color:#8fe388}#lbImg.loading{opacity:.82}</style></head>
 <body><header><h1>Forge 自研参考库</h1><div class="sub" id="count">加载中…</div><div class="nav" style="margin-top:6px"><a href="../pose/">姿势参考台</a><a href="../prompts/">提示词库</a><a href="../">PromptForge Studio</a></div></header>
 <div class="tabs" id="kindTabs"><span class="lab">分类</span><button data-k="all" class="on">全部</button><button data-k="pose">姿势</button><button data-k="costume">服装</button><button data-k="portrait">人像</button><input id="q" placeholder="搜索名称/类型，如 风衣 / 碎花"><button id="randBtn">🎲 随机一组</button><button id="favBtn">★ 只看收藏</button></div>
-<div class="tabs" id="typeTabs"><span class="lab">服装类型</span><button data-t="all" class="on">全部类型</button></div>
+<div id="indexRows"></div>
 <div class="tabs" id="seasonTabs"><span class="lab">季节</span><button data-s="all" class="on">全部</button><button data-s="春">🌸 春</button><button data-s="夏">☀️ 夏</button><button data-s="秋">🍂 秋</button><button data-s="冬">❄️ 冬</button><button data-s="通用">通用</button></div>
 <div class="grid" id="grid"></div><div id="more">下滑加载更多</div>
 <div id="compose"><div class="row"><span style="color:#888;font-size:13px">合成台</span><div class="slot" id="slot-portrait">人像</div><div class="slot" id="slot-costume">服装</div><div class="slot" id="slot-pose">姿势</div><button id="dlSheet">下载拼图</button><button id="copyZh">复制中文提示词</button><button id="copyEn">Copy EN prompt</button><button id="clearCompose">清空</button></div><textarea id="promptOut" rows="3" readonly placeholder="从三库点「加入合成台」，这里自动组装中英提示词"></textarea></div>
 <div id="toast"></div>
 <div id="lb"><div id="lbCount"></div><div id="lbBadge"></div><button id="lbClose" aria-label="关闭">✕</button><button class="lbBtn" id="lbPrev" aria-label="上一张">‹</button><img id="lbImg" alt=""><button class="lbBtn" id="lbNext" aria-label="下一张">›</button><div id="lbCap"></div><div class="lbAct"><button id="lbAdd">加入合成台</button><button id="lbFav">★ 收藏</button><button id="lbDl">下载原图</button></div></div>
 <script>
-const V="20261217c";let D=[],loaded=0,chunks=[],filter="all",season="all",type="all",q="",shown=0,favOnly=false;const PAGE=30;
+const V="20261217d";let D=[],loaded=0,chunks=[],filter="all",season="all",type="all",typeKind="all",q="",shown=0,favOnly=false;const PAGE=30;
 const keyOf=x=>x.kind+"|"+x.name;
 let favs=new Set(JSON.parse(localStorage.getItem("ownFavs")||"[]"));
 const compose={portrait:null,costume:null,pose:null};
@@ -30,8 +30,8 @@ function saveFavs(){localStorage.setItem("ownFavs",JSON.stringify([...favs]))}
 const grid=document.getElementById("grid"),more=document.getElementById("more");
 const KIND={pose:"姿势",costume:"服装",portrait:"人像"};
 async function loadChunk(){if(loaded>=chunks.length)return false;const r=await fetch("data/"+chunks[loaded++]+"?v="+V);D.push(...await r.json());return true}
-let loading=null;function loadAll(){if(!loading)loading=(async()=>{while(await loadChunk()){}})();return loading}
-function visible(){return D.filter(x=>(filter==="all"||x.kind===filter)&&(type==="all"||x.type===type)&&(season==="all"||x.season===season)&&(!favOnly||favs.has(keyOf(x)))&&(!q||x.name.includes(q)||(x.type||"").includes(q)||(x.src||"").includes(q)||(KIND[x.kind]||"").includes(q)))}
+let loading=null;function loadAll(){if(!chunks.length)return Promise.resolve();if(!loading)loading=(async()=>{while(await loadChunk()){}})();return loading}
+function visible(){return D.filter(x=>(filter==="all"||x.kind===filter)&&(type==="all"||(x.kind===typeKind&&x.type===type))&&(season==="all"||x.season===season)&&(!favOnly||favs.has(keyOf(x)))&&(!q||x.name.includes(q)||(x.type||"").includes(q)||(x.src||"").includes(q)||(KIND[x.kind]||"").includes(q)))}
 function render(){const v=visible();const slice=v.slice(shown,shown+PAGE);shown+=slice.length;
  for(const x of slice){const d=document.createElement("div");d.className="card";d.innerHTML=`<img loading="lazy" src="${x.img}" alt="${x.name}"><div class="meta">${x.name}${x.type?`<span class="tag">${x.type}</span>`:""}<span class="tag">${x.season||"通用"}</span><div class="src">${x.src}</div></div>`;const im=d.querySelector("img");im.onclick=()=>openLb(x);const pre=()=>fullSrc(x);im.addEventListener("mouseenter",pre,{once:true});im.addEventListener("touchstart",pre,{once:true,passive:true});
   const acts=document.createElement("div");acts.className="acts";
@@ -42,13 +42,23 @@ function render(){const v=visible();const slice=v.slice(shown,shown+PAGE);shown+
   acts.append(add,fv);d.appendChild(acts);grid.appendChild(d)}
  more.textContent=shown<v.length?"下滑加载更多":`— 共 ${v.length} 条 —`}
 async function reset(){shown=0;grid.innerHTML="";if(season!=="all"||q||type!=="all")await loadAll();render()}
-/* 服装类型索引：按数据里 type 字段动态生成，带条数 */
-function buildTypeTabs(){const c={};for(const x of D)if(x.kind==="costume"&&x.type)c[x.type]=(c[x.type]||0)+1;
- const box=document.getElementById("typeTabs");
- for(const t of Object.keys(c).sort((a,b)=>c[b]-c[a])){const b=document.createElement("button");b.dataset.t=t;b.textContent=`${t} ${c[t]}`;box.appendChild(b)}
- box.querySelectorAll("button").forEach(b=>b.onclick=async()=>{box.querySelectorAll("button").forEach(x=>x.classList.remove("on"));b.classList.add("on");type=b.dataset.t;
-  if(type!=="all"&&filter!=="costume"){filter="costume";document.querySelectorAll("#kindTabs button").forEach(x=>x.classList.toggle("on",x.dataset.k==="costume"))}
-  await reset()})}
+/* 三库索引：姿势按动作、服装按类型、人像按发型，type 字段动态生成带条数；全部视图三行都显示，单库视图只显示该库 */
+const INDEX_LAB={pose:"姿势动作",costume:"服装类型",portrait:"人像发型"};
+function buildIndexTabs(){const box=document.getElementById("indexRows");box.innerHTML="";
+ const kinds=filter==="all"?["pose","costume","portrait"]:[filter];
+ for(const k of kinds){const c={};for(const x of D)if(x.kind===k&&x.type)c[x.type]=(c[x.type]||0)+1;
+  if(!Object.keys(c).length)continue;
+  const row=document.createElement("div");row.className="tabs";
+  row.innerHTML=`<span class="lab">${INDEX_LAB[k]}</span>`;
+  const all=document.createElement("button");all.textContent="全部";all.className=(typeKind!==k||type==="all")?"on":"";
+  all.onclick=async()=>{type="all";typeKind="all";buildIndexTabs();await reset()};row.appendChild(all);
+  for(const t of Object.keys(c).sort((a,b)=>c[b]-c[a])){const b=document.createElement("button");
+   b.textContent=`${t} ${c[t]}`;if(typeKind===k&&type===t)b.classList.add("on");
+   b.onclick=async()=>{type=t;typeKind=k;
+    if(filter!==k){filter=k;document.querySelectorAll("#kindTabs button").forEach(x=>x.classList.toggle("on",x.dataset.k===k))}
+    buildIndexTabs();await reset()};
+   row.appendChild(b)}
+  box.appendChild(row)}}
 /* 灯箱：点击放大，左右切换，Esc/点空白关闭，触摸滑动 */
 let lbList=[],lbIdx=0;const lb=document.getElementById("lb"),lbImg=document.getElementById("lbImg"),lbCap=document.getElementById("lbCap"),lbCount=document.getElementById("lbCount");
 const fullCache={};
@@ -80,7 +90,7 @@ document.addEventListener("keydown",e=>{if(!lb.classList.contains("open"))return
 let tx=null;lb.addEventListener("touchstart",e=>tx=e.touches[0].clientX,{passive:true});
 lb.addEventListener("touchend",e=>{if(tx===null)return;const dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>40)stepLb(dx<0?1:-1);tx=null},{passive:true});
 new IntersectionObserver(async e=>{if(e[0].isIntersecting){if(visible().length<=shown)await loadAll();render()}}).observe(more);
-document.querySelectorAll("#kindTabs button").forEach(b=>b.onclick=async()=>{document.querySelectorAll("#kindTabs button").forEach(x=>x.classList.remove("on"));b.classList.add("on");filter=b.dataset.k;await reset()});
+document.querySelectorAll("#kindTabs button").forEach(b=>b.onclick=async()=>{document.querySelectorAll("#kindTabs button").forEach(x=>x.classList.remove("on"));b.classList.add("on");filter=b.dataset.k;type="all";typeKind="all";buildIndexTabs();await reset()});
 document.querySelectorAll("#seasonTabs button").forEach(b=>b.onclick=async()=>{document.querySelectorAll("#seasonTabs button").forEach(x=>x.classList.remove("on"));b.classList.add("on");season=b.dataset.s;await reset()});
 document.getElementById("q").oninput=async e=>{q=e.target.value.trim();await reset()};
 
@@ -110,5 +120,5 @@ document.getElementById("favBtn").onclick=async e=>{favOnly=!favOnly;e.target.cl
 document.getElementById("lbAdd").onclick=()=>{const x=lbList[lbIdx];if(x)addToCompose(x)};
 document.getElementById("lbFav").onclick=()=>{const x=lbList[lbIdx];if(x)toggleFav(x)};
 document.getElementById("lbDl").onclick=async()=>{const x=lbList[lbIdx];if(!x)return;const a=document.createElement("a");a.download=x.name+".webp";a.href=await fullSrc(x);a.click()};
-(async()=>{const man=await(await fetch("data/manifest.json?v="+V)).json();chunks=man.chunks;document.getElementById("count").textContent=`共 ${man.total} 条 · 姿势/服装/人像 · 服装按类型+季节索引 · 点图放大 · 全部自家生成 · 高清版 v${V}`;await loadChunk();render();await loadAll();buildTypeTabs();if(shown<visible().length)render();if(location.hash==="#autotest"&&D.length)openLb(D[0])})();
+(async()=>{const man=await(await fetch("data/manifest.json?v="+V)).json();chunks=man.chunks;document.getElementById("count").textContent=`共 ${man.total} 条 · 姿势/服装/人像 · 三库各自索引（动作/类型/发型）+季节 · 点图放大 · 全部自家生成 · 高清版 v${V}`;await loadChunk();render();await loadAll();buildIndexTabs();if(shown<visible().length)render();if(location.hash==="#autotest"&&D.length)openLb(D[0])})();
 </script></body></html>
