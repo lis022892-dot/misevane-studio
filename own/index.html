@@ -51,7 +51,12 @@ function buildTypeTabs(){const c={};for(const x of D)if(x.kind==="costume"&&x.ty
   await reset()})}
 /* 灯箱：点击放大，左右切换，Esc/点空白关闭，触摸滑动 */
 let lbList=[],lbIdx=0;const lb=document.getElementById("lb"),lbImg=document.getElementById("lbImg"),lbCap=document.getElementById("lbCap"),lbCount=document.getElementById("lbCount");
-function showLb(){const x=lbList[lbIdx];if(!x)return;lbImg.src=x.img;lbImg.alt=x.name;
+const fullCache={};
+async function fullSrc(x){if(!x.full)return x.img;const [file,idx]=x.full.split("#");
+ if(!fullCache[file])fullCache[file]=fetch(file).then(r=>r.json()).catch(()=>({}));
+ const d=await fullCache[file];return d[idx]||x.img}
+async function showLb(){const x=lbList[lbIdx];if(!x)return;lbImg.src=x.img;lbImg.alt=x.name;
+ const cur=lbIdx;const src=await fullSrc(x);if(lbIdx===cur&&lb.classList.contains("open"))lbImg.src=src;
  lbCap.innerHTML=`${x.name}<div class="src">${KIND[x.kind]||x.kind}${x.type?" · "+x.type:""} · ${x.season||"通用"} · ${x.src}</div>`;
  lbCount.textContent=`${lbIdx+1} / ${lbList.length}`}
 function openLb(x){lbList=visible();lbIdx=Math.max(0,lbList.indexOf(x));lb.classList.add("open");document.body.style.overflow="hidden";showLb()}
@@ -94,6 +99,6 @@ document.getElementById("randBtn").onclick=async()=>{await loadAll();
 document.getElementById("favBtn").onclick=async e=>{favOnly=!favOnly;e.target.classList.toggle("on",favOnly);e.target.textContent=favOnly?"★ 收藏中":"★ 只看收藏";await loadAll();await reset()};
 document.getElementById("lbAdd").onclick=()=>{const x=lbList[lbIdx];if(x)addToCompose(x)};
 document.getElementById("lbFav").onclick=()=>{const x=lbList[lbIdx];if(x)toggleFav(x)};
-document.getElementById("lbDl").onclick=()=>{const x=lbList[lbIdx];if(!x)return;const a=document.createElement("a");a.download=x.name+".webp";a.href=x.img;a.click()};
+document.getElementById("lbDl").onclick=async()=>{const x=lbList[lbIdx];if(!x)return;const a=document.createElement("a");a.download=x.name+".webp";a.href=await fullSrc(x);a.click()};
 (async()=>{const man=await(await fetch("data/manifest.json")).json();chunks=man.chunks;document.getElementById("count").textContent=`共 ${man.total} 条 · 姿势/服装/人像 · 服装按类型+季节索引 · 点图放大 · 全部自家生成`;await loadChunk();render();await loadAll();buildTypeTabs();if(shown<visible().length)render()})();
 </script></body></html>
