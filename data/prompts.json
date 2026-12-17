@@ -314,6 +314,33 @@
    "titleZh": "三参考合成 — 冬装侧坐 · 人像锁脸",
    "topic": "pose",
    "video": ""
+  },
+  {
+   "cover": "../assets/showcase/window-gaze-blink.jpg",
+   "duration": 9,
+   "kind": "video",
+   "origin": "original",
+   "promptEn": "9.00s vertical 9:16, 24fps, one continuous take, fixed camera extreme close-up. Young adult East Asian woman, straight bangs and long straight hair, almost no-makeup look, large soft overcast window light from upper front-left, dark grey-green wall above and near-black plane below. Composition anchors: near iris at ~15% from left / 24% from top, far iris ~66% / 27%, lip line at ~2/3 height, nose tip in the right half. Beats: 0-1.3s gaze near lens, almost still, one stray hair slowly settling; 1.3-1.8s first short blink, gaze slides right; 1.8-2.8s hold the new gaze point, breathing visible only in nostrils and lip tension; 2.8-3.6s shallow blink; 3.6-4.1s one slow closed-eye pause; 4.1-5.8s eyes reopen, head turns slowly right, nose tip nears the right edge, a small cheek mole rotates into frame; 5.8-6.8s gaze lifts in profile; 6.8-8.8s head turns back, gaze lags half a beat before landing near the lens, mouth corners barely soften; 8.8-9.0s short blink and a last sideways glance as it cuts. Motion layers offset: eyeballs first, eyelids follow, head last, hair tips lagging. Clean micro-flaw skin: fine texture, natural light falloff, stable skin tone, no piled-on pores or oil. Negatives: face swap, crossed eyes, mechanical blinking, staring, open mouth, teeth, tongue out, wandering mole, waxy skin, heavy beauty filter, hair through skin, light switching sides, exposure pumping, zoom, subtitles, watermark. No dialogue, quiet room tone.",
+   "promptZh": "9.00 秒、9:16 竖屏、24fps，一镜到底固定机位贴脸特写。年轻成年东亚女生，齐刘海长直发，几乎素颜淡妆，阴天窗边大面积柔光从左前上方来，背景暗灰绿墙面、下半近黑平面。构图锚点：近侧虹膜约在画幅左 15%/上 24%，远侧虹膜约横 66%/纵 27%，唇缝约在 2/3 高度，鼻尖在画幅右半部。逐秒：0–1.3s 凝视镜头附近几乎不动，只有一缕碎发缓慢落下；1.3–1.8s 第一次短眨，视线滑向画面右侧；1.8–2.8s 停在新视线点，呼吸只从鼻翼和唇线松紧看得出；2.8–3.6s 一次浅眨；3.6–4.1s 一次慢闭眼停顿；4.1–5.8s 睁眼后头缓慢转向右侧，鼻尖靠近右缘，脸颊小痣随转动进入画面；5.8–6.8s 侧脸位置目光慢慢抬高；6.8–8.8s 头回转，视线滞后半拍再落回镜头附近，嘴角极轻舒展；8.8–9.0s 短眨加向右余光中结束。动作分层错位：眼珠先动、眼皮跟、头最后转、发梢滞后。皮肤干净微瑕：细腻纹理、自然明暗、肤色全程稳定，不堆毛孔油光。负面：换脸、斗鸡眼、机械眨眼、瞪眼、张嘴、露齿、吐舌、痣换位、蜡像皮肤、重度美颜、发丝穿皮肤、光源换边、曝光跳动、推拉镜头、字幕水印。无台词，环境安静。",
+   "ratio": "9:16",
+   "slug": "window-gaze-slow-blink",
+   "source": "PromptForge 实跑成片（2026-12-17，9.0s · 720×1280；题材学 awesome-muse-prompts 新增条目，提示词按自家规矩重写实跑）",
+   "tagsEn": [
+    "Extreme close-up",
+    "Gaze shift",
+    "Slow blink",
+    "Micro-flaw skin"
+   ],
+   "tagsZh": [
+    "极近特写",
+    "移目",
+    "慢眨眼",
+    "微瑕皮肤"
+   ],
+   "titleEn": "Overcast Window Extreme Close-Up — gaze shift and slow blinks",
+   "titleZh": "阴天窗光极近特写 — 移目与慢眨眼",
+   "topic": "selfie-vlog",
+   "video": "../assets/showcase/window-gaze-blink.mp4"
   }
  ],
  "topics": [
@@ -363,6 +390,6 @@
    "slug": "history"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "version": 1
 }
