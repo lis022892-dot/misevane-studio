@@ -8,7 +8,7 @@
 #compose{position:sticky;bottom:0;background:rgba(20,20,20,.97);border-top:1px solid #333;padding:10px 20px;z-index:50}
 #compose .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .slot{width:54px;height:68px;border:1px dashed #555;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#888;font-size:12px;overflow:hidden;position:relative;flex:none}
-.slot img{width:100%;height:100%;object-fit:contain;background:#fff}.slot b{position:absolute;left:0;right:0;bottom:0;background:rgba(0,0,0,.65);color:#eee;font-size:11px;text-align:center;font-weight:400}
+.slot img{width:100%;height:100%;object-fit:contain;background:#fff;cursor:zoom-in}.slot b{position:absolute;left:0;right:0;bottom:0;background:rgba(0,0,0,.65);color:#eee;font-size:11px;text-align:center;font-weight:400}
 #promptOut{width:100%;margin-top:8px;background:#141414;color:#ddd;border:1px solid #333;border-radius:8px;padding:8px;font-size:13px;box-sizing:border-box}
 #toast{position:fixed;left:50%;bottom:150px;transform:translateX(-50%);background:#eee;color:#111;padding:8px 16px;border-radius:999px;font-size:13px;display:none;z-index:200}
 .lbAct{margin-top:10px;display:flex;gap:8px;justify-content:center}#lbBadge{position:absolute;top:16px;left:50%;transform:translateX(-50%);background:rgba(20,20,20,.88);border:1px solid #666;color:#ffd75e;padding:6px 16px;border-radius:999px;font-size:14px;z-index:3;display:none;white-space:nowrap}#lbBadge.done{color:#8fe388}#lbImg.loading{opacity:.82}</style></head>
@@ -21,7 +21,7 @@
 <div id="toast"></div>
 <div id="lb"><div id="lbCount"></div><div id="lbBadge"></div><button id="lbClose" aria-label="关闭">✕</button><button class="lbBtn" id="lbPrev" aria-label="上一张">‹</button><img id="lbImg" alt=""><button class="lbBtn" id="lbNext" aria-label="下一张">›</button><div id="lbCap"></div><div class="lbAct"><button id="lbAdd">加入合成台</button><button id="lbFav">★ 收藏</button><button id="lbDl">下载原图</button></div></div>
 <script>
-const V="20261219g";let D=[],loaded=0,chunks=[],filter="all",season="all",type="all",typeKind="all",q="",shown=0,favOnly=false;const PAGE=30;
+const V="20261219h";let D=[],loaded=0,chunks=[],filter="all",season="all",type="all",typeKind="all",q="",shown=0,favOnly=false;const PAGE=30;
 const keyOf=x=>x.kind+"|"+x.name;
 let favs=new Set(JSON.parse(localStorage.getItem("ownFavs")||"[]"));
 const compose={portrait:null,costume:null,pose:null};
@@ -98,7 +98,7 @@ document.getElementById("q").oninput=async e=>{q=e.target.value.trim();await res
 function toggleFav(x){const k=keyOf(x);favs.has(k)?favs.delete(k):favs.add(k);saveFavs();toast(favs.has(k)?"已收藏":"已取消收藏")}
 function addToCompose(x){compose[x.kind]=x;paintCompose();toast("已加入合成台："+x.name)}
 function paintCompose(){for(const k of["portrait","costume","pose"]){const el=document.getElementById("slot-"+k),x=compose[k];
- el.innerHTML=x?`<img src="${x.img}" alt=""><b>${KIND[k]}</b>`:KIND[k]}
+ el.innerHTML=x?`<img src="${x.img}" alt="" title="点击放大"><b>${KIND[k]}</b>`:KIND[k];if(x)el.querySelector("img").onclick=()=>openLb(x)}
  document.getElementById("promptOut").value=buildPrompt("zh")}
 function buildPrompt(lang){const p=compose.portrait,c=compose.costume,o=compose.pose;
  if(!p&&!c&&!o)return "";
