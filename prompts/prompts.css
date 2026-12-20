@@ -50,3 +50,5 @@
 .plibfoot{margin-top:var(--s8);border-top:1px solid var(--line);padding-top:var(--s5);color:var(--ink-3);font-size:13px}
 @media (hover:none){.plibtopic:hover{border-color:var(--line);color:var(--ink-2)}.plibtopic.on:hover{color:var(--ember-ink)}}
 @media (prefers-reduced-motion:reduce){.plibtopic,.plibcopy,.pliblang{transition:none}}
+
+.plibbadge.origin-template{color:oklch(0.85 0.12 200);border-color:oklch(0.8 0.12 200 / .45)}

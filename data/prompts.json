@@ -1,6 +1,141 @@
 {
- "note": "PromptForge 提示词库：全部条目来自自家实跑成片。origin=original 为实跑原文；origin=reproduction 为按成片反推的可复现版（原稿未留存，不冒充原稿）。",
+ "note": "PromptForge 提示词库：origin=original 为实跑原文；origin=reproduction 为按成片反推的可复现版（原稿未留存，不冒充原稿）；origin=template 为自家原创模板（骨架灵感标注来源，尚未实跑，不冒充成片）。",
  "prompts": [
+  {
+   "cover": "../assets/showcase/covers/tpl-nostalgia-1994-summer-night.svg",
+   "duration": 10,
+   "kind": "video",
+   "origin": "template",
+   "promptEn": "10s vertical 9:16, 24fps, locked-off camera, one continuous take. A small 1994 Chinese living room at night lit by ONE warm source only: a CRT television glowing from frame-left, no fill light, no ceiling lamp. Period props each carry their own micro-motion: an oscillating desk fan sweeping slowly, mosquito-coil smoke curling up in a thin ribbon, a lace curtain breathing in night wind from the half-open window, TV static flickering with occasional rolling bar. A young adult woman with straight bangs and long straight hair sits on a bamboo mat in a loose white tee, fanning herself with a palm-leaf fan, eyes half on the TV, natural blinking, sweat sheen kept clean and subtle, micro-flaw skin. Beats: 0-3s fan sweeps across her face, hair tips lift and settle; 3-6s she leans back on one arm, gaze drifts to the window; 6-8s distant thunder, curtain billows once, TV picture rolls; 8-10s she smiles faintly at something off-screen, fan slows. Audio: fan hum, cicadas outside, muffled TV murmur, one far thunder roll; no music, no dialogue. Negatives: modern objects, smartphone, LED light, air conditioner, beauty filter, plastic skin, camera movement, subtitles, watermark.",
+   "promptZh": "10 秒竖屏 9:16、24fps，固定机位一镜到底。1994 年中国小客厅夏夜，只用一盏光源：画面左侧 CRT 电视的暖光，无补光、无顶灯。年代道具各带微运动：台式风扇缓慢摇头、蚊香烟细细上卷、半开窗的蕾丝窗帘被夜风吹得呼吸、电视雪花偶尔滚条。齐刘海长直发年轻女生穿宽松白 T 坐在竹席上摇蒲扇，目光半落在电视上，自然眨眼，汗光干净克制，皮肤微瑕。节拍：0-3s 风扇扫过脸、发梢抬起又落下；3-6s 单手撑地后靠，视线飘向窗外；6-8s 远处闷雷、窗帘鼓起一次、电视画面滚动；8-10s 她对画外什么轻轻一笑，扇子慢下来。声音：风扇嗡鸣、窗外蝉鸣、闷闷的电视声、一声远雷；无配乐无台词。负面：现代物件、手机、LED 光、空调、美颜滤镜、塑料皮肤、镜头移动、字幕水印。",
+   "ratio": "9:16",
+   "slug": "nostalgia-1994-summer-night",
+   "source": "PromptForge 原创模板（骨架灵感：awesome-muse-prompts 年代怀旧类，MIT；文案自写，未实跑）",
+   "tagsEn": [
+    "Nostalgia",
+    "Single light",
+    "Prop micro-motion",
+    "Empty-room"
+   ],
+   "tagsZh": [
+    "怀旧",
+    "单光源",
+    "道具微运动",
+    "无人也成立"
+   ],
+   "titleEn": "1994 Summer Night — period props, one light source",
+   "titleZh": "1994 夏夜 — 年代道具与单光源",
+   "topic": "nostalgia",
+   "video": ""
+  },
+  {
+   "cover": "../assets/showcase/covers/tpl-boyfriend-pov-convenience-store.svg",
+   "duration": 8,
+   "kind": "video",
+   "origin": "template",
+   "promptEn": "8s vertical 9:16, 24fps, handheld POV: the camera IS the boyfriend, held at chest height, subtle breathing sway, no gimbal smoothness. A young adult woman with straight bangs and long straight hair, cream knit cardigan over a white tee, stands at a convenience-store drink shelf under cool fluorescent light mixed with warm street light through the glass door. Gaze round-trip is the whole performance: 0-2s she studies two drink bottles, profile to camera, lips pursed deciding; 2-3.5s she turns and looks straight into the lens, eyebrows lift in a silent question; 3.5-5s she tucks hair behind one ear, small head tilt, eyes stay on lens; 5-6.5s she holds one bottle up toward camera until it blurs in the foreground, then pulls it back; 6.5-8s soft closed-lip smile, one slow blink, turns back to the shelf as the clip ends. Micro-flaw clean skin, light makeup, skin tone stable under mixed light. Audio: fridge hum, distant street, plastic bottle clicks; no music, no dialogue. Negatives: looking past camera, influencer face, heavy beauty filter, tongue out, teeth grin, camera orbit, subtitles, watermark.",
+   "promptZh": "8 秒竖屏 9:16、24fps，手持 POV：镜头就是男友，胸口高度，带呼吸式轻晃，不要云台丝滑。齐刘海长直发年轻女生，奶油色针织开衫配白 T，站在便利店饮料柜前，冷白荧光混着玻璃门外的暖街光。整段表演就是视线往返：0-2s 侧脸对镜头在两瓶饮料间纠结、抿嘴；2-3.5s 转头直视镜头，眉毛轻抬像在无声发问；3.5-5s 把头发掖到耳后，头微歪，眼睛不离镜头；5-6.5s 把一瓶饮料举向镜头直到前景糊掉再收回；6.5-8s 抿嘴浅笑、一次慢眨，转回货架结束。皮肤干净微瑕、淡妆，混合光下肤色稳定。声音：冰柜嗡鸣、远处街道、塑料瓶轻响；无配乐无台词。负面：视线穿过镜头、网红脸、重度美颜、吐舌、露齿笑、镜头环绕、字幕水印。",
+   "ratio": "9:16",
+   "slug": "boyfriend-pov-convenience-store",
+   "source": "PromptForge 原创模板（骨架灵感：awesome-muse-prompts 男友 POV 类，MIT；文案自写，未实跑）",
+   "tagsEn": [
+    "Boyfriend POV",
+    "Gaze round-trip",
+    "Room tone",
+    "Fresh look"
+   ],
+   "tagsZh": [
+    "男友POV",
+    "视线往返",
+    "环境声",
+    "清纯显小"
+   ],
+   "titleEn": "Boyfriend POV — late-night convenience store glance",
+   "titleZh": "男友 POV — 深夜便利店回望",
+   "topic": "pov",
+   "video": ""
+  },
+  {
+   "cover": "../assets/showcase/covers/tpl-single-event-tear-closeup.svg",
+   "duration": 8,
+   "kind": "video",
+   "origin": "template",
+   "promptEn": "8s vertical 9:16, 24fps, locked-off extreme close-up, one continuous take, simulated 85mm lens at f/2.0. A young adult woman with straight bangs and long straight hair, near-bare light makeup, micro-flaw clean skin, lit by one soft window light from frame-left, background a dark out-of-focus room. Single-event discipline: exactly ONE thing happens. 0-3s she looks down and slightly left, almost still — only breathing, one stray hair settling, eyelashes trembling once; 3.0s she lifts her eyes straight into the lens and on that same frame one tear breaks from her lower lash line and rolls down her cheek; 3-8s NOTHING new is added — she simply holds the gaze, lips parting a fraction then closing, tear reaching the jaw and stopping, one slow blink at 6s. No sobbing, no head shake, no second tear. Audio: quiet room tone and one soft breath at the eye-lift; no music, no dialogue. Negatives: crying face, scrunched features, multiple tears, mascara streaks, beauty filter, plastic skin, camera push-in, subtitles, watermark.",
+   "promptZh": "8 秒竖屏 9:16、24fps，固定机位极近特写一镜到底，模拟 85mm f/2.0。齐刘海长直发年轻女生，几乎素颜淡妆，皮肤干净微瑕，左侧一扇窗的柔光，背景暗色虚化房间。单事件纪律：全片只发生一件事。0-3s 她低头看向左下，几乎不动——只有呼吸、一缕碎发落下、睫毛轻颤一次；3.0s 抬眼直视镜头，同一帧一滴泪从下睫毛线滚落脸颊；3-8s 不再追加任何东西——只是保持对视，嘴唇微张又合上，泪滑到下颌停住，6s 一次慢眨。不抽泣、不摇头、没有第二滴泪。声音：安静房间底噪，抬眼时一声轻呼吸；无配乐无台词。负面：哭脸、五官扭曲、多滴泪、睫毛膏晕染、美颜滤镜、塑料皮肤、镜头推进、字幕水印。",
+   "ratio": "9:16",
+   "slug": "single-event-tear-closeup",
+   "source": "PromptForge 原创模板（骨架灵感：awesome-muse-prompts 电影剧情单事件类，MIT；文案自写，未实跑）",
+   "tagsEn": [
+    "Single event",
+    "Emotion close-up",
+    "No escalation",
+    "Cinematic"
+   ],
+   "tagsZh": [
+    "单事件",
+    "情绪特写",
+    "不追加",
+    "电影感"
+   ],
+   "titleEn": "Single-Event Close-Up — tear on the eye-lift frame",
+   "titleZh": "单事件特写 — 抬眼同帧落泪",
+   "topic": "cinematic",
+   "video": ""
+  },
+  {
+   "cover": "../assets/showcase/covers/tpl-selfie-gesture-loop-2s.svg",
+   "duration": 8,
+   "kind": "video",
+   "origin": "template",
+   "promptEn": "8s vertical 9:16, 24fps, front-camera selfie held at arm's length, slight handheld sway, bright creamy daylight. A young adult woman with straight bangs and long straight hair, soft rounded face, light makeup, micro-flaw clean skin, pastel knit top, plain light wall behind. Four 2-second gesture beats on a fixed rhythm, last beat returns EXACTLY to the first pose so the clip loops seamlessly: 0-2s chin resting on fist, crescent smile-eyes at lens; 2-4s both hands frame her cheeks, head tilt left, one wink; 4-6s finger-heart toward camera, fingers briefly blurring big in foreground, pursed-lip smirk; 6-8s hands drop, chin back onto fist, same smile as frame one, hold. Eye line never leaves the lens; hair and top stay identical across beats; natural blinking between beats, never mid-gesture. Audio: soft room tone only, or mute for beat-sync editing. Negatives: tongue out, teeth grin, face change between beats, extra fingers, beauty filter, plastic skin, background change, subtitles, watermark.",
+   "promptZh": "8 秒竖屏 9:16、24fps，前置自拍手臂距离，手持轻晃，奶油色明亮日光。齐刘海长直发年轻女生，柔和圆脸，淡妆，皮肤干净微瑕，浅色针织上衣，背景素色浅墙。四个 2 秒手势拍固定节奏，最后一拍精确回到首拍姿态，成片可无缝循环：0-2s 下巴搁拳头上，弯月笑眼看镜头；2-4s 双手托脸，头左歪，眨一只眼；4-6s 朝镜头比心，手指在前景短暂糊大，抿嘴坏笑；6-8s 手放下，下巴回拳头，笑容与第一帧一致，定格。视线全程不离镜头；发型上衣四拍不变；眨眼只在拍间、不在手势中途。声音：只有轻环境声，或静音留给卡点剪辑。负面：吐舌、露齿笑、拍间换脸、多指、美颜滤镜、塑料皮肤、背景变化、字幕水印。",
+   "ratio": "9:16",
+   "slug": "selfie-gesture-loop-2s",
+   "source": "PromptForge 原创模板（骨架灵感：awesome-muse-prompts 自拍 Vlog 类，MIT；文案自写，未实跑）",
+   "tagsEn": [
+    "Selfie",
+    "Gesture loop",
+    "Seamless loop",
+    "Daily content"
+   ],
+   "tagsZh": [
+    "自拍",
+    "手势循环",
+    "可循环",
+    "日更素材"
+   ],
+   "titleEn": "Selfie Gesture Loop — 2s beats, back to start pose",
+   "titleZh": "自拍手势循环 — 2 秒一拍回首姿",
+   "topic": "selfie-vlog",
+   "video": ""
+  },
+  {
+   "cover": "../assets/showcase/covers/tpl-ink-wash-metamorphosis.svg",
+   "duration": 10,
+   "kind": "video",
+   "origin": "template",
+   "promptEn": "10s horizontal 16:9, 24fps, locked-off camera on warm white rice-paper texture, Chinese ink-wash painting coming alive. Transitions happen ONLY by metamorphosis, never by cuts: 0-2.5s a single ink dot blooms into a plum branch, blossoms opening one by one, a petal detaches and drifts right; 2.5-5s the drifting petal stretches into a koi fish mid-air, ink scales rippling, it swims across leaving a wet ink wake; 5-7.5s the wake's ripples rise and fold into layered mountain ridges, mist bands sliding between peaks; 7.5-10s a tiny ink boat with one figure poles out of the mist toward frame-right, mountains dissolving back into blank paper behind it, ending on near-empty paper with one red seal stamp fading in at lower right. Ink density breathes: wet edges feather, dry-brush strokes stay scratchy; everything monochrome except the seal. Audio: single guqin plucks spaced far apart, paper-and-water ambience; no dialogue. Negatives: color, photorealism, 3D render look, hard cuts, camera movement, readable text, watermark.",
+   "promptZh": "10 秒横屏 16:9、24fps，固定机位对着暖白宣纸纹理，中国水墨画活过来。转场只靠形变、绝不切镜：0-2.5s 一滴墨晕开成梅枝，花苞逐朵打开，一片花瓣脱落向右飘；2.5-5s 飘落的花瓣在空中拉长成一条锦鲤，墨鳞泛起涟漪，游过画面留下一道湿墨水痕；5-7.5s 水痕的涟漪升起折叠成层叠山峦，雾带在峰间滑动；7.5-10s 一叶小舟载一人撑篙从雾中向画面右侧驶出，身后群山溶回空白宣纸，结尾近乎空纸，右下角一枚朱红印章淡入。墨色会呼吸：湿边羽化、枯笔保持毛糙；除印章外全单色。声音：稀疏的单声古琴、纸与水的环境声；无台词。负面：彩色、照片写实、3D 渲染感、硬切、镜头移动、可读文字、水印。",
+   "ratio": "16:9",
+   "slug": "ink-wash-metamorphosis",
+   "source": "PromptForge 原创模板（骨架灵感：awesome-muse-prompts 国风类，MIT；文案自写，未实跑）",
+   "tagsEn": [
+    "Chinese ink",
+    "Metamorphosis",
+    "Morph transition",
+    "Brand film"
+   ],
+   "tagsZh": [
+    "国风",
+    "水墨",
+    "形变转场",
+    "品牌片"
+   ],
+   "titleEn": "Ink-Wash Metamorphosis — one form becomes the next",
+   "titleZh": "国风水墨形变 — 一物变一物",
+   "topic": "ancient",
+   "video": ""
+  },
   {
    "cover": "../assets/showcase/closeup-selfie.jpg",
    "duration": 10,
@@ -388,8 +523,18 @@
    "labelEn": "History Explainer",
    "labelZh": "历史科普",
    "slug": "history"
+  },
+  {
+   "labelEn": "Nostalgia",
+   "labelZh": "怀旧年代",
+   "slug": "nostalgia"
+  },
+  {
+   "labelEn": "Boyfriend POV",
+   "labelZh": "男友 POV",
+   "slug": "pov"
   }
  ],
- "updated": "2026-12-17",
- "version": 1
+ "updated": "2026-12-20",
+ "version": 2
 }

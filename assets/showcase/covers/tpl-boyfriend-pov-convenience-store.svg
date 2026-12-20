@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="960" viewBox="0 0 720 960">
+<rect width="720" height="960" fill="#080d0b"/>
+<circle cx="360" cy="360" r="300" fill="#34d399" opacity="0.08"/>
+<circle cx="360" cy="360" r="190" fill="#34d399" opacity="0.10"/>
+<text x="360" y="150" font-size="30" fill="#34d399" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif">PromptForge · 原创模板</text>
+<text x="360" y="380" font-size="64" font-weight="700" fill="#f0f8f3" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif">男友 POV</text><text x="360" y="472" font-size="64" font-weight="700" fill="#f0f8f3" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif">深夜便利店回望</text>
+<text x="360" y="604" font-size="28" fill="#96aa9e" text-anchor="middle" font-family="sans-serif">Boyfriend POV</text>
+<line x1="270" y1="820" x2="450" y2="820" stroke="#34d399" stroke-width="4"/>
+</svg>

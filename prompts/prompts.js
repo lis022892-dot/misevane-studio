@@ -10,21 +10,21 @@
   try { state.lang = localStorage.getItem("pf-prompts-lang") || "zh"; } catch (e) {}
 
   var UI = {
-    zh: { kicker: "自家实跑 · 条条有成片", h1: "提示词库",
-      sub: "这里每条提示词都对应一条我们真跑出来的成片。标「实跑原文」的是生成时用的原稿；标「复现版」的是原稿未留存、按成片反推的可复现版本，不冒充原稿。复制走，改成你的。",
+    zh: { kicker: "自家实跑 + 原创模板", h1: "提示词库",
+      sub: "标「实跑原文」的是生成时用的原稿；标「复现版」的是按成片反推的可复现版本；标「原创模板」的是我们按自家公式新写的模板、尚未实跑，不冒充成片。复制走，改成你的。",
       ctaForge: "← 回 Studio 自己生成", ctaPose: "姿势参考台 →", all: "全部",
       searchPh: "搜标题 / 标签 / 提示词…", copy: "一键复制提示词", copied: "已复制 ✓",
       play: "▶ 播放成片", more: "加载更多", empty: "没有匹配的条目，换个分类或关键词试试。",
-      original: "实跑原文", reproduction: "复现版", sec: "秒",
+      original: "实跑原文", reproduction: "复现版", template: "原创模板", sec: "秒",
       count: function (n, total) { return "共 " + total + " 条 · 当前显示 " + n + " 条"; },
       foot: "出处口径：自家实跑条目标 PromptForge 生成；句式灵感来自公开社区时在条目内标注来源。封面与成片均为自家素材。",
       langBtn: "EN", themeSimple: "简洁版", themeVivid: "新版" },
-    en: { kicker: "Our own runs · every entry has a finished film", h1: "Prompt Library",
-      sub: "Every prompt here maps to a film we actually generated. “Original” means the exact text used; “Reproduction” means the original was not kept and this is a reproducible version reverse-written from the film — never passed off as the original. Copy it, make it yours.",
+    en: { kicker: "Our runs + original templates", h1: "Prompt Library",
+      sub: "“Original” is the exact text we generated with; “Reproduction” is reverse-written from the finished film; “Template” is newly written with our own formula and not yet run — never passed off as a finished film. Copy it, make it yours.",
       ctaForge: "← Back to Studio", ctaPose: "Pose reference studio →", all: "All",
       searchPh: "Search titles / tags / prompts…", copy: "Copy prompt", copied: "Copied ✓",
       play: "▶ Play film", more: "Load more", empty: "No matches — try another topic or keyword.",
-      original: "Original", reproduction: "Reproduction", sec: "s",
+      original: "Original", reproduction: "Reproduction", template: "Template", sec: "s",
       count: function (n, total) { return total + " entries · showing " + n; },
       foot: "Provenance: in-house runs are marked PromptForge-generated; phrasing inspired by public community posts is credited inside the entry. Covers and films are our own material.",
       langBtn: "中文", themeSimple: "Simple", themeVivid: "Vivid" }
@@ -82,7 +82,7 @@
         play + "</div>" +
       '<div class="plibbody"><h3>' + esc(zh ? p.titleZh : p.titleEn) + "</h3>" +
       '<div class="plibmeta"><span class="plibbadge origin-' + esc(p.origin) + '">' +
-        esc(p.origin === "original" ? t("original") : t("reproduction")) + "</span>" +
+        esc(p.origin === "original" ? t("original") : p.origin === "template" ? t("template") : t("reproduction")) + "</span>" +
         '<span class="plibbadge">' + esc(p.ratio) + (p.kind === "image" ? "" : " · " + esc(p.duration) + esc(t("sec"))) + "</span>" +
         tags + "</div>" +
       '<div class="plibprompt">' + esc(plang === "zh" ? p.promptZh : p.promptEn) + "</div>" +
@@ -178,7 +178,7 @@
 
   applyChrome();
   $("count").textContent = state.lang === "zh" ? "加载中…" : "Loading…";
-  fetch("../data/prompts.json?v=20261216a").then(function (r) {
+  fetch("../data/prompts.json?v=20261220a").then(function (r) {
     if (!r.ok) throw new Error("HTTP " + r.status);
     return r.json();
   }).then(function (data) {
