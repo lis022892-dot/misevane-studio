@@ -121,7 +121,7 @@ color:#ffd75e;padding:7px 18px;border-radius:999px;font-size:13px;z-index:3;disp
 <div id="toast"></div>
 <div id="lb"><div id="lbCount"></div><div id="lbBadge"></div><button id="lbClose" aria-label="关闭">✕</button><button class="lbBtn" id="lbPrev" aria-label="上一张">‹</button><img id="lbImg" alt=""><button class="lbBtn" id="lbNext" aria-label="下一张">›</button><div id="lbCap"></div><div class="lbAct"><button id="lbAdd">加入合成台</button><button id="lbFav">★ 收藏</button><button id="lbDl">下载原图</button></div></div>
 <script>
-const V="20261220c";let D=[],loaded=0,chunks=[],filter="all",season="all",type="all",typeKind="all",q="",shown=0,favOnly=false;const PAGE=30;
+const V="20261221a";let D=[],loaded=0,chunks=[],filter="all",season="all",type="all",typeKind="all",q="",shown=0,favOnly=false;const PAGE=30;
 const keyOf=x=>x.kind+"|"+x.name;
 let favs=new Set(JSON.parse(localStorage.getItem("ownFavs")||"[]"));
 const compose={portrait:null,costume:null,pose:null,accessories:[]};
@@ -131,7 +131,10 @@ const grid=document.getElementById("grid"),more=document.getElementById("more");
 const KIND={pose:"姿势",costume:"服装",portrait:"人像",accessory:"饰品"};
 async function loadChunk(){if(loaded>=chunks.length)return false;const r=await fetch("data/"+chunks[loaded++]+"?v="+V);D.push(...await r.json());return true}
 let loading=null;function loadAll(){if(!chunks.length)return Promise.resolve();if(!loading)loading=(async()=>{while(await loadChunk()){}})();return loading}
-function visible(){return D.filter(x=>(filter==="all"||x.kind===filter)&&(type==="all"||(x.kind===typeKind&&x.type===type))&&(season==="all"||x.season===season)&&(!favOnly||favs.has(keyOf(x)))&&(!q||x.name.includes(q)||(x.type||"").includes(q)||(x.src||"").includes(q)||(KIND[x.kind]||"").includes(q)))}
+/* 排序（2026-12-21 用户定）：人像/姿势页签最新入库在最上面（数据按入库顺序追加，倒序即最新在前）；服装页签随机打乱（每次切到服装重新洗牌，分页/灯箱内顺序稳定）；全部/饰品保持原序 */
+let costumeRank=new Map(),needShuffle=false;
+function shuffleCostume(){const pool=D.filter(x=>x.kind==="costume");for(let i=pool.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[pool[i],pool[j]]=[pool[j],pool[i]]}costumeRank=new Map(pool.map((x,i)=>[x,i]));needShuffle=false}
+function visible(){const v=D.filter(x=>(filter==="all"||x.kind===filter)&&(type==="all"||(x.kind===typeKind&&x.type===type))&&(season==="all"||x.season===season)&&(!favOnly||favs.has(keyOf(x)))&&(!q||x.name.includes(q)||(x.type||"").includes(q)||(x.src||"").includes(q)||(KIND[x.kind]||"").includes(q)));if(filter==="portrait"||filter==="pose")return v.reverse();if(filter==="costume")return v.sort((a,b)=>(costumeRank.get(a)??1e9)-(costumeRank.get(b)??1e9));return v}
 function render(){const v=visible();const slice=v.slice(shown,shown+PAGE);shown+=slice.length;
  for(const x of slice){const d=document.createElement("div");d.className="card";d.innerHTML=`<img loading="lazy" src="${x.img}" alt="${x.name}"><div class="meta">${x.name}${x.type?`<span class="tag">${x.type}</span>`:""}<span class="tag">${x.season||"通用"}</span><div class="src">${x.src}</div></div>`;const im=d.querySelector("img");im.onclick=()=>openLb(x);const pre=()=>fullSrc(x);im.addEventListener("mouseenter",pre,{once:true});im.addEventListener("touchstart",pre,{once:true,passive:true});
   const acts=document.createElement("div");acts.className="acts";
@@ -141,7 +144,7 @@ function render(){const v=visible();const slice=v.slice(shown,shown+PAGE);shown+
   fv.onclick=()=>{toggleFav(x);fv.classList.toggle("on",favs.has(keyOf(x)));fv.textContent=favs.has(keyOf(x))?"★ 已收藏":"☆ 收藏";if(favOnly)reset()};
   acts.append(add,fv);d.appendChild(acts);grid.appendChild(d)}
  more.textContent=shown<v.length?"下滑加载更多":`— 共 ${v.length} 条 —`}
-async function reset(){shown=0;grid.innerHTML="";if(season!=="all"||q||type!=="all")await loadAll();render()}
+async function reset(){shown=0;grid.innerHTML="";if(season!=="all"||q||type!=="all"||filter==="portrait"||filter==="pose"||filter==="costume")await loadAll();if(filter==="costume"&&needShuffle)shuffleCostume();render()}
 /* 三库索引：姿势按动作、服装按类型、人像按发型，type 字段动态生成带条数；全部视图三行都显示，单库视图只显示该库 */
 const INDEX_LAB={pose:"姿势动作",costume:"服装类型",portrait:"人像发型",accessory:"饰品类型"};
 function buildIndexTabs(){const box=document.getElementById("indexRows");box.innerHTML="";
@@ -155,7 +158,7 @@ function buildIndexTabs(){const box=document.getElementById("indexRows");box.inn
   for(const t of Object.keys(c).sort((a,b)=>c[b]-c[a])){const b=document.createElement("button");
    b.textContent=`${t} ${c[t]}`;if(typeKind===k&&type===t)b.classList.add("on");
    b.onclick=async()=>{type=t;typeKind=k;
-    if(filter!==k){filter=k;document.querySelectorAll("#kindTabs button").forEach(x=>x.classList.toggle("on",x.dataset.k===k))}
+    if(filter!==k){filter=k;if(k==="costume")needShuffle=true;document.querySelectorAll("#kindTabs button").forEach(x=>x.classList.toggle("on",x.dataset.k===k))}
     buildIndexTabs();await reset()};
    row.appendChild(b)}
   box.appendChild(row)}}
@@ -190,7 +193,7 @@ document.addEventListener("keydown",e=>{if(!lb.classList.contains("open"))return
 let tx=null;lb.addEventListener("touchstart",e=>tx=e.touches[0].clientX,{passive:true});
 lb.addEventListener("touchend",e=>{if(tx===null)return;const dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>40)stepLb(dx<0?1:-1);tx=null},{passive:true});
 new IntersectionObserver(async e=>{if(e[0].isIntersecting){if(visible().length<=shown)await loadAll();render()}}).observe(more);
-document.querySelectorAll("#kindTabs button").forEach(b=>b.onclick=async()=>{document.querySelectorAll("#kindTabs button").forEach(x=>x.classList.remove("on"));b.classList.add("on");filter=b.dataset.k;type="all";typeKind="all";buildIndexTabs();await reset()});
+document.querySelectorAll("#kindTabs button").forEach(b=>b.onclick=async()=>{document.querySelectorAll("#kindTabs button").forEach(x=>x.classList.remove("on"));b.classList.add("on");filter=b.dataset.k;if(filter==="costume")needShuffle=true;type="all";typeKind="all";buildIndexTabs();await reset()});
 document.querySelectorAll("#seasonTabs button").forEach(b=>b.onclick=async()=>{document.querySelectorAll("#seasonTabs button").forEach(x=>x.classList.remove("on"));b.classList.add("on");season=b.dataset.s;await reset()});
 document.getElementById("q").oninput=async e=>{q=e.target.value.trim();await reset()};
 
