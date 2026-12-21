@@ -1,5 +1,6 @@
 <!doctype html><html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Cache-Control" content="no-cache">
 <title>Forge 自研参考库</title><link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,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"><link rel="apple-touch-icon" href="favicon.svg">
+<script>const V="20261222a";window.__boot=(async()=>{const man=await(await fetch("data/manifest.json?v="+V)).json();const cs=man.chunks.map(c=>typeof c==="string"?{f:c,v:V}:c);const [meta,first]=await Promise.all([fetch("data/meta.json?v="+V).then(r=>r.ok?r.json():null).catch(()=>null),cs.length?fetch("data/"+cs[0].f+"?v="+cs[0].v).then(r=>r.json()):Promise.resolve([])]);return{man,cs,meta,first}})().catch(()=>null);if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{})</script>
 <style>
 :root{--bg:#0a0f0d;--panel:#101613;--panel2:#151c18;--line:rgba(255,255,255,.08);--line2:rgba(255,255,255,.14);
 --text:#f2f5f3;--muted:#9aa7a0;--faint:#6b7871;--emerald:#2ee6a8;--emerald-dim:rgba(46,230,168,.14);
@@ -75,6 +76,7 @@ background:rgba(0,0,0,.72);color:#fff;border:1px solid rgba(255,255,255,.35);z-i
 .accLab{color:var(--faint);font-size:12px}
 .slot b{position:absolute;left:0;right:0;bottom:0;background:rgba(6,20,15,.78);color:#c9f5e3;font-size:11px;text-align:center;font-weight:500;padding:2px 0}
 #dlSheet{background:var(--emerald);color:#06231a;border-color:var(--emerald);font-weight:700;box-shadow:0 8px 24px rgba(46,230,168,.25)}
+#composeToggle{display:none}
 #promptOut{height:52px;width:100%;margin-top:12px;background:rgba(0,0,0,.32);color:#cfe0d8;border:1px solid var(--line);border-radius:14px;
 padding:12px 14px;font-size:13px;line-height:1.65;box-sizing:border-box;resize:vertical;outline:none}
 #promptOut:focus{border-color:rgba(46,230,168,.45)}
@@ -106,6 +108,9 @@ color:#ffd75e;padding:7px 18px;border-radius:999px;font-size:13px;z-index:3;disp
  .meta{font-size:13px;padding:10px 11px 2px}.card .acts{padding:9px 10px 11px}
  #compose{bottom:8px;padding:13px 14px;border-radius:18px}
  .slot{width:44px;height:54px}
+ #composeToggle{display:inline-block;padding:6px 14px;font-size:12px}
+ #compose.collapsed{padding:10px 14px}
+ #compose.collapsed .slot,#compose.collapsed .accLab,#compose.collapsed #accSlots,#compose.collapsed #dlSheet,#compose.collapsed #copyZh,#compose.collapsed #copyEn,#compose.collapsed #clearCompose,#compose.collapsed #promptOut{display:none}
  #promptOut{height:42px}
  #compose .row{gap:8px}
  #lbPrev{left:8px}#lbNext{right:8px}.lbBtn{width:42px;height:42px}
@@ -117,11 +122,11 @@ color:#ffd75e;padding:7px 18px;border-radius:999px;font-size:13px;z-index:3;disp
 <div id="indexRows"></div>
 <div class="tabs" id="seasonTabs"><span class="lab">季节</span><button data-s="all" class="on">全部</button><button data-s="春">春</button><button data-s="夏">夏</button><button data-s="秋">秋</button><button data-s="冬">冬</button><button data-s="通用">通用</button></div>
 </div><div class="grid" id="grid"></div><div id="more">下滑加载更多</div>
-<div id="compose"><div class="row"><span class="composeLab">合成台</span><div class="slot" id="slot-portrait">人像</div><div class="slot" id="slot-costume">服装</div><div class="slot" id="slot-pose">姿势</div><span class="accLab">饰品（可多加）</span><div id="accSlots"></div><button id="dlSheet">下载拼图</button><button id="copyZh">复制中文提示词</button><button id="copyEn">Copy EN prompt</button><button id="clearCompose">清空</button></div><textarea id="promptOut" rows="3" readonly placeholder="人像/服装/姿势各选一张，饰品可加多件，这里自动组装中英提示词"></textarea></div>
+<div id="compose"><div class="row"><span class="composeLab">合成台</span><button id="composeToggle" aria-expanded="true">收起</button><div class="slot" id="slot-portrait">人像</div><div class="slot" id="slot-costume">服装</div><div class="slot" id="slot-pose">姿势</div><span class="accLab">饰品（可多加）</span><div id="accSlots"></div><button id="dlSheet">下载拼图</button><button id="copyZh">复制中文提示词</button><button id="copyEn">Copy EN prompt</button><button id="clearCompose">清空</button></div><textarea id="promptOut" rows="3" readonly placeholder="人像/服装/姿势各选一张，饰品可加多件，这里自动组装中英提示词"></textarea></div>
 <div id="toast"></div>
 <div id="lb"><div id="lbCount"></div><div id="lbBadge"></div><button id="lbClose" aria-label="关闭">✕</button><button class="lbBtn" id="lbPrev" aria-label="上一张">‹</button><img id="lbImg" alt=""><button class="lbBtn" id="lbNext" aria-label="下一张">›</button><div id="lbCap"></div><div class="lbAct"><button id="lbAdd">加入合成台</button><button id="lbFav">★ 收藏</button><button id="lbDl">下载原图</button></div></div>
 <script>
-const V="20261221b";let D=[],loaded=0,chunks=[],filter="all",season="all",type="all",typeKind="all",q="",shown=0,favOnly=false;const PAGE=30;
+let D=[],META=null,chunkData=[],chunks=[],filter="all",season="all",type="all",typeKind="all",q="",shown=0,favOnly=false;const PAGE=30;
 const keyOf=x=>x.kind+"|"+x.name;
 let favs=new Set(JSON.parse(localStorage.getItem("ownFavs")||"[]"));
 const compose={portrait:null,costume:null,pose:null,accessories:[]};
@@ -129,14 +134,23 @@ function toast(m){const t=document.getElementById("toast");t.textContent=m;t.sty
 function saveFavs(){localStorage.setItem("ownFavs",JSON.stringify([...favs]))}
 const grid=document.getElementById("grid"),more=document.getElementById("more");
 const KIND={pose:"姿势",costume:"服装",portrait:"人像",accessory:"饰品"};
-async function loadChunk(){if(loaded>=chunks.length)return false;const r=await fetch("data/"+chunks[loaded++]+"?v="+V);D.push(...await r.json());return true}
-let loading=null;function loadAll(){if(!chunks.length)return Promise.resolve();if(!loading)loading=(async()=>{while(await loadChunk()){}})();return loading}
+function rebuildD(){D=[];for(const c of chunkData)if(c)D.push(...c)}
+const chunkJobs={};
+function loadChunkAt(i){if(chunkData[i])return Promise.resolve(true);if(i>=chunks.length)return Promise.resolve(false);
+ if(!chunkJobs[i])chunkJobs[i]=fetch("data/"+chunks[i].f+"?v="+chunks[i].v).then(r=>r.json()).then(d=>{chunkData[i]=d;rebuildD();return true}).catch(()=>{delete chunkJobs[i];return false});
+ return chunkJobs[i]}
+function allLoaded(){return chunks.length>0&&chunkData.filter(Boolean).length>=chunks.length}
+async function loadNext(){const i=chunkData.findIndex((c,j)=>!c&&j<chunks.length);const idx=i<0?chunkData.length:i;return idx<chunks.length?loadChunkAt(idx):false}
+let loading=null;function loadAll(){if(!chunks.length||allLoaded())return Promise.resolve();
+ if(!loading)loading=(async()=>{const miss=chunks.map((_,i)=>i).filter(i=>!chunkData[i]);let k=0;
+  await Promise.all(Array.from({length:Math.min(6,miss.length)},async()=>{while(k<miss.length)await loadChunkAt(miss[k++])}))})();
+ return loading}
 /* 排序（2026-12-21 用户定）：人像/姿势页签最新入库在最上面（数据按入库顺序追加，倒序即最新在前）；服装页签随机打乱（每次切到服装重新洗牌，分页/灯箱内顺序稳定）；全部/饰品保持原序 */
 let costumeRank=new Map(),needShuffle=false;
 function shuffleCostume(){const pool=D.filter(x=>x.kind==="costume");for(let i=pool.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[pool[i],pool[j]]=[pool[j],pool[i]]}costumeRank=new Map(pool.map((x,i)=>[x,i]));needShuffle=false}
 function visible(){const v=D.filter(x=>(filter==="all"||x.kind===filter)&&(type==="all"||(x.kind===typeKind&&x.type===type))&&(season==="all"||x.season===season)&&(!favOnly||favs.has(keyOf(x)))&&(!q||x.name.includes(q)||(x.type||"").includes(q)||(x.src||"").includes(q)||(KIND[x.kind]||"").includes(q)));if(filter==="portrait"||filter==="pose")return v.reverse();if(filter==="costume")return v.sort((a,b)=>(costumeRank.get(a)??1e9)-(costumeRank.get(b)??1e9));return v}
 function render(){const v=visible();const slice=v.slice(shown,shown+PAGE);shown+=slice.length;
- for(const x of slice){const d=document.createElement("div");d.className="card";d.innerHTML=`<img loading="lazy" src="${x.img}" alt="${x.name}"><div class="meta">${x.name}${x.type?`<span class="tag">${x.type}</span>`:""}<span class="tag">${x.season||"通用"}</span><div class="src">${x.src}</div></div>`;const im=d.querySelector("img");im.onclick=()=>openLb(x);const pre=()=>fullSrc(x);im.addEventListener("mouseenter",pre,{once:true});im.addEventListener("touchstart",pre,{once:true,passive:true});
+ for(const x of slice){const d=document.createElement("div");d.className="card";d.innerHTML=`<img loading="lazy" src="${x.img}" alt="${x.name}"><div class="meta">${x.name}${x.type?`<span class="tag">${x.type}</span>`:""}<span class="tag">${x.season||"通用"}</span><div class="src">${x.src}</div></div>`;const im=d.querySelector("img");im.onclick=()=>openLb(x);let preT=null;im.addEventListener("mouseenter",()=>{preT=setTimeout(()=>fullSrc(x),250)});im.addEventListener("mouseleave",()=>clearTimeout(preT));im.addEventListener("touchstart",()=>fullSrc(x),{once:true,passive:true});
   const acts=document.createElement("div");acts.className="acts";
   const add=document.createElement("button");const inC=()=>x.kind==="accessory"?compose.accessories.includes(x):compose[x.kind]===x;const paintAdd=()=>{add.textContent=inC()?"✓ 已在合成台":"加入合成台";add.classList.toggle("picked",inC())};paintAdd();
   add.onclick=()=>{addToCompose(x);paintAdd()};
@@ -149,7 +163,7 @@ async function reset(){shown=0;grid.innerHTML="";if(season!=="all"||q||type!=="a
 const INDEX_LAB={pose:"姿势动作",costume:"服装类型",portrait:"人像发型",accessory:"饰品类型"};
 function buildIndexTabs(){const box=document.getElementById("indexRows");box.innerHTML="";
  const kinds=filter==="all"?["pose","costume","portrait","accessory"]:[filter];
- for(const k of kinds){const c={};for(const x of D)if(x.kind===k&&x.type)c[x.type]=(c[x.type]||0)+1;
+ for(const k of kinds){const c={};for(const x of (META||D))if(x.kind===k&&x.type)c[x.type]=(c[x.type]||0)+1;
   if(!Object.keys(c).length)continue;
   const row=document.createElement("div");row.className="tabs";
   row.innerHTML=`<span class="lab">${INDEX_LAB[k]}</span>`;
@@ -192,7 +206,9 @@ lb.onclick=e=>{if(e.target===lb)closeLb()};
 document.addEventListener("keydown",e=>{if(!lb.classList.contains("open"))return;if(e.key==="Escape")closeLb();if(e.key==="ArrowLeft")stepLb(-1);if(e.key==="ArrowRight")stepLb(1)});
 let tx=null;lb.addEventListener("touchstart",e=>tx=e.touches[0].clientX,{passive:true});
 lb.addEventListener("touchend",e=>{if(tx===null)return;const dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>40)stepLb(dx<0?1:-1);tx=null},{passive:true});
-new IntersectionObserver(async e=>{if(e[0].isIntersecting){if(visible().length<=shown)await loadAll();render()}}).observe(more);
+let ioBusy=false;new IntersectionObserver(async e=>{if(!e[0].isIntersecting||ioBusy)return;ioBusy=true;
+ if(visible().length<=shown&&!allLoaded()){if(filter==="all"&&season==="all"&&type==="all"&&!q&&!favOnly)await loadNext();else await loadAll()}
+ render();ioBusy=false}).observe(more);
 document.querySelectorAll("#kindTabs button").forEach(b=>b.onclick=async()=>{document.querySelectorAll("#kindTabs button").forEach(x=>x.classList.remove("on"));b.classList.add("on");filter=b.dataset.k;if(filter==="costume")needShuffle=true;type="all";typeKind="all";buildIndexTabs();await reset()});
 document.querySelectorAll("#seasonTabs button").forEach(b=>b.onclick=async()=>{document.querySelectorAll("#seasonTabs button").forEach(x=>x.classList.remove("on"));b.classList.add("on");season=b.dataset.s;await reset()});
 document.getElementById("q").oninput=async e=>{q=e.target.value.trim();await reset()};
@@ -213,7 +229,7 @@ function paintCompose(){for(const k of["portrait","costume","pose"]){const el=do
   d.querySelector("img").onclick=()=>openLb(x);
   d.querySelector(".rm").onclick=e=>{e.stopPropagation();compose.accessories=compose.accessories.filter(y=>y!==x);paintCompose();reset()};
   box.appendChild(d)}
- document.getElementById("promptOut").value=buildPrompt("zh")}
+ document.getElementById("promptOut").value=buildPrompt("zh");const _ct=document.getElementById("composeToggle");if(_ct&&_ct.dataset.ready)paintComposeToggle()}
 function buildPrompt(lang){const p=compose.portrait,c=compose.costume,o=compose.pose,acc=compose.accessories;
  if(!p&&!c&&!o&&!acc.length)return "";
  if(lang==="en")return `Three-reference synthesis: ${p?`portrait reference "${p.name}" (same face and hairstyle, youthful East Asian look, eyes open and bright, never squinting)`:"original youthful East Asian face, eyes open and bright"}; ${c?`outfit reference "${c.name}"${c.type?` (${c.type} style)`:""}, full outfit as shown`:"stylish outfit"}; ${o?`pose reference "${o.name}", match the body pose exactly`:"natural standing pose"}. ${acc.length?`Accessories (${acc.length}): ${acc.map(a=>`"${a.name}"`).join(", ")}, worn naturally in the right places; `:""}Photorealistic, clean makeup, fine skin texture with only slight natural traces, bright creamy daylight, pure white background, full body in frame.`;
@@ -227,6 +243,12 @@ document.getElementById("dlSheet").onclick=async()=>{const items=[compose.portra
  const W=480,H=640,cv=document.createElement("canvas");cv.width=W*items.length;cv.height=H;const ctx=cv.getContext("2d");ctx.fillStyle="#fff";ctx.fillRect(0,0,cv.width,H);
  for(let i=0;i<items.length;i++){await new Promise(res=>{const im=new Image();im.onload=()=>{const sc=Math.max(W/im.width,H/im.height),w=im.width*sc,h=im.height*sc;ctx.drawImage(im,i*W+(W-w)/2,(H-h)/2,w,h);res()};im.onerror=res;im.src=items[i].img})}
  const a=document.createElement("a");a.download="forge-ref-sheet.png";a.href=cv.toDataURL("image/png");a.click();toast("拼图已下载，发给生成端合成")};
+const composeEl=document.getElementById("compose"),composeToggle=document.getElementById("composeToggle");
+function paintComposeToggle(){const n=[compose.portrait,compose.costume,compose.pose].filter(Boolean).length+compose.accessories.length;
+ const c=composeEl.classList.contains("collapsed");composeToggle.textContent=c?`展开${n?`（已选${n}）`:""}`:"收起";composeToggle.setAttribute("aria-expanded",String(!c))}
+if(matchMedia("(max-width:720px)").matches)composeEl.classList.add("collapsed");
+composeToggle.onclick=()=>{composeEl.classList.toggle("collapsed");paintComposeToggle()};
+composeToggle.dataset.ready="1";paintComposeToggle();
 document.getElementById("randBtn").onclick=async()=>{await loadAll();
  for(const k of["portrait","costume","pose"]){const pool=D.filter(x=>x.kind===k);if(pool.length)compose[k]=pool[Math.floor(Math.random()*pool.length)]}
  const ap=D.filter(x=>x.kind==="accessory");compose.accessories=[];for(let i=0;i<Math.min(2,ap.length);i++){const x=ap[Math.floor(Math.random()*ap.length)];if(!compose.accessories.includes(x))compose.accessories.push(x)}
@@ -235,5 +257,11 @@ document.getElementById("favBtn").onclick=async e=>{favOnly=!favOnly;e.target.cl
 document.getElementById("lbAdd").onclick=()=>{const x=lbList[lbIdx];if(x)addToCompose(x)};
 document.getElementById("lbFav").onclick=()=>{const x=lbList[lbIdx];if(x)toggleFav(x)};
 document.getElementById("lbDl").onclick=async()=>{const x=lbList[lbIdx];if(!x)return;const a=document.createElement("a");a.download=x.name+".webp";a.href=await fullSrc(x);a.click()};
-(async()=>{const man=await(await fetch("data/manifest.json?v="+V)).json();chunks=man.chunks;document.getElementById("count").textContent=`共 ${man.total} 条自家生成参考 · 姿势 / 服装 / 人像 / 饰品 · 索引筛选 · 合成台三参考拼图与提示词 · 点图看高清 · v${V}`;await loadChunk();render();await loadAll();buildIndexTabs();if(shown<visible().length)render();if(location.hash==="#autotest"&&D.length)openLb(D[0])})();
+(async()=>{const boot=await window.__boot;let man;
+ if(boot){man=boot.man;chunks=boot.cs;META=boot.meta;chunkData[0]=boot.first;rebuildD()}
+ else{man=await(await fetch("data/manifest.json?v="+V)).json();chunks=man.chunks.map(c=>typeof c==="string"?{f:c,v:V}:c);await loadChunkAt(0)}
+ document.getElementById("count").textContent=`共 ${man.total} 条自家生成参考 · 姿势 / 服装 / 人像 / 饰品 · 索引筛选 · 合成台三参考拼图与提示词 · 点图看高清 · v${V}`;
+ render();buildIndexTabs();
+ if(location.hash==="#autotest"&&D.length)openLb(D[0]);
+ setTimeout(()=>{if(!document.hidden)loadAll().then(()=>{buildIndexTabs();if(shown<visible().length&&filter==="all")render()})},3500)})();
 </script></div></body></html>
