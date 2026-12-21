@@ -476,6 +476,195 @@
    "titleZh": "阴天窗光极近特写 — 移目与慢眨眼",
    "topic": "selfie-vlog",
    "video": "../assets/showcase/window-gaze-blink.mp4"
+  },
+  {
+   "cover": "../assets/showcase/covers/tpl-korean-cream-mirror-selfie-trio.svg",
+   "duration": 0,
+   "kind": "image",
+   "origin": "template",
+   "promptEn": "[Basic frame] 3:4 vertical, phone original-camera look. Generate three separate photos, no collage, no grid: same girl, same outfit, same room, same grade, only the pose changes. [Subject] Young adult woman with straight bangs and long straight hair, youthful soft round face, near-bare light makeup, clean micro-flaw skin (fine texture, natural light falloff, no piled-on freckles or redness, no plastic smoothing). If a casting reference is attached, her face follows it exactly. [Outfit] Cream-white loose knit cardigan over a white tee, pale-blue relaxed jeans, white sneakers; real knit texture and fabric creases. [Scene] Minimal cream bedroom, plain rice-beige wardrobe doors across the back wall, dark walnut full-length mirror frame visible only at both frame edges, pale grey floor, no clutter. [Three poses] 1) Facing the mirror, phone held beside her face without covering it, other hand lightly gripping the cuff, weight on one leg. 2) Body turned about 30 degrees, one leg stepped forward, free hand on her waist, eyes into the mirror lens. 3) Legs lightly crossed, one hand tucking hair behind an ear, pressed-lip smile. [Composition & lens] Near full-body, headroom above, cropped near the ankles; phone main-camera perspective, slightly high angle, mirror and door verticals kept straight, no wide-angle stretch. [Light & color] Soft warm-white indoor light, shallow shadows; cream, rice-beige and pale blue, low-saturation warm grade, never grey or heavily yellow. [Texture & negatives] Real phone photography, slight soft focus, individual hair strands; no face change, no outfit drift between the three, no tongue out, no teeth grin, no extra fingers, no limb distortion, no heavy beauty filter, no watermark or text.",
+   "promptZh": "【基础画幅】3:4 竖幅，手机原相机直出感。生成三张独立照片，不拼图不宫格：同一个人、同一套衣服、同一个房间、同一影调，只换姿势。【人物】齐刘海长直发年轻女生，清纯显小，柔和圆脸，几乎素颜淡妆，皮肤干净微瑕（细腻纹理、自然明暗，不堆雀斑泛红、不塑料磨皮）。如附定妆参考图，脸以参考图为准不重塑。【服装】奶油白宽松针织开衫配白 T，浅蓝宽松牛仔裤，白色运动鞋，针织纹理和衣褶真实。【场景】奶油色极简卧室，浅米色柜门整面墙，深胡桃木全身镜边框只在画面两侧露出，地面浅灰，无杂物。【三张姿势】一：正面站镜前，手机举到脸侧不挡脸，另一手轻抓袖口，重心偏一侧；二：身体侧转约 30 度，一腿前探，空闲手搭腰，视线看镜中镜头；三：双腿轻交叉，一手整理耳侧碎发，抿嘴浅笑。【构图镜头】近全身，头顶留白，拍到脚踝，手机主摄标准视角微俯，镜框与柜门竖线保持笔直，不广角拉伸。【光线色彩】室内柔和暖白光均匀铺面，阴影浅；奶油白+浅米+浅蓝低饱和暖调，不发灰不严重泛黄。【质感负面】真实手机摄影，轻微柔焦，发丝根根分明；禁止换脸、三张衣服不一致、吐舌、露齿大笑、多指、肢体畸变、重度美颜、水印文字。",
+   "ratio": "3:4",
+   "slug": "korean-cream-mirror-selfie-trio",
+   "source": "PromptForge 原创模板（骨架灵感：OpenNana 提示词图库同类条目结构，2026-12-21 抽样学习；文案自写，未实跑）",
+   "tagsEn": [
+    "Mirror selfie",
+    "Korean cream",
+    "Trio consistency",
+    "Fresh look"
+   ],
+   "tagsZh": [
+    "镜面自拍",
+    "韩系奶油风",
+    "三连一致性",
+    "清纯显小"
+   ],
+   "titleEn": "Korean Cream Mirror Selfie Trio — same girl, same outfit, three poses",
+   "titleZh": "韩系奶油镜面自拍三连 — 同人同装只换姿势",
+   "topic": "selfie-vlog",
+   "video": ""
+  },
+  {
+   "cover": "../assets/showcase/covers/tpl-ccd-direct-flash-night-portrait.svg",
+   "duration": 0,
+   "kind": "image",
+   "origin": "template",
+   "promptEn": "[Basic frame] 3:4 vertical, old CCD compact-camera direct-flash photo, outdoors at night. [Subject] Young adult woman with straight bangs and long straight hair, youthful look, light makeup, clean micro-flaw skin that keeps natural blood color under flash instead of going chalk white, small bright flash catchlights in the eyes. [Outfit] Pale cropped knit top with high-waist relaxed trousers, everyday Korean youth styling, real fabric creases. [Scene] Quiet street at night, dark tree silhouettes behind her and warm out-of-focus street-light bokeh far back; background at least two stops darker than the subject. [Pose & expression] Half-body framing, body slightly turned, head tilted a little toward camera, crescent smile-eyes, pressed-lip smile, one hand tucking hair behind an ear. [Composition & lens] 35mm-equivalent view, subject fills about 60% of the frame, small headroom, slight handheld tilt like a friend snapped it. [Light] On-camera direct flash is the only key light: even, slightly hard on the face, short solid nose and jaw shadows, background falling off fast into darkness; no softbox feel, no studio lighting. [Color & texture] CCD signature: highlights blooming slightly, fine grain in the shadows, saturation a touch high but skin never green, faint purple fringing, JPEG compression feel. [Negatives] No tongue out, no teeth grin, no plastic smoothing, no bright competing background, no red-eye, no text or watermark, none of the clean modern phone night-mode look.",
+   "promptZh": "【基础画幅】3:4 竖幅，老式 CCD 卡片机直闪照片，夜晚室外。【人物】齐刘海长直发年轻女生，清纯显小，淡妆，皮肤干净微瑕，闪光下肤色不惨白、保留自然血色，眼睛有小而亮的闪光眼神光。【服装】浅色短款针织上衣配高腰宽松长裤，韩系年轻人日常穿搭，布料褶皱真实。【场景】夜晚安静街边，身后是压暗的树影和远处虚化的暖色路灯光斑，背景比人物暗两档以上。【姿势表情】半身构图，身体微侧，头轻轻歪向镜头，弯月笑眼，抿嘴浅笑，一手抬起把碎发别到耳后。【构图镜头】35mm 等效视角，人物占画面六成，头顶少量留白，轻微手持倾斜像朋友随手拍。【光线】机顶直闪是唯一主光，面部受光均匀偏硬，鼻影和下颌影短而实，背景迅速 falloff 变暗；不要柔光箱感，不要影棚布光。【色彩质感】CCD 特有：高光略溢出、暗部带细颗粒噪点、色彩饱和略高但肤色不偏绿，轻微紫边，JPEG 压缩感。【负面】禁止吐舌、露齿大笑、塑料磨皮、背景过亮抢戏、红眼、文字水印、现代手机夜景模式的干净感。",
+   "ratio": "3:4",
+   "slug": "ccd-direct-flash-night-portrait",
+   "source": "PromptForge 原创模板（骨架灵感：OpenNana 提示词图库同类条目结构，2026-12-21 抽样学习；文案自写，未实跑）",
+   "tagsEn": [
+    "CCD",
+    "Direct flash",
+    "Night portrait",
+    "Mood"
+   ],
+   "tagsZh": [
+    "CCD",
+    "直闪",
+    "夜景人像",
+    "氛围感"
+   ],
+   "titleEn": "CCD Direct-Flash Night Portrait — flash crushes the background",
+   "titleZh": "CCD 直闪夜景人像 — 闪光压暗背景",
+   "topic": "selfie-vlog",
+   "video": ""
+  },
+  {
+   "cover": "../assets/showcase/covers/tpl-elevator-steel-mirror-selfie.svg",
+   "duration": 0,
+   "kind": "image",
+   "origin": "template",
+   "promptEn": "[Basic frame] 3:4 vertical, phone mirror selfie inside an elevator cabin. [Subject] Young adult woman with straight bangs and long straight hair, youthful look, light makeup, clean micro-flaw skin; her face is not covered by the phone, eyes on the mirror lens. [Outfit] Grey hoodie, black relaxed trousers, small crossbody bag, white sneakers — everyday CN/KR youth commute styling. [Scene] Brushed stainless-steel cabin walls fill the background, soft vertical reflection bands and faint fingerprint smudges on the metal, a row of cool-white ceiling downlights repeating as small dots in the mirror, floor-button panel blurred at the frame edge with no readable numbers. [Pose] Near full-body, relaxed stance with one knee soft, phone arm naturally bent, other hand in a pocket or holding a plain unbranded drink cup. [Composition & lens] Phone main-camera perspective, subject centered slightly left, mirror verticals straight, no wide-angle distortion, reflection matching her pose exactly. [Light & color] Cool-white top light plus metal bounce, overall cool grey grade, skin stays clean without going cyan, hoodie grey separated in value from the steel grey. [Texture & negatives] Real phone photography, slight noise, visible brushed-metal grain; no tongue out, no face change, no extra fingers, no second person in the mirror, no readable floor numbers, no brand logos, no watermark.",
+   "promptZh": "【基础画幅】3:4 竖幅，手机对镜自拍，电梯轿厢内。【人物】齐刘海长直发年轻女生，清纯显小，淡妆，皮肤干净微瑕，镜中脸不被手机挡住，视线看镜中镜头。【服装】灰色连帽卫衣配黑色宽松长裤，斜挎小包，鞋是白色板鞋，中韩年轻人通勤日常装。【场景】拉丝不锈钢轿厢壁占满背景，金属面有柔和的纵向反光带和轻微指纹痕，顶部一排冷白筒灯在镜面里成一串小光点，楼层按钮面板在画面边缘虚化，不出现可读数字。【姿势】近全身，站姿松弛一腿微弯，举手机的手臂自然弯曲，另一手插兜或拎奶茶杯（杯身无字）。【构图镜头】手机主摄标准视角，人物居中略偏左，镜面竖线笔直，不广角变形，镜中倒影与真人动作一致。【光线色彩】冷白顶光加金属漫反射，整体冷灰调，肤色保持干净不发青，卫衣灰与不锈钢灰拉开明度差。【质感负面】真实手机摄影，轻微噪点，金属拉丝纹理可见；禁止吐舌、换脸、多指、镜中多出第二个人、可读楼层数字、品牌 logo、水印。",
+   "ratio": "3:4",
+   "slug": "elevator-steel-mirror-selfie",
+   "source": "PromptForge 原创模板（骨架灵感：OpenNana 提示词图库同类条目结构，2026-12-21 抽样学习；文案自写，未实跑）",
+   "tagsEn": [
+    "Mirror selfie",
+    "Elevator",
+    "Cool tone",
+    "Daily feel"
+   ],
+   "tagsZh": [
+    "镜面自拍",
+    "电梯",
+    "冷调",
+    "日常感"
+   ],
+   "titleEn": "Elevator Steel Mirror Selfie — cool metal reflections",
+   "titleZh": "电梯不锈钢镜面自拍 — 冷调金属反光",
+   "topic": "selfie-vlog",
+   "video": ""
+  },
+  {
+   "cover": "../assets/showcase/covers/tpl-rainy-window-night-side-profile.svg",
+   "duration": 0,
+   "kind": "image",
+   "origin": "template",
+   "promptEn": "[Basic frame] 3:4 vertical, photorealistic film-still feel, indoors by a window at night. [Subject] Young adult woman with straight bangs and long straight hair, youthful look, near-bare makeup, clean micro-flaw skin; side profile and shoulder line only, lashes individually readable in the warm light. [Outfit] Rice-white loose knit sweater with a relaxed neckline, soft stacked fabric. [Scene] She sits by a floor-to-ceiling window; rain trails run down the glass with droplets of different sizes clinging, blurred city night bokeh outside in warm amber and cool cyan, one warm table lamp inside lighting her from one side. [Pose & expression] Profile facing the window, forehead close to the glass but not touching, chin resting on one hand, gaze far away, quiet blank expression, lips naturally closed. [Composition & lens] 85mm-equivalent shallow depth of field, her profile fills the right half, the left half given to rain-streaked glass and bokeh, focus on eye and lashes, foreground droplets slightly soft. [Light & color] Warm indoor light meeting cool window light across her face, shadows never crushed, hair detail retained, restrained low-saturation teal-and-amber contrast. [Texture & negatives] Real photographic grain, her faint reflection in the glass never stealing focus; no tongue out, no looking at camera, no plastic skin, no evenly striped fake rain, no text or watermark.",
+   "promptZh": "【基础画幅】3:4 竖幅，写实电影剧照感，夜晚室内窗边。【人物】齐刘海长直发年轻女生，清纯显小，几乎素颜，皮肤干净微瑕，只拍侧脸和肩线，睫毛在暖光里根根分明。【服装】米白宽松针织衫，领口松弛，衣料柔软堆叠。【场景】她坐在落地窗边，玻璃上雨痕成串下滑、大小水珠挂住，窗外是虚化的城市夜景光斑（暖黄与冷青交错），室内只有一盏台灯的暖光从画面一侧打来。【姿势表情】侧脸朝向窗外，额头几乎贴近玻璃但不接触，一手托腮，目光落在远处，表情安静放空，嘴唇自然闭合。【构图镜头】85mm 等效浅景深，人物侧脸占画面右半，左半留给雨痕玻璃和光斑，焦点在眼睛和睫毛，雨珠前景轻微虚化。【光线色彩】室内暖光与窗外冷光在脸上交界，暗部不死黑、保留发丝细节，整体低饱和青橙对比克制。【质感负面】真实摄影颗粒，玻璃反光里隐约有她的倒影但不抢主体；禁止吐舌、直视镜头、塑料皮肤、雨痕画成均匀条纹、文字水印。",
+   "ratio": "3:4",
+   "slug": "rainy-window-night-side-profile",
+   "source": "PromptForge 原创模板（骨架灵感：OpenNana 提示词图库同类条目结构，2026-12-21 抽样学习；文案自写，未实跑）",
+   "tagsEn": [
+    "Night mood",
+    "Rain",
+    "Side profile",
+    "Cinematic"
+   ],
+   "tagsZh": [
+    "氛围夜景",
+    "雨夜",
+    "侧脸",
+    "电影感"
+   ],
+   "titleEn": "Rainy Window Night Profile — rain trails and warm light",
+   "titleZh": "雨夜窗边侧影 — 玻璃雨痕与暖光",
+   "topic": "cinematic",
+   "video": ""
+  },
+  {
+   "cover": "../assets/showcase/covers/tpl-cafe-window-daily-snapshot.svg",
+   "duration": 0,
+   "kind": "image",
+   "origin": "template",
+   "promptEn": "[Basic frame] 3:4 vertical, a daily photo snapped by a friend across the table, not a posed shoot. [Subject] Young adult woman with straight bangs and long straight hair, youthful look, light makeup, clean micro-flaw skin, the smile living in her eyes more than her mouth. [Outfit] Cream knit cardigan over a white tee, pale jeans; an iced latte and an open book on the table, no readable text on the pages. [Scene] Korean cream-style cafe window seat, pale wood table, rice-white walls, bright street greenery outside, other customers blurred into color blocks with no visible faces. [Pose & expression] She is looking down stirring ice with a straw, hears her name and lifts her eyes to the lens, brows slightly raised, pressed-lip smile, one stray hair strand left untucked by her cheek. [Composition & lens] 50mm-equivalent, half-body with tabletop foreground, framing slightly off-center with casual headroom like a real snapshot; focus on the eyes, cup softly blurred in front. [Light & color] Window daylight as key, cream warm grade, soft shadows, skin clean and translucent without yellowing. [Texture & negatives] Real phone photography, slight noise and a touch of motion blur on the stirring hand; no tongue out, no teeth grin, no studio lighting, no recognizable background faces, no readable text, logos or watermark.",
+   "promptZh": "【基础画幅】3:4 竖幅，朋友坐在对面随手拍的日常照片，不是摆拍写真。【人物】齐刘海长直发年轻女生，清纯显小，淡妆，皮肤干净微瑕，笑意在眼睛里不在嘴上。【服装】奶油色针织开衫配白 T，浅色牛仔裤，桌上放一杯冰拿铁和一本摊开的书（书页无可读文字）。【场景】韩系奶油风咖啡馆靠窗位，浅木桌、米白墙、窗外是明亮的街道绿植，背景其他客人虚化成色块不露脸。【姿势表情】她正低头用吸管搅冰块，听见喊她抬眼看镜头，眉毛轻抬，抿嘴浅笑，一缕碎发垂在脸侧没整理。【构图镜头】50mm 等效，半身带桌面前景，构图略偏、头顶留白不讲究，像真抓拍；焦点在眼睛，杯子前景轻虚。【光线色彩】窗边自然日光为主，奶油暖调，阴影柔和，肤色干净通透不发黄。【质感负面】手机摄影真实感，轻微噪点和动态小糊（搅冰的手）；禁止吐舌、露齿大笑、影棚光、背景客人清晰露脸、可读文字、logo、水印。",
+   "ratio": "3:4",
+   "slug": "cafe-window-daily-snapshot",
+   "source": "PromptForge 原创模板（骨架灵感：OpenNana 提示词图库同类条目结构，2026-12-21 抽样学习；文案自写，未实跑）",
+   "tagsEn": [
+    "Daily feel",
+    "Cafe",
+    "Snapshot",
+    "Korean cream"
+   ],
+   "tagsZh": [
+    "日常感",
+    "咖啡馆",
+    "抓拍",
+    "韩系奶油风"
+   ],
+   "titleEn": "Cafe Window Daily Snapshot — friend POV",
+   "titleZh": "咖啡馆窗边日常抓拍 — 朋友视角",
+   "topic": "selfie-vlog",
+   "video": ""
+  },
+  {
+   "cover": "../assets/showcase/covers/tpl-split-poster-silkscreen-portrait.svg",
+   "duration": 0,
+   "kind": "image",
+   "origin": "template",
+   "promptEn": "[Basic frame] 3:4 vertical poster, frame split exactly in half left-right with one thin white divider line. [Left half] Photorealistic photo of a young adult woman with straight bangs and long straight hair, youthful look, light makeup, clean micro-flaw skin, cream knit top, soft daylight, half-body profile looking toward the right half. [Right half] The same composition and pose as a minimal silkscreen print: two to three flat color blocks only (deep green, cream white, a touch of vermilion) summarizing face, hair and clothing shapes, visible halftone dots and slight print misregistration, flat solid background. [Alignment] Subject size, head height and gaze direction match exactly across both halves, like one image printed two ways; divider perfectly straight. [Text] One clean blank band at the bottom holding a single line of small sans-serif English title placeholder (specify the words when generating), no other text. [Color & texture] Left half low-saturation warm photographic grade, right half matte ink on slightly visible paper grain; overall like an indie magazine page. [Negatives] No mismatch between halves, no realistic facial detail in the print half, no extra decorative elements, no garbled text, logos, watermark, or tongue out.",
+   "promptZh": "【基础画幅】3:4 竖幅海报，画面左右严格等分，中间一条细白线分隔。【左半】同一位齐刘海长直发年轻女生的写实照片：清纯显小、淡妆、皮肤干净微瑕，奶油色针织衫，柔和日光，半身侧脸看向画面右侧（朝向右半）。【右半】同一构图同一姿势的极简丝网印刷版：只用两到三种平涂色块（墨绿、奶油白、一点朱红）概括脸、头发和衣服轮廓，保留网点肌理和轻微套印错位，背景纯色平涂。【对齐】左右两半的人物大小、头顶高度、视线方向完全对齐，像同一张图两种印法；分隔线笔直不歪。【文字】画面下方留一条干净的留白带，只放一行小号无衬线英文标题占位（生成时可指定文字），其余无字。【色彩质感】左半低饱和暖调照片质感，右半哑光油墨感、纸纹轻微透出；整体像独立杂志内页。【负面】禁止左右人物不一致、丝网版画出写实五官、多余装饰元素、乱码文字、logo、水印、吐舌。",
+   "ratio": "3:4",
+   "slug": "split-poster-silkscreen-portrait",
+   "source": "PromptForge 原创模板（骨架灵感：OpenNana 提示词图库同类条目结构，2026-12-21 抽样学习；文案自写，未实跑）",
+   "tagsEn": [
+    "Poster layout",
+    "Silkscreen",
+    "Split frame",
+    "Design"
+   ],
+   "tagsZh": [
+    "海报构图",
+    "丝网印",
+    "左右对照",
+    "设计感"
+   ],
+   "titleEn": "Poster Layout — silkscreen vs photo split",
+   "titleZh": "海报构图 — 丝网印与原片左右对照",
+   "topic": "cinematic",
+   "video": ""
+  },
+  {
+   "cover": "../assets/showcase/covers/tpl-oatmeal-kitchen-morning-portrait.svg",
+   "duration": 0,
+   "kind": "image",
+   "origin": "template",
+   "promptEn": "[Basic frame] 3:4 vertical, photorealistic lifestyle photo, kitchen in the early morning. [Subject] Young adult woman with straight bangs and long straight hair, youthful look, near-bare makeup, clean micro-flaw skin translucent in morning light, flyaway hair with just-woke-up softness. [Outfit] Oatmeal loose sweater with cuffs covering half her palms, pale lounge trousers, real knit texture and natural creases. [Scene] Small cream kitchen; she leans against the counter holding a steaming mug, half-cut toast and a small plate of strawberries on the counter, cabinets and window blurred behind, morning sun slanting in with a faint light-shaft feel. [Pose & expression] Weight resting on the counter edge, one leg relaxed and crossed, looking down at the steam, mouth corners lifted very slightly, completely at ease. [Composition & lens] 50mm-equivalent half-body, subject left of center with kitchen depth on the right, focus on eyes and steam, counter edge softly blurred in front. [Light & color] Low warm morning sun, long soft shadows; oatmeal, cream white and a small strawberry-red accent, low saturation. [Texture & negatives] Real phone photography, light grain, steam translucent and never a white smoke blob; no tongue out, no teeth grin, no studio lighting, no messy kitchen, no readable packaging text, no watermark.",
+   "promptZh": "【基础画幅】3:4 竖幅，写实生活照，清晨厨房。【人物】齐刘海长直发年轻女生，清纯显小，几乎素颜，皮肤干净微瑕，晨光里肤色通透，碎发带一点刚睡醒的蓬松。【服装】燕麦色宽松毛衣，袖口盖住半个手掌，下身浅色家居长裤，毛衣织纹和自然褶皱真实。【场景】奶油色小厨房，她斜倚在台面前，手里端一杯冒热气的水，台面有切了一半的吐司和一小盘草莓，背景橱柜和窗户虚化，窗外晨光斜射进来带轻微光束感。【姿势表情】身体重心靠在台面边缘，一腿放松交叉，低头看杯子里的热气，嘴角很轻地扬，整个人松弛。【构图镜头】50mm 等效半身，人物偏左，右侧留厨房纵深，焦点在眼睛和热气，前景台面边缘轻虚。【光线色彩】低角度晨光暖黄，阴影柔和拉长，燕麦色+奶油白+一点草莓红点缀，低饱和。【质感负面】真实手机摄影，轻颗粒，热气半透明不画成白烟团；禁止吐舌、露齿大笑、影棚布光、厨房脏乱、可读包装文字、水印。",
+   "ratio": "3:4",
+   "slug": "oatmeal-kitchen-morning-portrait",
+   "source": "PromptForge 原创模板（骨架灵感：OpenNana 提示词图库同类条目结构，2026-12-21 抽样学习；文案自写，未实跑）",
+   "tagsEn": [
+    "Portrait",
+    "Kitchen morning",
+    "Lived-in",
+    "Daily feel"
+   ],
+   "tagsZh": [
+    "人像写真",
+    "厨房晨光",
+    "生活气",
+    "日常感"
+   ],
+   "titleEn": "Oatmeal Sweater Kitchen Morning Portrait — lived-in feel",
+   "titleZh": "燕麦毛衣厨房晨光人像 — 生活气",
+   "topic": "selfie-vlog",
+   "video": ""
   }
  ],
  "topics": [
@@ -535,6 +724,6 @@
    "slug": "pov"
   }
  ],
- "updated": "2026-12-20",
- "version": 2
+ "updated": "2026-12-21",
+ "version": 3
 }
