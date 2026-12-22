@@ -1,5 +1,5 @@
 /* Forge 自研库缓存：chunk/full 内容哈希 cache-first；index/manifest/meta stale-while-revalidate 秒开后台更新 */
-const C="own-cache-v3";
+const C="own-cache-v4";
 self.addEventListener("install",e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.add("./")).catch(()=>{}))});
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==C).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener("fetch",e=>{
