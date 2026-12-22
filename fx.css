@@ -44,3 +44,7 @@
 .fx-aurora i:nth-child(2){animation-duration:14s}
 .fx-aurora i:nth-child(3){animation-duration:17s}
 @media (prefers-reduced-motion:reduce){.fx-aurora::after{animation:none}}
+
+/* bulletproof reveal: content can never stay invisible */
+.fx-reveal{animation:fx-force .01s linear 2s forwards}
+@keyframes fx-force{to{opacity:1;transform:none}}
