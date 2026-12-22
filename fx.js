@@ -34,8 +34,9 @@
   }
   const io = new IntersectionObserver(es => es.forEach((en, i) => {
     if (en.isIntersecting) { en.target.style.transitionDelay = (i % 6) * 70 + 'ms'; en.target.classList.add('fx-in'); io.unobserve(en.target); }
-  }), { threshold: .12 });
-  document.querySelectorAll('section, [class*=card], [class*=panel], h1, h2').forEach(el => { el.classList.add('fx-reveal'); io.observe(el); });
+  }), { threshold: 0, rootMargin: '0px 0px -4% 0px' });
+  document.querySelectorAll('[class*=card], h1, h2').forEach(el => { el.classList.add('fx-reveal'); io.observe(el); });
+  setTimeout(() => document.querySelectorAll('.fx-reveal:not(.fx-in)').forEach(el => { const r = el.getBoundingClientRect(); if (r.top < innerHeight) el.classList.add('fx-in'); }), 1500);
   const cio = new IntersectionObserver(es => es.forEach(en => {
     if (!en.isIntersecting) return; cio.unobserve(en.target);
     const end = parseFloat(en.target.dataset.count), t0 = performance.now();
