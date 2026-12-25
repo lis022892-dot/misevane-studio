@@ -1,4 +1,4 @@
-/* PromptForge Studio UI — state, i18n, rendering. Engine logic lives
+/* Misevane Studio UI — state, i18n, rendering. Engine logic lives
  * in engine.js; data in data/engine-data.js (generated). */
 (function () {
   "use strict";
@@ -40,7 +40,7 @@
       shelfShot: "Shot",
       shelfFill: "fill",
       shelfFallback: "fallback",
-      scTitle: "Made with PromptForge",
+      scTitle: "Made with Misevane",
       scSub: "Real films generated from prompts built with this engine, then stitched and finished under the Forge workflow. Every number below was measured on the delivered file — seam deviation by scene detection, loudness by two-pass measurement. Pick one and run its exact one-line idea through the polisher above.",
       scIdeaLab: "One-line idea",
       scTry: "Try this prompt",
@@ -116,7 +116,7 @@
       seamBad: "Seam problem",
       seamLink: "seam",
       contImported: "Imported {n} segment(s) — continue from the last one below.",
-      contBadFile: "That file is not a PromptForge storyboard or film JSON.",
+      contBadFile: "That file is not a Misevane storyboard or film JSON.",
       copied: "Copied ✓",
       negTitle: "Negative field",
       copyNeg: "Copy negative field",
@@ -166,7 +166,7 @@
       propStateLabel: "prop @P01",
       choreoLabel: "choreography",
       genTitle: "Generate here — with your own API key",
-      genNote: "Optional. Pick a provider, paste your own API key, and this page generates each segment for you — continuations automatically start from the previous segment's last frame. Your key is stored only in this browser (localStorage), separately per provider, and sent only to that provider when you press Generate. PromptForge has no server and never sees it. Generation is billed by the provider to your account.",
+      genNote: "Optional. Pick a provider, paste your own API key, and this page generates each segment for you — continuations automatically start from the previous segment's last frame. Your key is stored only in this browser (localStorage), separately per provider, and sent only to that provider when you press Generate. Misevane has no server and never sees it. Generation is billed by the provider to your account.",
       genKeyPh: "{hint} (kept on this device only)",
       genSaveKey: "Save key",
       genClearKey: "Remove",
@@ -199,7 +199,7 @@
       histEmpty: "Nothing yet — your last 10 polishes stay in this browser only.",
       clearHist: "Clear history",
       howTitle: "How it works",
-      howSub: "The engine rebuilds your line in five stages, then proves the result with a checklist. Same method as the open-source PromptForge CLI — the site data is generated from the Python package, so the two never drift apart.",
+      howSub: "The engine rebuilds your line in five stages, then proves the result with a checklist. Same method as the open-source Misevane CLI — the site data is generated from the Python package, so the two never drift apart.",
       st1t: "Core theme", st1p: "Three tags fix the world: genre, light, realism level. Every later choice answers to them.",
       st2t: "Character, lights, flaws", st2p: "Who is in frame, every light named by position and colour, then the imperfection list. Lights come first because most defects are caused by light.",
       st3t: "Camera anchor", st3p: "A real camera body, lens, focal length and aperture — plus the camera's own imperfections: focus breathing, exposure drift, soft highlight roll-off.",
@@ -207,17 +207,17 @@
       st5t: "Per-second beats", st5p: "Three beats chained by named snapshots (SNAP-00 → SNAP-03). Each action is cut at 33–50% of its movement and completed from the next viewpoint, so stitched segments read as one motion. The last beat ends quiet and held.",
       howCheck: "Then the checklist: 18 verifiable items — camera body, lens, focal length, imperfections, beats, movement rule, quiet ending, audio rule, text guardrail, aspect, camera imperfections, style exclusions, cut points, named negatives, end-state chain, no empty filler words, a composition anchor in the subject’s own shape, and the material-motion rule (moving matter moves; fast-cut stills ≤0.6s). Your raw line is scored too, so you can see exactly what was missing. Beside it sits Gate N, the narrative gate: every storyboard carries a story spine (want, obstacle, stakes, one turn, a mirrored opening/final image) and per-shot beat roles, and five deterministic rules score spine, turn, hook and causality 0–100 — dead shots and unclosed loops are flagged before you spend a generation. Gate R, the realism gate, stages the real activity's process (preparation, tool loading, contact, gradual build, check-and-adjust) and scores fake tells 0–100, repairing misses until the prompt would move the way a person who knows the craft expects. Finally, the dialect layer checks your target model's documented limits — duration windows, aspect support, character caps, negative-field rules — and warns instead of silently rewriting.",
       faqTitle: "Questions",
-      q1: "Is it free? Do I need an API key?", a1: "Polishing is free and needs no key — the engine is deterministic template logic that runs entirely in your browser, so the same input always produces the same prompt. The optional Generate panel is the one exception: it uses your own API key (fal.ai, Volcengine Ark, Alibaba Bailian or MiniMax), stored only in this browser and sent only to the provider you picked when you press Generate. The provider bills your account per generation; PromptForge has no server and never sees your key.",
+      q1: "Is it free? Do I need an API key?", a1: "Polishing is free and needs no key — the engine is deterministic template logic that runs entirely in your browser, so the same input always produces the same prompt. The optional Generate panel is the one exception: it uses your own API key (fal.ai, Volcengine Ark, Alibaba Bailian or MiniMax), stored only in this browser and sent only to the provider you picked when you press Generate. The provider bills your account per generation; Misevane has no server and never sees your key.",
       q2: "Is my idea uploaded anywhere?", a2: "Polishing uploads nothing — your idea, recent polishes and settings stay in this browser's local storage, clearable in one click. Only if you use the Generate panel does the prompt (and your API key, as an authorization header) go to the provider you chose, to run the generation you asked for.",
       q3: "Which generators does it target?", a3: "Seedance, Kling, Veo and Sora each get a dialect check against their documented input surface (checked 2026-12-06): duration windows, aspect support, prompt caps, and whether negatives belong in a separate field. Generic mode skips model-specific checks.",
       q4: "Can I use the output commercially?", a4: "The prompts are yours. The generator you paste them into has its own terms — check those for commercial use of the resulting video.",
       q5: "Why not just ask an LLM to write my prompt?", a5: "An LLM draft is a good start and an unreliable finish: it forgets the audio rule, invents durations the model cannot accept, and scores itself generously. This engine applies the same production checklist every time, verifies its own output item by item, and flags model-limit violations instead of hiding them.",
-      q6: "What is the storyboard .json?", a6: "The same plan in PromptForge's storyboard format: three shots with start/end states, snapshot ids, cut points, restrictions and per-shot narrative beats, plus the film's narrative spine. Feed it to the PromptForge CLI for QC checklists, narrative-check, subtitles and batch work.",
+      q6: "What is the storyboard .json?", a6: "The same plan in Misevane's storyboard format: three shots with start/end states, snapshot ids, cut points, restrictions and per-shot narrative beats, plus the film's narrative spine. Feed it to the Misevane CLI for QC checklists, narrative-check, subtitles and batch work.",
       footBuilt: "Built on the open-source",
-      ctaStart: "Start polishing — free", ctaGithub: "GitHub — star the engine", ctaPypi: "pip install promptforge-video",
+      ctaStart: "Start polishing — free", ctaGithub: "GitHub — star the engine", ctaPypi: "pip install misevane",
       footTag: "One line in, a shootable AI video prompt out — forged locally, scored honestly.",
       footProject: "Project", footResources: "Resources", footCommunity: "Community",
-      footShelf: "Output shelf", footFilms: "Made with PromptForge", footHow: "How it works", footFaq: "Questions",
+      footShelf: "Output shelf", footFilms: "Made with Misevane", footHow: "How it works", footFaq: "Questions",
       footIssues: "Issues & ideas", footReleases: "Releases", footStudioRepo: "Studio source",
       footLicense: "MIT license · fonts: Clash Display & Satoshi via Fontshare",
       before: "Your raw line scored {n} / {max} — every missing item below is now in the prompt.",
@@ -274,7 +274,7 @@
       shelfShot: "拍",
       shelfFill: "待填",
       shelfFallback: "兜底",
-      scTitle: "用 PromptForge 做出的成片",
+      scTitle: "用 Misevane 做出的成片",
       scSub: "下面都是用这个引擎的提示词生成、再按 Forge 工作流拼接精修的真实成片。每个数字都实测过——接缝偏差用场景检测反查，响度用两遍测量。点任意一条，就能把它的原话一句话放进上面的润色器亲自跑一遍。",
       scIdeaLab: "一句话选题",
       scTry: "试试这条提示词",
@@ -350,7 +350,7 @@
       seamBad: "接缝有问题",
       seamLink: "接缝",
       contImported: "已导入 {n} 段——在下面接着写最后一段。",
-      contBadFile: "这个文件不是 PromptForge 的分镜或整片 JSON。",
+      contBadFile: "这个文件不是 Misevane 的分镜或整片 JSON。",
       copied: "已复制 ✓",
       negTitle: "负面词字段",
       copyNeg: "复制负面词字段",
@@ -400,7 +400,7 @@
       propStateLabel: "道具 @P01",
       choreoLabel: "编舞",
       genTitle: "在这里生成——用你自己的 API key",
-      genNote: "可选。选一家服务商、粘贴你自己的 API key，这一页就能逐段帮你生成——续写段会自动从上一段的尾帧开始。key 按服务商分别存在这个浏览器里（localStorage），只在你点「生成」时发给对应的服务商。PromptForge 没有服务器，永远看不到它。生成费用由服务商直接从你的账号扣。",
+      genNote: "可选。选一家服务商、粘贴你自己的 API key，这一页就能逐段帮你生成——续写段会自动从上一段的尾帧开始。key 按服务商分别存在这个浏览器里（localStorage），只在你点「生成」时发给对应的服务商。Misevane 没有服务器，永远看不到它。生成费用由服务商直接从你的账号扣。",
       genKeyPh: "{hint}（只存在这台设备上）",
       genSaveKey: "保存 key",
       genClearKey: "移除",
@@ -433,7 +433,7 @@
       histEmpty: "还没有——最近 10 条只保存在这个浏览器里。",
       clearHist: "清空历史",
       howTitle: "它怎么工作",
-      howSub: "引擎用五段式重建你的一句话，再用清单证明结果。和开源 PromptForge CLI 同一套方法——网站数据由 Python 包生成，两边永不漂移。",
+      howSub: "引擎用五段式重建你的一句话，再用清单证明结果。和开源 Misevane CLI 同一套方法——网站数据由 Python 包生成，两边永不漂移。",
       st1t: "核心主题", st1p: "三个标签定死世界：题材、光线、真实程度。后面每个选择都为它们服务。",
       st2t: "人物、光源、缺陷", st2p: "谁在画面里、每盏灯按位置和颜色点名、然后才是缺陷清单。光源在前，因为多数缺陷都由光造成。",
       st3t: "相机锚定", st3p: "真实相机机身、镜头、焦距、光圈——加上相机自身的缺陷：焦点呼吸、曝光漂移、高光柔和滚降。",
@@ -441,17 +441,17 @@
       st5t: "逐秒分镜", st5p: "三个节拍用命名快照衔接（SNAP-00 → SNAP-03）。每个动作在动作进程的 33–50% 处切开、由下一个视角完成，拼接后读作一个连续动作。最后一拍安静收尾、定格保持。",
       howCheck: "然后过清单：18 项可验证条目——相机机身、镜头、焦距、缺陷细节、分镜节拍、运镜规则、留白结尾、音频规则、文字护栏、画幅、相机缺陷、风格排除、动作切点、具名负面词、状态链、无空洞填充词、锚点须主体原生形状、材质决定动静（快切静帧≤0.6s）。你的原稿也会被打分，缺什么一眼看清。旁边还有叙事门 Gate N：每份分镜都带一条故事脊柱（欲望、障碍、赌注、一次转折、首尾镜像画面）和逐镜节拍角色，五条确定性规则给脊柱、转折、钩子、因果打 0–100 分——死镜和没闭合的回路，在你花生成次数之前就被标出来。真实感门 Gate R 按真实活动的流程调度（准备、工具上载、接触、渐进累积、检查修正），给假感打 0–100 分并修复缺项，让提示词像懂行的人做出来的一样。最后方言层按目标模型的官方限制核查——时长窗口、画幅支持、字数上限、负面词字段规则——只警告，不偷偷改写。",
       faqTitle: "常见问题",
-      q1: "免费吗？需要 API key 吗？", a1: "润色免费，也不需要 key——引擎是确定性的模板逻辑，完全在你的浏览器里运行，同样的输入永远得到同样的提示词。唯一的例外是可选的「在这里生成」面板：它用你自己的 API key（fal.ai、火山方舟、阿里百炼或 MiniMax），key 只存在这个浏览器里，只在你点生成时发给你选的服务商。费用由服务商从你的账号扣；PromptForge 没有服务器，永远看不到你的 key。",
+      q1: "免费吗？需要 API key 吗？", a1: "润色免费，也不需要 key——引擎是确定性的模板逻辑，完全在你的浏览器里运行，同样的输入永远得到同样的提示词。唯一的例外是可选的「在这里生成」面板：它用你自己的 API key（fal.ai、火山方舟、阿里百炼或 MiniMax），key 只存在这个浏览器里，只在你点生成时发给你选的服务商。费用由服务商从你的账号扣；Misevane 没有服务器，永远看不到你的 key。",
       q2: "我的想法会被上传吗？", a2: "润色不上传任何内容——你的想法、最近润色和设置都只存在这个浏览器的本地存储里，一键可清。只有当你用「在这里生成」面板时，提示词（和作为授权头的 API key）才会发给你选的服务商，去跑你要求的那次生成。",
       q3: "针对哪些生成工具？", a3: "Seedance、Kling、Veo、Sora 各有一套方言核查，按其官方文档的输入面校验（2026-12-06 核对）：时长窗口、画幅支持、字数上限、负面词该放哪个字段。通用模式跳过模型专属核查。",
       q4: "产出可以商用吗？", a4: "提示词归你。你粘贴进去的生成工具另有自己的条款——成片商用请以那边的条款为准。",
       q5: "为什么不直接让大模型帮我写？", a5: "大模型起草快、收尾不可靠：会忘音频规则、编模型不支持的时长、给自己打分还宽松。这个引擎每次都执行同一套生产清单、逐项自检产出、把模型限制违规摆到台面上，而不是藏起来。",
-      q6: "分镜 .json 是什么？", a6: "同一份计划的 PromptForge 分镜格式：三个镜头，带首尾状态、快照编号、切点、限制清单和逐镜叙事节拍，外加全片的故事脊柱。可以喂给 PromptForge CLI 做质检清单、叙事检查、字幕和批量处理。",
+      q6: "分镜 .json 是什么？", a6: "同一份计划的 Misevane 分镜格式：三个镜头，带首尾状态、快照编号、切点、限制清单和逐镜叙事节拍，外加全片的故事脊柱。可以喂给 Misevane CLI 做质检清单、叙事检查、字幕和批量处理。",
       footBuilt: "基于开源项目",
-      ctaStart: "开始润色——免费", ctaGithub: "GitHub——给引擎点星", ctaPypi: "pip install promptforge-video",
+      ctaStart: "开始润色——免费", ctaGithub: "GitHub——给引擎点星", ctaPypi: "pip install misevane",
       footTag: "一句话进，可拍的 AI 视频提示词出——本地锻造，诚实打分。",
       footProject: "项目", footResources: "资源", footCommunity: "社区",
-      footShelf: "产出货架", footFilms: "用 PromptForge 拍的片", footHow: "工作原理", footFaq: "常见问题",
+      footShelf: "产出货架", footFilms: "用 Misevane 拍的片", footHow: "工作原理", footFaq: "常见问题",
       footIssues: "反馈与想法", footReleases: "版本发布", footStudioRepo: "Studio 源码",
       footLicense: "MIT 许可 · 字体：Clash Display 与 Satoshi（Fontshare）",
       before: "你的原稿 {n} / {max}——下面缺的每一项，现在都补进提示词了。",
@@ -646,7 +646,7 @@
       el.setAttribute("placeholder", t(el.getAttribute("data-i18n-ph")));
     });
     $("langBtn").textContent = t("langBtn");
-    $("footVer").textContent = "engine data: PromptForge v" + E.source.version +
+    $("footVer").textContent = "engine data: Misevane v" + E.source.version +
       " (" + E.source.commit + ")";
 
     var track = E.tracks.find(function (x) { return x.id === state.trackId; });
@@ -1922,7 +1922,7 @@
       lastResult.narrative ? lastResult.narrative.score : null,
       lastResult.realismAfter ? lastResult.realismAfter.score : null), $("copied"));
   };
-  $("dlTxt").onclick = function () { if (lastResult) download("promptforge-prompt.txt", lastResult.text); };
+  $("dlTxt").onclick = function () { if (lastResult) download("misevane-prompt.txt", lastResult.text); };
   $("contGo").onclick = continueFilm;
   $("contIdea").addEventListener("keydown", function (e) {
     if ((e.ctrlKey || e.metaKey) && e.key === "Enter") continueFilm();
@@ -1940,14 +1940,14 @@
   });
   $("dlFilm").onclick = function () {
     if (segments.length < 2) return;
-    download("promptforge-film.json", JSON.stringify({
+    download("misevane-film.json", JSON.stringify({
       title: segments[0].board.title,
       total_seconds: filmTotal(),
       segments: segments.map(function (s) { return s.board; })
     }, null, 2), "application/json");
   };
   $("dlJson").onclick = function () {
-    if (lastResult) download("promptforge-storyboard.json", JSON.stringify(lastResult.board, null, 2), "application/json");
+    if (lastResult) download("misevane-storyboard.json", JSON.stringify(lastResult.board, null, 2), "application/json");
   };
   $("clearHist").onclick = function () {
     try { localStorage.removeItem(HKEY); } catch (e) {}

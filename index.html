@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PromptForge Studio — Turn one line into a shootable AI video prompt</title>
+<title>Misevane Studio — Turn one line into a shootable AI video prompt</title>
 <meta name="description" content="Free AI video and still-image prompt forge: five-stage video prompts with snapshot continuity, 33–50% action cut points, prop state chains and per-model dialect checks for Seedance, Kling, Veo and Sora — plus an image prompt workshop that renders one line into Midjourney, FLUX, SDXL, GPT Image and Seedream dialects. Polishing runs in your browser with no API key; optional in-page generation uses your own key, stored only on your device.">
-<link rel="canonical" href="https://lis022892-dot.github.io/promptforge-studio/">
+<link rel="canonical" href="https://lis022892-dot.github.io/misevane-studio/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="PromptForge Studio — one line in, a shootable AI video prompt out">
+<meta property="og:title" content="Misevane Studio — one line in, a shootable AI video prompt out">
 <meta property="og:description" content="Five-stage prompts with snapshot continuity, prop locks, beat-synced dance choreography, an 18-point quality checklist and a narrative gate (Gate N) that scores the story spine 0–100. Dialect-checked for Seedance, Kling, Veo and Sora. Free and local; generate in-page with your own API key if you want.">
-<meta property="og:url" content="https://lis022892-dot.github.io/promptforge-studio/">
-<meta property="og:image" content="https://lis022892-dot.github.io/promptforge-studio/assets/og-card.png">
+<meta property="og:url" content="https://lis022892-dot.github.io/misevane-studio/">
+<meta property="og:image" content="https://lis022892-dot.github.io/misevane-studio/assets/og-card.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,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">
@@ -28,7 +28,7 @@
 <div class="bgfx" aria-hidden="true"></div>
 <div class="wrap">
   <div class="top">
-    <div class="brand"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="#241a0e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4.5 19.5 9.5"/><path d="M12 7l5 5"/><path d="M13.5 5.5 18.5 10.5 8 21H4v-4L13.5 5.5z" fill="#241a0e" stroke="none"/></svg></span>PromptForge <span>Studio</span></div>
+    <div class="brand"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="#241a0e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4.5 19.5 9.5"/><path d="M12 7l5 5"/><path d="M13.5 5.5 18.5 10.5 8 21H4v-4L13.5 5.5z" fill="#241a0e" stroke="none"/></svg></span>Misevane <span>Studio</span></div>
     <div class="topbtns">
       <div class="themeseg" role="group" aria-label="Theme">
         <button class="themebtn" id="themeSimple" type="button" data-i18n="themeSimple">Simple</button>
@@ -43,8 +43,8 @@
   <p class="sub" data-i18n="sub">Pick a track, write a rough direction, and the engine rebuilds it as a five-stage production prompt — named lights before imperfections, a snapshot chain across beats, 33–50% action cut points, and guardrails — then scores it against an 18-point checklist, runs the narrative gate (Gate N) over its story spine, and checks it against your target model's documented limits.</p>
   <div class="ctarow">
     <a class="cta cta-primary" href="#toolstart"><span data-i18n="ctaStart">Start polishing — free</span><span class="cta-arrow" aria-hidden="true">→</span></a>
-    <a class="cta cta-ghost" href="https://github.com/lis022892-dot/promptforge-ai" target="_blank" rel="noopener"><span data-i18n="ctaGithub">GitHub — star the engine</span></a>
-    <a class="cta cta-ghost" href="https://pypi.org/project/promptforge-video/" target="_blank" rel="noopener"><span data-i18n="ctaPypi">pip install promptforge-video</span></a>
+    <a class="cta cta-ghost" href="https://github.com/lis022892-dot/misevane" target="_blank" rel="noopener"><span data-i18n="ctaGithub">GitHub — star the engine</span></a>
+    <a class="cta cta-ghost" href="https://pypi.org/project/misevane/" target="_blank" rel="noopener"><span data-i18n="ctaPypi">pip install misevane</span></a>
     <a class="cta cta-ghost" href="pose/"><span>Pose reference studio · 姿势参考台</span><span class="cta-arrow" aria-hidden="true">→</span></a>
     <a class="cta cta-ghost" href="prompts/"><span>Prompt library · 提示词库</span><span class="cta-arrow" aria-hidden="true">→</span></a>
   </div>
@@ -197,7 +197,7 @@
       </div>
       <div class="card gencard" id="genCard">
         <h3 data-i18n="genTitle">Generate here — with your own API key</h3>
-        <p class="note" style="margin-top:0" data-i18n="genNote">Optional. Pick a provider, paste your own API key, and this page generates each segment for you — continuations automatically start from the previous segment's last frame. Your key is stored only in this browser (localStorage), separately per provider, and sent only to that provider when you press Generate. PromptForge has no server and never sees it. Generation is billed by the provider to your account.</p>
+        <p class="note" style="margin-top:0" data-i18n="genNote">Optional. Pick a provider, paste your own API key, and this page generates each segment for you — continuations automatically start from the previous segment's last frame. Your key is stored only in this browser (localStorage), separately per provider, and sent only to that provider when you press Generate. Misevane has no server and never sees it. Generation is billed by the provider to your account.</p>
         <div class="row" id="genProviders" style="margin-bottom:12px"></div>
         <div class="row" id="genModels" style="margin-bottom:12px"></div>
         <div class="genkeyrow">
@@ -248,7 +248,7 @@
       <div class="card">
         <h3 data-i18n="shareTitle">Share card</h3>
         <div class="sharewrap"><div class="sharecard">
-          <div class="k">PROMPTFORGE STUDIO</div>
+          <div class="k">MISEVANE STUDIO</div>
           <div class="t" id="shareTitle"></div>
           <div class="d" id="shareDesc"></div>
           <div class="s" id="shareScore"></div>
@@ -394,7 +394,7 @@
       </div>
       <details class="imgkeybox">
         <summary data-img="imgKeySummary">Have a Pollinations API key? (optional)</summary>
-        <p class="imgtip" data-img="imgKeyNote">Paste your own key to lift the free rate limit. It is stored only in this browser (localStorage) and sent only to Pollinations when you render. PromptForge has no server and never sees it.</p>
+        <p class="imgtip" data-img="imgKeyNote">Paste your own key to lift the free rate limit. It is stored only in this browser (localStorage) and sent only to Pollinations when you render. Misevane has no server and never sees it.</p>
         <div class="imgkeyrow">
           <input type="password" id="imgKey" autocomplete="off" placeholder="Pollinations API key (kept on this device only)">
           <button class="btn primary" id="imgKeySave" type="button" data-img="imgKeySave">Save key</button>
@@ -421,14 +421,14 @@
   </div>
 
   <section class="info reveal" id="showcase">
-    <h2 data-i18n="scTitle">Made with PromptForge</h2>
+    <h2 data-i18n="scTitle">Made with Misevane</h2>
     <p class="sub" data-i18n="scSub">Real films generated from prompts built with this engine, then stitched and finished under the Forge workflow. Every number below was measured on the delivered file — seam deviation by scene detection, loudness by two-pass measurement. Pick one and run its exact one-line idea through the polisher above.</p>
     <div class="scgrid" id="showcaseGrid"></div>
   </section>
 
   <section class="info reveal" id="how">
     <h2 data-i18n="howTitle">How it works</h2>
-    <p class="sub" data-i18n="howSub">The engine rebuilds your line in five stages, then proves the result with a checklist. Same method as the open-source PromptForge CLI — the site data is generated from the Python package, so the two never drift apart.</p>
+    <p class="sub" data-i18n="howSub">The engine rebuilds your line in five stages, then proves the result with a checklist. Same method as the open-source Misevane CLI — the site data is generated from the Python package, so the two never drift apart.</p>
     <div class="stages">
       <div class="stage"><div class="n">01</div><h3 data-i18n="st1t">Core theme</h3><p data-i18n="st1p">Three tags fix the world: genre, light, realism level. Every later choice answers to them.</p></div>
       <div class="stage"><div class="n">02</div><h3 data-i18n="st2t">Character, lights, flaws</h3><p data-i18n="st2p">Who is in frame, every light named by position and colour, then the imperfection list. Lights come first because most defects are caused by light.</p></div>
@@ -441,45 +441,45 @@
 
   <section class="info faq reveal" id="faq">
     <h2 data-i18n="faqTitle">Questions</h2>
-    <details><summary data-i18n="q1">Is it free? Do I need an API key?</summary><p data-i18n="a1">Polishing is free and needs no key — the engine is deterministic template logic that runs entirely in your browser, so the same input always produces the same prompt. The optional Generate panel is the one exception: it uses your own fal.ai API key, stored only in this browser and sent only to fal.ai when you press Generate. fal bills your account per generation; PromptForge has no server and never sees your key.</p></details>
+    <details><summary data-i18n="q1">Is it free? Do I need an API key?</summary><p data-i18n="a1">Polishing is free and needs no key — the engine is deterministic template logic that runs entirely in your browser, so the same input always produces the same prompt. The optional Generate panel is the one exception: it uses your own fal.ai API key, stored only in this browser and sent only to fal.ai when you press Generate. fal bills your account per generation; Misevane has no server and never sees your key.</p></details>
     <details><summary data-i18n="q2">Is my idea uploaded anywhere?</summary><p data-i18n="a2">Polishing uploads nothing — your idea, recent polishes and settings stay in this browser's local storage, clearable in one click. Only if you use the Generate panel does the prompt (and your fal key, as an authorization header) go to fal.ai, the provider you chose, to run the generation you asked for.</p></details>
     <details><summary data-i18n="q3">Which generators does it target?</summary><p data-i18n="a3">Seedance, Kling, Veo and Sora each get a dialect check against their documented input surface (checked 2026-12-06): duration windows, aspect support, prompt caps, and whether negatives belong in a separate field. Generic mode skips model-specific checks.</p></details>
     <details><summary data-i18n="q4">Can I use the output commercially?</summary><p data-i18n="a4">The prompts are yours. The generator you paste them into has its own terms — check those for commercial use of the resulting video.</p></details>
     <details><summary data-i18n="q5">Why not just ask an LLM to write my prompt?</summary><p data-i18n="a5">An LLM draft is a good start and an unreliable finish: it forgets the audio rule, invents durations the model cannot accept, and scores itself generously. This engine applies the same production checklist every time, verifies its own output item by item, and flags model-limit violations instead of hiding them.</p></details>
-    <details><summary data-i18n="q6">What is the storyboard .json?</summary><p data-i18n="a6">The same plan in PromptForge's storyboard format: three shots with start/end states, snapshot ids, cut points, restrictions and per-shot narrative beats, plus the film's narrative spine. Feed it to the PromptForge CLI for QC checklists, narrative-check, subtitles and batch work.</p></details>
+    <details><summary data-i18n="q6">What is the storyboard .json?</summary><p data-i18n="a6">The same plan in Misevane's storyboard format: three shots with start/end states, snapshot ids, cut points, restrictions and per-shot narrative beats, plus the film's narrative spine. Feed it to the Misevane CLI for QC checklists, narrative-check, subtitles and batch work.</p></details>
     <details><summary>Can it write prompts for still images too?</summary><p>Yes — switch to the Image prompts tab above. One line becomes a structured still prompt (subject, composition, named lights, lens, material detail, grade) rendered in six dialects: generic, Midjourney, FLUX, SDXL, GPT Image and 即梦/Seedream, each with its own negative handling and a 10-point still-frame checklist. An optional preview render uses the free Pollinations service from your browser (about 1 image per 45 seconds per IP on the free tier; your own Pollinations key lifts the limit and never leaves your device except to Pollinations). Any image prompt can be sent to the video tab as a first-frame reference.</p></details>
   </section>
 
   <footer class="sitefoot">
     <div class="footbrand">
-      <div class="footmark"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="#241a0e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4.5 19.5 9.5"/><path d="M12 7l5 5"/><path d="M13.5 5.5 18.5 10.5 8 21H4v-4L13.5 5.5z" fill="#241a0e" stroke="none"/></svg></span><span class="footword">PromptForge <em>Studio</em></span></div>
+      <div class="footmark"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="#241a0e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4.5 19.5 9.5"/><path d="M12 7l5 5"/><path d="M13.5 5.5 18.5 10.5 8 21H4v-4L13.5 5.5z" fill="#241a0e" stroke="none"/></svg></span><span class="footword">Misevane <em>Studio</em></span></div>
       <p class="foottag" data-i18n="footTag">One line in, a shootable AI video prompt out — forged locally, scored honestly.</p>
     </div>
     <nav class="footcols" aria-label="Footer">
       <div class="footcol">
         <h4 data-i18n="footProject">Project</h4>
-        <a href="https://github.com/lis022892-dot/promptforge-ai" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://pypi.org/project/promptforge-video/" target="_blank" rel="noopener">PyPI</a>
-        <a href="https://github.com/lis022892-dot/promptforge-ai/blob/main/docs/MCP.md" target="_blank" rel="noopener">MCP server</a>
+        <a href="https://github.com/lis022892-dot/misevane" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://pypi.org/project/misevane/" target="_blank" rel="noopener">PyPI</a>
+        <a href="https://github.com/lis022892-dot/misevane/blob/main/docs/MCP.md" target="_blank" rel="noopener">MCP server</a>
       </div>
       <div class="footcol">
         <h4 data-i18n="footResources">Resources</h4>
         <a href="#shelf" data-i18n="footShelf">Output shelf</a>
         <a href="pose/">Pose reference studio · 姿势参考台</a>
         <a href="prompts/">Prompt library · 提示词库</a>
-        <a href="#showcase" data-i18n="footFilms">Made with PromptForge</a>
+        <a href="#showcase" data-i18n="footFilms">Made with Misevane</a>
         <a href="#how" data-i18n="footHow">How it works</a>
         <a href="#faq" data-i18n="footFaq">Questions</a>
       </div>
       <div class="footcol">
         <h4 data-i18n="footCommunity">Community</h4>
-        <a href="https://github.com/lis022892-dot/promptforge-ai/issues" target="_blank" rel="noopener" data-i18n="footIssues">Issues & ideas</a>
-        <a href="https://github.com/lis022892-dot/promptforge-ai/releases" target="_blank" rel="noopener" data-i18n="footReleases">Releases</a>
-        <a href="https://github.com/lis022892-dot/promptforge-studio" target="_blank" rel="noopener" data-i18n="footStudioRepo">Studio source</a>
+        <a href="https://github.com/lis022892-dot/misevane/issues" target="_blank" rel="noopener" data-i18n="footIssues">Issues & ideas</a>
+        <a href="https://github.com/lis022892-dot/misevane/releases" target="_blank" rel="noopener" data-i18n="footReleases">Releases</a>
+        <a href="https://github.com/lis022892-dot/misevane-studio" target="_blank" rel="noopener" data-i18n="footStudioRepo">Studio source</a>
       </div>
     </nav>
     <div class="footmeta">
-      <span><span data-i18n="footBuilt">Built on the open-source</span> <a href="https://github.com/lis022892-dot/promptforge-ai">PromptForge AI</a> · <span id="footVer"></span></span>
+      <span><span data-i18n="footBuilt">Built on the open-source</span> <a href="https://github.com/lis022892-dot/misevane">Misevane</a> · <span id="footVer"></span></span>
       <span data-i18n="footLicense">MIT license · fonts: Clash Display & Satoshi via Fontshare</span>
     </div>
   </footer>
