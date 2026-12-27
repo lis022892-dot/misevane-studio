@@ -839,7 +839,7 @@ def build() -> dict:
 
     return {
         "source": {
-            "repo": "lis022892-dot/promptforge-ai",
+            "repo": "lis022892-dot/misevane",
             "version": promptforge.__version__,
             "commit": _git_short(PROMPTFORGE_REPO),
             "generated_by": "tools/build_data.py (imports the PromptForge package)",
