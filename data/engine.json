@@ -6497,10 +6497,10 @@
     ]
   },
   "source": {
-    "commit": "3a1fad0b011b3c8ef3290a929f240a6d87b03cab",
+    "commit": "36173c1dba22aa8c2d8a0b54440bcc002b287b6f",
     "generated_by": "tools/build_data.py (imports the PromptForge package)",
     "repo": "lis022892-dot/misevane",
-    "version": "2.9.2"
+    "version": "2.9.3"
   },
   "techniques": [
     {
