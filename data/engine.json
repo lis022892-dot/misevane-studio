@@ -4314,8 +4314,8 @@
           "roughness": "0.032",
           "specs": "704x1248, 48fps, 10.0s"
         },
-        "placeholder": false,
-        "poster": "assets/showcase/milk-wave.jpg",
+        "placeholder": true,
+        "poster": null,
         "tags": [
           "slow-motion",
           "liquid",
@@ -4324,7 +4324,7 @@
           "foley"
         ],
         "title": "牛奶浪慢动作广告镜头",
-        "video": "assets/showcase/milk-wave.mp4"
+        "video": null
       },
       {
         "evidence_verdict": "ready (pass 8, fail 0, unchecked 3); v2 Gate A PASS after the seam rework",
@@ -4339,8 +4339,8 @@
           "specs": "720x1280, 48fps, 15.0s",
           "v1_seam_frame_diff_ratio": "8.0"
         },
-        "placeholder": false,
-        "poster": "assets/showcase/watersleeve.jpg",
+        "placeholder": true,
+        "poster": null,
         "tags": [
           "beat-sync",
           "water-sleeves",
@@ -4348,7 +4348,7 @@
           "single-source-audio"
         ],
         "title": "中国古典舞水袖（节拍同步）",
-        "video": "assets/showcase/watersleeve.mp4"
+        "video": null
       },
       {
         "evidence_verdict": "ready (pass 8, fail 0, unchecked 3); segment 2 took three draws, ending on a near-empty frame with an arm remnant at the right edge in the last ~0.7s",
@@ -4362,8 +4362,8 @@
           "shadow_frame_diff": "1.326",
           "specs": "15s vertical, 24fps"
         },
-        "placeholder": false,
-        "poster": "assets/showcase/tibetan-girl.jpg",
+        "placeholder": true,
+        "poster": null,
         "tags": [
           "identity-lock",
           "observational",
@@ -4371,7 +4371,7 @@
           "window-transition"
         ],
         "title": "西藏女孩观察式纪录片",
-        "video": "assets/showcase/tibetan-girl.mp4"
+        "video": null
       },
       {
         "evidence_verdict": "ready (pass 8, fail 0, unchecked 3); segment 1 held a single scene for 0-10s with zero extra cuts; the segment-2 shadow walks but stays in frame",
@@ -4385,8 +4385,8 @@
           "segment2_draws": "3",
           "specs": "15s vertical, 24fps"
         },
-        "placeholder": false,
-        "poster": "assets/showcase/tibetan-pov.jpg",
+        "placeholder": true,
+        "poster": null,
         "tags": [
           "pov",
           "first-person",
@@ -4395,7 +4395,7 @@
           "continuous-drift"
         ],
         "title": "西藏日照金山 POV",
-        "video": "assets/showcase/tibetan-pov.mp4"
+        "video": null
       },
       {
         "evidence_verdict": "ready, pending user final check; both dialogue lines Whisper-verbatim (0.85-2.95s and 6.53-8.01s), Gate A PASS",
@@ -4411,8 +4411,8 @@
           "seam_frame_match_diff": "1.81",
           "specs": "1248x704, 24fps, 11.208s"
         },
-        "placeholder": false,
-        "poster": "assets/showcase/cafe-morning.jpg",
+        "placeholder": true,
+        "poster": null,
         "tags": [
           "dialogue",
           "native-sync-speech",
@@ -4420,7 +4420,7 @@
           "two-shot"
         ],
         "title": "咖啡厅晨光对白短片",
-        "video": "assets/showcase/cafe-morning.mp4"
+        "video": null
       },
       {
         "evidence_verdict": "ready; both seams within 2 frames after re-trim, Gate A PASS, dialogue Whisper-verbatim, prop and eyeline audits passed",
@@ -4434,8 +4434,8 @@
           "seam_deviation_frames": "2",
           "specs": "3 shots, 13.6s final cut"
         },
-        "placeholder": false,
-        "poster": "assets/showcase/mug-table.jpg",
+        "placeholder": true,
+        "poster": null,
         "tags": [
           "prop-continuity",
           "axis-rule",
@@ -4443,7 +4443,7 @@
           "state-chain"
         ],
         "title": "双人桌边·固定杯子三镜样例",
-        "video": "assets/showcase/mug-table.mp4"
+        "video": null
       },
       {
         "evidence_verdict": "technique card adopted v2.5; beat values are the source author's measured defaults (single-commit MIT repo, 210 stars at verification)",
@@ -6497,10 +6497,10 @@
     ]
   },
   "source": {
-    "commit": "36173c1dba22aa8c2d8a0b54440bcc002b287b6f",
+    "commit": "657d3f7",
     "generated_by": "tools/build_data.py (imports the PromptForge package)",
     "repo": "lis022892-dot/misevane",
-    "version": "2.9.3"
+    "version": "2.10.0"
   },
   "techniques": [
     {
