@@ -10,9 +10,9 @@
 
   var I18N = {
     en: {
-      kicker: "One job, done properly: prompt polishing",
-      h1: "Turn one line into a shootable AI video prompt",
-      sub: "Pick a track, write a rough direction, and the engine rebuilds it as a five-stage production prompt — named lights before imperfections, a snapshot chain across beats, 33–50% action cut points, and guardrails — then scores it against an 18-point checklist, runs the narrative gate (Gate N) over its story spine, and checks it against your target model's documented limits.",
+      kicker: "AI video prompt tool · Free · No sign-up",
+      h1: "One line in, a shootable AI video prompt out",
+      sub: "Write one idea, get a prompt ready to paste into Seedance / Kling / Veo / Sora. Free, no key needed.",
       proof1: "checklist score, verified by tests",
       proof2: "Seedance · Kling · Veo · Sora dialects",
       proof3: "polishing needs no key, runs locally",
@@ -240,13 +240,14 @@
       variantStd: "Standard", variantPov: "POV", variantTalk: "Talking head",
       seconds: "s",
       langBtn: "中文",
+      zoneTools:"Tools",zoneMore:"More",entryGen:"Generate your own",entryGenSub:"One line in, a video or image prompt out",entryGenGo:"Start \u2192",entryPrompts:"Prompt library",entryPromptsSub:"25 ready-made prompts, copy and use",entryPromptsGo:"Browse \u2192",entryAtlas:"Reference library",entryAtlasSub:"2008 poses / outfits / portraits / accessories",entryAtlasGo:"Open \u2192",entryPose:"Pose reference",entryPoseSub:"Look up pose, outfit and portrait references",entryPoseGo:"Look up \u2192",proofN1:"25",proof1s:"ready-made prompts, copy and use",proofN2:"2008",proof2s:"self-generated reference images",proof3s:"prompt generation is free, no sign-up",miniFilms:"Watch films \u2193",
       themeSimple: "Simple",
       themeVivid: "Vivid"
     },
     zh: {
-      kicker: "只专攻一件事：提示词润色",
-      h1: "把一句话想法，润色成能直接拍的 AI 视频提示词",
-      sub: "选一条赛道，写一句大致方向，引擎把它重建成五段式生产提示词——先点名光源再写缺陷、逐秒分镜用快照链衔接、动作在 33–50% 处切点、护栏齐全——然后用 18 项清单打分、过一遍叙事门（Gate N）查故事脊柱，并按目标模型的官方限制逐项核查。",
+      kicker: "AI 视频提示词工具 · 免费 · 不用注册",
+      h1: "一句话，变成能直接拍的 AI 视频提示词",
+      sub: "写一句想法，拿到能直接粘进 Seedance / Kling / Veo / Sora 的提示词。免费、不用 Key。",
       proof1: "清单满分，经测试验证",
       proof2: "Seedance · Kling · Veo · Sora 方言核查",
       proof3: "润色不需要 key，本地运行",
@@ -474,6 +475,7 @@
       variantStd: "标准", variantPov: "POV 第一视角", variantTalk: "口播",
       seconds: "秒",
       langBtn: "EN",
+      zoneTools:"工具",zoneMore:"更多",entryGen:"自己生成",entryGenSub:"写一句话，生成视频或图片提示词",entryGenGo:"开始 \u2192",entryPrompts:"提示词库",entryPromptsSub:"25 条现成的，点开复制就能用",entryPromptsGo:"去挑 \u2192",entryAtlas:"参考图库",entryAtlasSub:"2008 条姿势 / 服装 / 人像 / 饰品",entryAtlasGo:"去看 \u2192",entryPose:"姿势参考台",entryPoseSub:"查姿势、服装、人像参考",entryPoseGo:"去查 \u2192",proofN1:"25 条",proof1s:"现成提示词，复制就用",proofN2:"2008 条",proof2s:"自家生成的参考图",proof3s:"生成提示词免费，不用注册",miniFilms:"看成片 \u2193",
       themeSimple: "简洁版",
       themeVivid: "新版"
     },

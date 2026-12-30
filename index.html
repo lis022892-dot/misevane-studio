@@ -19,10 +19,10 @@
 <link rel="preconnect" href="https://api.fontshare.com">
 <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
 <link href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&f[]=satoshi@400,500,700,900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261231b">
-<link rel="stylesheet" href="image.css?v=20261231b">
+<link rel="stylesheet" href="style.css?v=20261231c">
+<link rel="stylesheet" href="image.css?v=20261231c">
 <script>try{document.documentElement.dataset.theme=localStorage.getItem("pf-theme")||"vivid"}catch(e){document.documentElement.dataset.theme="vivid"}</script>
-<link rel="stylesheet" href="fx.css?v=20261231b">
+<link rel="stylesheet" href="fx.css?v=20261231c">
 
 <style>
 /* 2026-12-30 首页改短：首屏人话+入口卡，其余横排折叠卡点开看 */
@@ -113,29 +113,29 @@
     </div>
   </div>
 
-  <p class="kicker">AI 视频提示词工具 · 免费 · 不用注册</p>
-  <h1>一句话，变成能直接拍的 AI 视频提示词</h1>
-  <p class="sub">写一句想法，拿到能直接粘进 Seedance / Kling / Veo / Sora 的提示词。免费、不用 Key。</p>
-  <div class="zonehead">工具</div>
+  <p class="kicker" data-i18n="kicker">AI 视频提示词工具 · 免费 · 不用注册</p>
+  <h1 data-i18n="h1">一句话，变成能直接拍的 AI 视频提示词</h1>
+  <p class="sub" data-i18n="sub">写一句想法，拿到能直接粘进 Seedance / Kling / Veo / Sora 的提示词。免费、不用 Key。</p>
+  <div class="zonehead" data-i18n="zoneTools">工具</div>
   <div class="entries">
-    <a class="entry main" href="#toolstart" data-open-fold="fold-tool"><b>自己生成</b><span>写一句话，生成视频或图片提示词</span><span class="go2">开始 →</span></a>
-    <a class="entry" href="prompts/"><b>提示词库</b><span>25 条现成的，点开复制就能用</span><span class="go2">去挑 →</span></a>
-    <a class="entry" href="own/"><b>参考图库</b><span>2008 条姿势 / 服装 / 人像 / 饰品</span><span class="go2">去看 →</span></a>
-    <a class="entry" href="pose/"><b>姿势参考台</b><span>查姿势、服装、人像参考</span><span class="go2">去查 →</span></a>
+    <a class="entry main" href="#toolstart" data-open-fold="fold-tool"><b data-i18n="entryGen">自己生成</b><span data-i18n="entryGenSub">写一句话，生成视频或图片提示词</span><span class="go2" data-i18n="entryGenGo">开始 →</span></a>
+    <a class="entry" href="prompts/"><b data-i18n="entryPrompts">提示词库</b><span data-i18n="entryPromptsSub">25 条现成的，点开复制就能用</span><span class="go2" data-i18n="entryPromptsGo">去挑 →</span></a>
+    <a class="entry" href="own/"><b data-i18n="entryAtlas">参考图库</b><span data-i18n="entryAtlasSub">2008 条姿势 / 服装 / 人像 / 饰品</span><span class="go2" data-i18n="entryAtlasGo">去看 →</span></a>
+    <a class="entry" href="pose/"><b data-i18n="entryPose">姿势参考台</b><span data-i18n="entryPoseSub">查姿势、服装、人像参考</span><span class="go2" data-i18n="entryPoseGo">去查 →</span></a>
   </div>
   <div class="proof">
-    <div><b>25 条</b><span>现成提示词，复制就用</span></div>
-    <div><b>2008 条</b><span>自家生成的参考图</span></div>
-    <div><b>0 Key</b><span>生成提示词免费，不用注册</span></div>
+    <div><b data-i18n="proofN1">25 条</b><span data-i18n="proof1s">现成提示词，复制就用</span></div>
+    <div><b data-i18n="proofN2">2008 条</b><span data-i18n="proof2s">自家生成的参考图</span></div>
+    <div><b>0 Key</b><span data-i18n="proof3s">生成提示词免费，不用注册</span></div>
   </div>
   <p class="minilinks">
-    <a href="#showcase" data-open-fold="fold-more">看成片 ↓</a>
+    <a href="#showcase" data-open-fold="fold-more" data-i18n="miniFilms">看成片 ↓</a>
     <a href="https://github.com/lis022892-dot/misevane" target="_blank" rel="noopener">GitHub</a>
     <a href="https://pypi.org/project/misevane/" target="_blank" rel="noopener">pip install misevane</a>
   </p>
 
 
-  <div class="zonehead">更多</div>
+  <div class="zonehead" data-i18n="zoneMore">更多</div>
   <div class="foldrow">
   <details class="fold" id="fold-tool"><summary>自己生成<span class="one">写一句话，生成视频 / 图片提示词</span><span class="chev">›</span></summary><div class="foldbody">
 <div class="modebar" role="tablist" aria-label="Tool mode">
@@ -541,7 +541,7 @@
 <script src="data/engine-data.js"></script>
 <script src="engine.js"></script>
 <script src="generate.js"></script>
-<script src="app.js"></script>
+<script src="app.js?v=20261231c"></script>
 <script src="image.js"></script>
 <script src="fx.js?v=20261222c" defer></script>
 
