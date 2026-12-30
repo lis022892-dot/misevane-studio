@@ -19,10 +19,10 @@
 <link rel="preconnect" href="https://api.fontshare.com">
 <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
 <link href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&f[]=satoshi@400,500,700,900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261231a">
-<link rel="stylesheet" href="image.css?v=20261231a">
+<link rel="stylesheet" href="style.css?v=20261231b">
+<link rel="stylesheet" href="image.css?v=20261231b">
 <script>try{document.documentElement.dataset.theme=localStorage.getItem("pf-theme")||"vivid"}catch(e){document.documentElement.dataset.theme="vivid"}</script>
-<link rel="stylesheet" href="fx.css?v=20261231a">
+<link rel="stylesheet" href="fx.css?v=20261231b">
 
 <style>
 /* 2026-12-30 首页改短：首屏人话+入口卡，其余横排折叠卡点开看 */
@@ -85,6 +85,18 @@
  .proof{gap:8px 18px;padding:10px 13px}
  .wrap h1{font-size:27px}
 }
+
+/* 分区横版：区标题一行+横排卡片，手机2列/横滑 */
+.zonehead{font-size:13px;font-weight:800;letter-spacing:.08em;color:var(--ink-3);margin:0 0 10px;display:flex;align-items:center;gap:10px}
+.zonehead::after{content:"";flex:1;height:1px;background:var(--line)}
+.foldrow{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
+.foldrow .fold{margin:0}
+.foldrow .fold[open]{grid-column:1/-1}
+.scgrid{display:flex;overflow-x:auto;gap:14px;padding-bottom:10px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.sccard{flex:0 0 300px;scroll-snap-align:start}
+.stages{display:flex;overflow-x:auto;gap:10px;padding-bottom:8px}
+.stage{flex:0 0 210px}
+@media(max-width:640px){.sccard{flex-basis:78vw}.stage{flex-basis:70vw}.foldrow{gap:10px}.fold>summary{padding:14px 12px;font-size:14.5px}}
 </style>
 </head>
 <body>
@@ -104,6 +116,7 @@
   <p class="kicker">AI 视频提示词工具 · 免费 · 不用注册</p>
   <h1>一句话，变成能直接拍的 AI 视频提示词</h1>
   <p class="sub">写一句想法，拿到能直接粘进 Seedance / Kling / Veo / Sora 的提示词。免费、不用 Key。</p>
+  <div class="zonehead">工具</div>
   <div class="entries">
     <a class="entry main" href="#toolstart" data-open-fold="fold-tool"><b>自己生成</b><span>写一句话，生成视频或图片提示词</span><span class="go2">开始 →</span></a>
     <a class="entry" href="prompts/"><b>提示词库</b><span>25 条现成的，点开复制就能用</span><span class="go2">去挑 →</span></a>
@@ -122,6 +135,8 @@
   </p>
 
 
+  <div class="zonehead">更多</div>
+  <div class="foldrow">
   <details class="fold" id="fold-tool"><summary>自己生成<span class="one">写一句话，生成视频 / 图片提示词</span><span class="chev">›</span></summary><div class="foldbody">
 <div class="modebar" role="tablist" aria-label="Tool mode">
     <button class="modebtn on" id="modeVideo" type="button" role="tab" aria-selected="true"><span data-img="modeVideo">Video prompts</span></button>
@@ -485,6 +500,7 @@
     <details><summary>Can it write prompts for still images too?</summary><p>Yes — switch to the Image prompts tab above. One line becomes a structured still prompt (subject, composition, named lights, lens, material detail, grade) rendered in six dialects: generic, Midjourney, FLUX, SDXL, GPT Image and 即梦/Seedream, each with its own negative handling and a 10-point still-frame checklist. An optional preview render uses the free Pollinations service from your browser (about 1 image per 45 seconds per IP on the free tier; your own Pollinations key lifts the limit and never leaves your device except to Pollinations). Any image prompt can be sent to the video tab as a first-frame reference.</p></details>
   </section>
 </div></details>
+  </div>
 
   <footer class="sitefoot">
     <div class="footbrand">
