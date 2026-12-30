@@ -242,7 +242,8 @@
       langBtn: "中文",
       zoneTools:"Tools",zoneMore:"More",entryGen:"Generate your own",entryGenSub:"One line in, a video or image prompt out",entryGenGo:"Start \u2192",entryPrompts:"Prompt library",entryPromptsSub:"25 ready-made prompts, copy and use",entryPromptsGo:"Browse \u2192",entryAtlas:"Reference library",entryAtlasSub:"2008 poses / outfits / portraits / accessories",entryAtlasGo:"Open \u2192",entryPose:"Pose reference",entryPoseSub:"Look up pose, outfit and portrait references",entryPoseGo:"Look up \u2192",proofN1:"25",proof1s:"ready-made prompts, copy and use",proofN2:"2008",proof2s:"self-generated reference images",proof3s:"prompt generation is free, no sign-up",miniFilms:"Watch films \u2193",
       themeSimple: "Simple",
-      themeVivid: "Vivid"
+      themeVivid: "Vivid",
+      viewSimple: "Simple view", viewPro: "Pro view", foldTool: "Generate your own", foldToolSub: "One line in, a video / image prompt out", foldMore: "Learn more", foldMoreSub: "Films \u00b7 How it works \u00b7 Questions"
     },
     zh: {
       kicker: "AI 视频提示词工具 · 免费 · 不用注册",
@@ -476,8 +477,9 @@
       seconds: "秒",
       langBtn: "EN",
       zoneTools:"工具",zoneMore:"更多",entryGen:"自己生成",entryGenSub:"写一句话，生成视频或图片提示词",entryGenGo:"开始 \u2192",entryPrompts:"提示词库",entryPromptsSub:"25 条现成的，点开复制就能用",entryPromptsGo:"去挑 \u2192",entryAtlas:"参考图库",entryAtlasSub:"2008 条姿势 / 服装 / 人像 / 饰品",entryAtlasGo:"去看 \u2192",entryPose:"姿势参考台",entryPoseSub:"查姿势、服装、人像参考",entryPoseGo:"去查 \u2192",proofN1:"25 条",proof1s:"现成提示词，复制就用",proofN2:"2008 条",proof2s:"自家生成的参考图",proof3s:"生成提示词免费，不用注册",miniFilms:"看成片 \u2193",
-      themeSimple: "简洁版",
-      themeVivid: "新版"
+      themeSimple: "素雅",
+      themeVivid: "鲜活",
+      viewSimple: "简洁版", viewPro: "专业版", foldTool: "自己生成", foldToolSub: "写一句话，生成视频 / 图片提示词", foldMore: "了解更多", foldMoreSub: "成片样张 \u00b7 怎么运作 \u00b7 常见问题"
     },
     // Partial JA dictionary: only keys translated so far; t() falls
     // back to EN for the rest. The language toggle is EN/ZH today —

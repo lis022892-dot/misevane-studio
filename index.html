@@ -97,6 +97,15 @@
 .stages{display:flex;overflow-x:auto;gap:10px;padding-bottom:8px}
 .stage{flex:0 0 210px}
 @media(max-width:640px){.sccard{flex-basis:78vw}.stage{flex-basis:70vw}.foldrow{gap:10px}.fold>summary{padding:14px 12px;font-size:14.5px}}
+
+/* 简洁版/专业版切换 */
+.viewseg{display:flex;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:3px}
+.viewbtn{background:transparent;border:0;color:var(--ink-3);border-radius:999px;padding:6px 14px;cursor:pointer;font-size:12.5px;font-family:var(--sans);min-height:32px}
+.viewbtn.on{color:var(--ember-ink);background:linear-gradient(140deg,var(--ember),var(--ember-2));font-weight:700}
+body.pro .foldrow{grid-template-columns:1fr}
+body.pro .fold>summary{cursor:default}
+body.pro .fold>summary .chev{display:none}
+@media(max-width:640px){.top{flex-wrap:wrap;gap:10px}.topbtns{flex-wrap:wrap}.viewbtn{padding:7px 12px;font-size:12px;min-height:36px}}
 </style>
 </head>
 <body>
@@ -105,6 +114,10 @@
   <div class="top">
     <div class="brand"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="#241a0e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4.5 19.5 9.5"/><path d="M12 7l5 5"/><path d="M13.5 5.5 18.5 10.5 8 21H4v-4L13.5 5.5z" fill="#241a0e" stroke="none"/></svg></span>Misevane <span>Studio</span></div>
     <div class="topbtns">
+      <div class="viewseg" role="group" aria-label="View">
+        <button class="viewbtn on" id="viewSimple" type="button" data-i18n="viewSimple">简洁版</button>
+        <button class="viewbtn" id="viewPro" type="button" data-i18n="viewPro">专业版</button>
+      </div>
       <div class="themeseg" role="group" aria-label="Theme">
         <button class="themebtn" id="themeSimple" type="button" data-i18n="themeSimple">Simple</button>
         <button class="themebtn" id="themeVivid" type="button" data-i18n="themeVivid">Vivid</button>
@@ -137,7 +150,7 @@
 
   <div class="zonehead" data-i18n="zoneMore">更多</div>
   <div class="foldrow">
-  <details class="fold" id="fold-tool"><summary>自己生成<span class="one">写一句话，生成视频 / 图片提示词</span><span class="chev">›</span></summary><div class="foldbody">
+  <details class="fold" id="fold-tool"><summary><span data-i18n="foldTool">自己生成</span><span class="one" data-i18n="foldToolSub">写一句话，生成视频 / 图片提示词</span><span class="chev">›</span></summary><div class="foldbody">
 <div class="modebar" role="tablist" aria-label="Tool mode">
     <button class="modebtn on" id="modeVideo" type="button" role="tab" aria-selected="true"><span data-img="modeVideo">Video prompts</span></button>
     <button class="modebtn" id="modeImage" type="button" role="tab" aria-selected="false"><span data-img="modeImage">Image prompts</span></button>
@@ -471,7 +484,7 @@
   </div>
 </div></details>
 
-  <details class="fold" id="fold-more"><summary>了解更多<span class="one">成片样张 · 怎么运作 · 常见问题</span><span class="chev">›</span></summary><div class="foldbody"><span id="shelf"></span>
+  <details class="fold" id="fold-more"><summary><span data-i18n="foldMore">了解更多</span><span class="one" data-i18n="foldMoreSub">成片样张 · 怎么运作 · 常见问题</span><span class="chev">›</span></summary><div class="foldbody"><span id="shelf"></span>
 <section class="info reveal" id="showcase">
     <h2 data-i18n="scTitle">Made with Misevane</h2>
     <p class="sub" data-i18n="scSub">Real films generated from prompts built with this engine, then stitched and finished under the Forge workflow. Every number below was measured on the delivered file — seam deviation by scene detection, loudness by two-pass measurement. Pick one and run its exact one-line idea through the polisher above.</p>
@@ -541,7 +554,7 @@
 <script src="data/engine-data.js"></script>
 <script src="engine.js"></script>
 <script src="generate.js"></script>
-<script src="app.js?v=20261231c"></script>
+<script src="app.js?v=20261231d"></script>
 <script src="image.js"></script>
 <script src="fx.js?v=20261222c" defer></script>
 
@@ -569,6 +582,22 @@
     }
   });
   if(location.hash){var id=location.hash.slice(1);if(map[id])openFold(map[id],id);}
+
+  /* 简洁版/专业版：专业版展开全部板块平铺，状态存 localStorage */
+  var VIEW_KEY="misevane-view";
+  function setView(v){
+    var pro=(v==="pro");
+    document.body.classList.toggle("pro",pro);
+    document.getElementById("viewSimple").classList.toggle("on",!pro);
+    document.getElementById("viewPro").classList.toggle("on",pro);
+    document.querySelectorAll(".fold").forEach(function(f){f.open=pro;});
+    document.querySelectorAll(".faq details").forEach(function(d){d.open=pro;});
+    try{localStorage.setItem(VIEW_KEY,pro?"pro":"simple");}catch(e){}
+  }
+  document.getElementById("viewSimple").addEventListener("click",function(){setView("simple");});
+  document.getElementById("viewPro").addEventListener("click",function(){setView("pro");});
+  var saved="simple";try{saved=localStorage.getItem(VIEW_KEY)||"simple";}catch(e){}
+  if(saved==="pro")setView("pro");
 })();
 </script>
 </body>
