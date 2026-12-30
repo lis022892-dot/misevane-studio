@@ -19,10 +19,38 @@
 <link rel="preconnect" href="https://api.fontshare.com">
 <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
 <link href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&f[]=satoshi@400,500,700,900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="image.css">
+<link rel="stylesheet" href="style.css?v=20261230b">
+<link rel="stylesheet" href="image.css?v=20261230b">
 <script>try{document.documentElement.dataset.theme=localStorage.getItem("pf-theme")||"vivid"}catch(e){document.documentElement.dataset.theme="vivid"}</script>
-<link rel="stylesheet" href="fx.css?v=20261222c">
+<link rel="stylesheet" href="fx.css?v=20261230b">
+
+<style>
+/* 2026-12-30 首页改短：首屏人话+入口卡，其余横排折叠卡点开看 */
+.wrap .top{margin-bottom:var(--s5)}
+.wrap h1{font-size:clamp(30px,4.6vw,46px);max-width:760px}
+.wrap .sub{margin-bottom:var(--s5);max-width:640px}
+.entries{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--s3);margin:0 0 var(--s5)}
+.entry{display:block;background:linear-gradient(160deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:var(--r-l);padding:var(--s4);color:var(--ink);transition:border-color .16s var(--ease),transform .16s var(--ease)}
+.entry:hover{border-color:var(--ember);text-decoration:none;transform:translateY(-2px)}
+.entry b{display:block;font-size:17px;font-weight:800;margin-bottom:4px}
+.entry span{font-size:13px;color:var(--ink-3);line-height:1.45;display:block}
+.entry .go2{color:var(--ember);font-weight:700;font-size:13px;margin-top:10px;display:block}
+.entry.main{border-color:oklch(0.76 0.155 62 / .55);background:linear-gradient(160deg,oklch(0.76 0.155 62 / .16),var(--panel))}
+@media(max-width:760px){.entries{grid-template-columns:1fr 1fr}}
+.proof{margin-bottom:var(--s5)}
+.minilinks{display:flex;gap:18px;flex-wrap:wrap;margin:0 0 var(--s6);font-size:13.5px}
+.fold{border:1px solid var(--line);border-radius:var(--r-l);background:var(--panel);margin:0 0 var(--s3);overflow:hidden}
+.fold>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:16px 20px;font-weight:800;font-size:16px}
+.fold>summary::-webkit-details-marker{display:none}
+.fold>summary .one{font-weight:400;font-size:13px;color:var(--ink-3)}
+.fold>summary .chev{margin-left:auto;color:var(--ember);font-weight:800;transition:transform .18s var(--ease);flex:none}
+.fold[open]>summary .chev{transform:rotate(90deg)}
+.fold>summary:hover{background:var(--panel-2)}
+.fold .foldbody{padding:4px 20px 20px}
+.fold .reveal{opacity:1;transform:none}
+.fold .shelf,.fold .info{margin:0}
+@media(max-width:640px){.fold>summary{padding:14px 16px}.fold>summary .one{display:none}.fold .foldbody{padding:4px 14px 16px}}
+</style>
 </head>
 <body>
 <div class="bgfx" aria-hidden="true"></div>
@@ -38,24 +66,28 @@
     </div>
   </div>
 
-  <p class="kicker" data-i18n="kicker">One job, done properly: prompt polishing</p>
-  <h1 data-i18n="h1">Turn one line into a shootable AI video prompt</h1>
-  <p class="sub" data-i18n="sub">Pick a track, write a rough direction, and the engine rebuilds it as a five-stage production prompt — named lights before imperfections, a snapshot chain across beats, 33–50% action cut points, and guardrails — then scores it against an 18-point checklist, runs the narrative gate (Gate N) over its story spine, and checks it against your target model's documented limits.</p>
-  <div class="ctarow">
-    <a class="cta cta-primary" href="#toolstart"><span data-i18n="ctaStart">Start polishing — free</span><span class="cta-arrow" aria-hidden="true">→</span></a>
-    <a class="cta cta-ghost" href="https://github.com/lis022892-dot/misevane" target="_blank" rel="noopener"><span data-i18n="ctaGithub">GitHub — star the engine</span></a>
-    <a class="cta cta-ghost" href="https://pypi.org/project/misevane/" target="_blank" rel="noopener"><span data-i18n="ctaPypi">pip install misevane</span></a>
-    <a class="cta cta-ghost" href="pose/"><span>Pose reference studio · 姿势参考台</span><span class="cta-arrow" aria-hidden="true">→</span></a>
-    <a class="cta cta-ghost" href="prompts/"><span>Prompt library · 提示词库</span><span class="cta-arrow" aria-hidden="true">→</span></a>
+  <p class="kicker">AI 视频提示词工具 · 免费 · 不用注册</p>
+  <h1>一句话，变成能直接拍的 AI 视频提示词</h1>
+  <p class="sub">写一句想法，点「自己生成」，拿到能直接粘进 Seedance / Kling / Veo / Sora 的完整提示词。免费、不用 Key，就在你浏览器里跑。</p>
+  <div class="entries">
+    <a class="entry main" href="#toolstart" data-open-fold="fold-tool"><b>自己生成</b><span>写一句话，生成视频或图片提示词</span><span class="go2">开始 →</span></a>
+    <a class="entry" href="prompts/"><b>提示词库</b><span>25 条现成的，点开复制就能用</span><span class="go2">去挑 →</span></a>
+    <a class="entry" href="own/"><b>参考图库</b><span>2008 条姿势 / 服装 / 人像 / 饰品，拼一套造型</span><span class="go2">去看 →</span></a>
+    <a class="entry" href="pose/"><b>姿势参考台</b><span>查姿势、服装、人像参考</span><span class="go2">去查 →</span></a>
   </div>
   <div class="proof">
-    <div><b>18/18</b><span data-i18n="proof1">checklist score, verified by tests</span></div>
-    <div><b>4 models</b><span data-i18n="proof2">Seedance · Kling · Veo · Sora dialects</span></div>
-    <div><b>0 keys</b><span data-i18n="proof3">polishing needs no key, runs locally</span></div>
+    <div><b>25 条</b><span>现成提示词，复制就用</span></div>
+    <div><b>2008 条</b><span>自家生成的参考图</span></div>
+    <div><b>0 Key</b><span>生成提示词免费，不用注册</span></div>
   </div>
-  <p style="margin:-32px 0 40px"><a class="scjump" href="#showcase"><span data-i18n="scJump">See real films made with these prompts</span> ↓</a></p>
+  <p class="minilinks">
+    <a href="#showcase" data-open-fold="fold-showcase">看成片 ↓</a>
+    <a href="https://github.com/lis022892-dot/misevane" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://pypi.org/project/misevane/" target="_blank" rel="noopener">pip install misevane</a>
+  </p>
 
-  <section class="shelf" id="shelf">
+  <details class="fold" id="fold-shelf"><summary>案例货架<span class="one">真实案例和效果卡，想看再点开</span><span class="chev">›</span></summary><div class="foldbody">
+<section class="shelf" id="shelf">
     <div class="shelfhead">
       <h2 data-i18n="shelfTitle">Output shelf — see the finished work first</h2>
       <p class="sub" data-i18n="shelfSub">Before you install anything: real production cases with measured evidence, the whole-film looks, and a live motion-catalog match computed by the engine itself. Everything on this shelf is generated from the open-source package data — no hand-typed numbers.</p>
@@ -87,8 +119,10 @@
       </div>
     </details>
   </section>
+</div></details>
 
-  <div class="modebar" role="tablist" aria-label="Tool mode">
+  <details class="fold" id="fold-tool"><summary>自己生成<span class="one">写一句话，生成视频 / 图片提示词</span><span class="chev">›</span></summary><div class="foldbody">
+<div class="modebar" role="tablist" aria-label="Tool mode">
     <button class="modebtn on" id="modeVideo" type="button" role="tab" aria-selected="true"><span data-img="modeVideo">Video prompts</span></button>
     <button class="modebtn" id="modeImage" type="button" role="tab" aria-selected="false"><span data-img="modeImage">Image prompts</span></button>
   </div>
@@ -419,14 +453,18 @@
       </div>
     </div>
   </div>
+</div></details>
 
-  <section class="info reveal" id="showcase">
+  <details class="fold" id="fold-showcase"><summary>成片展示<span class="one">用这些提示词做出来的真片子</span><span class="chev">›</span></summary><div class="foldbody">
+<section class="info reveal" id="showcase">
     <h2 data-i18n="scTitle">Made with Misevane</h2>
     <p class="sub" data-i18n="scSub">Real films generated from prompts built with this engine, then stitched and finished under the Forge workflow. Every number below was measured on the delivered file — seam deviation by scene detection, loudness by two-pass measurement. Pick one and run its exact one-line idea through the polisher above.</p>
     <div class="scgrid" id="showcaseGrid"></div>
   </section>
+</div></details>
 
-  <section class="info reveal" id="how">
+  <details class="fold" id="fold-how"><summary>怎么运作<span class="one">原理细节，专业用户再看</span><span class="chev">›</span></summary><div class="foldbody">
+<section class="info reveal" id="how">
     <h2 data-i18n="howTitle">How it works</h2>
     <p class="sub" data-i18n="howSub">The engine rebuilds your line in five stages, then proves the result with a checklist. Same method as the open-source Misevane CLI — the site data is generated from the Python package, so the two never drift apart.</p>
     <div class="stages">
@@ -438,8 +476,10 @@
     </div>
     <p class="sub" style="margin-top:24px" data-i18n="howCheck">Then the checklist: 18 verifiable items — camera body, lens, focal length, imperfections, beats, movement rule, quiet ending, audio rule, text guardrail, aspect, camera imperfections, style exclusions, cut points, named negatives, end-state chain, no empty filler words, a composition anchor in the subject’s own shape, and the material-motion rule (moving matter moves; fast-cut stills ≤0.6s). Your raw line is scored too, so you can see exactly what was missing. Beside it sits Gate N, the narrative gate: every storyboard carries a story spine (want, obstacle, stakes, one turn, a mirrored opening/final image) and per-shot beat roles, and five deterministic rules score spine, turn, hook and causality 0–100 — dead shots and unclosed loops are flagged before you spend a generation. Finally, the dialect layer checks your target model's documented limits — duration windows, aspect support, character caps, negative-field rules — and warns instead of silently rewriting.</p>
   </section>
+</div></details>
 
-  <section class="info faq reveal" id="faq">
+  <details class="fold" id="fold-faq"><summary>常见问题<span class="one">免费吗、要 Key 吗、能商用吗</span><span class="chev">›</span></summary><div class="foldbody">
+<section class="info faq reveal" id="faq">
     <h2 data-i18n="faqTitle">Questions</h2>
     <details><summary data-i18n="q1">Is it free? Do I need an API key?</summary><p data-i18n="a1">Polishing is free and needs no key — the engine is deterministic template logic that runs entirely in your browser, so the same input always produces the same prompt. The optional Generate panel is the one exception: it uses your own fal.ai API key, stored only in this browser and sent only to fal.ai when you press Generate. fal bills your account per generation; Misevane has no server and never sees your key.</p></details>
     <details><summary data-i18n="q2">Is my idea uploaded anywhere?</summary><p data-i18n="a2">Polishing uploads nothing — your idea, recent polishes and settings stay in this browser's local storage, clearable in one click. Only if you use the Generate panel does the prompt (and your fal key, as an authorization header) go to fal.ai, the provider you chose, to run the generation you asked for.</p></details>
@@ -449,6 +489,7 @@
     <details><summary data-i18n="q6">What is the storyboard .json?</summary><p data-i18n="a6">The same plan in Misevane's storyboard format: three shots with start/end states, snapshot ids, cut points, restrictions and per-shot narrative beats, plus the film's narrative spine. Feed it to the Misevane CLI for QC checklists, narrative-check, subtitles and batch work.</p></details>
     <details><summary>Can it write prompts for still images too?</summary><p>Yes — switch to the Image prompts tab above. One line becomes a structured still prompt (subject, composition, named lights, lens, material detail, grade) rendered in six dialects: generic, Midjourney, FLUX, SDXL, GPT Image and 即梦/Seedream, each with its own negative handling and a 10-point still-frame checklist. An optional preview render uses the free Pollinations service from your browser (about 1 image per 45 seconds per IP on the free tier; your own Pollinations key lifts the limit and never leaves your device except to Pollinations). Any image prompt can be sent to the video tab as a first-frame reference.</p></details>
   </section>
+</div></details>
 
   <footer class="sitefoot">
     <div class="footbrand">
@@ -467,6 +508,7 @@
         <a href="#shelf" data-i18n="footShelf">Output shelf</a>
         <a href="pose/">Pose reference studio · 姿势参考台</a>
         <a href="prompts/">Prompt library · 提示词库</a>
+        <a href="own/">MiseAtlas · 参考图库</a>
         <a href="#showcase" data-i18n="footFilms">Made with Misevane</a>
         <a href="#how" data-i18n="footHow">How it works</a>
         <a href="#faq" data-i18n="footFaq">Questions</a>
@@ -491,5 +533,32 @@
 <script src="app.js"></script>
 <script src="image.js"></script>
 <script src="fx.js?v=20261222c" defer></script>
+
+<script>
+/* 折叠卡：锚点/入口点击自动展开对应板块 */
+(function(){
+  function openFold(id, target){
+    var f=document.getElementById(id);
+    if(f&&f.tagName==="DETAILS"){f.open=true;}
+    if(target){var el=document.getElementById(target);if(el){setTimeout(function(){el.scrollIntoView({behavior:"smooth",block:"start"});},60);}}
+    else if(f){setTimeout(function(){f.scrollIntoView({behavior:"smooth",block:"start"});},60);}
+  }
+  var map={toolstart:"fold-tool",shelf:"fold-shelf",showcase:"fold-showcase",how:"fold-how",faq:"fold-faq"};
+  document.querySelectorAll("[data-open-fold]").forEach(function(a){
+    a.addEventListener("click",function(ev){
+      ev.preventDefault();
+      var href=a.getAttribute("href")||"";
+      openFold(a.getAttribute("data-open-fold"), href.charAt(0)==="#"?href.slice(1):null);
+    });
+  });
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    var id=(a.getAttribute("href")||"").slice(1);
+    if(map[id]&&!a.hasAttribute("data-open-fold")){
+      a.addEventListener("click",function(ev){ev.preventDefault();openFold(map[id],id);});
+    }
+  });
+  if(location.hash){var id=location.hash.slice(1);if(map[id])openFold(map[id],id);}
+})();
+</script>
 </body>
 </html>
